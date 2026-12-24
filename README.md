@@ -88,7 +88,7 @@ ollama pull qwen3.5:4b-q4_K_M
 DOCFLOW_EXTRACTOR=ollama uv run docflow run
 ```
 
-**Docker.** Друга команда запускає обробку щохвилини з інтерфейсом Prefect на http://localhost:4200. Образ ще не збирали, перша збірка відбудеться в GitHub Actions після публікації.
+**Docker.** Друга команда запускає обробку щохвилини з інтерфейсом Prefect на http://localhost:4200. GitHub Actions збирає образ і перевіряє демо, повторний запуск і роботу за розкладом у режимі `baseline`.
 
 ```bash
 docker compose run --rm --build docflow demo
@@ -170,7 +170,7 @@ uv run docflow evaluate --extractor claude --split test --save var/answers --max
 
 - Справжніх документів система не бачила. Макети `dev` і `test` та правила робив один автор, а `holdout` згенерувала модель.
 - Google Sheets і Telegram працювали лише на імітаціях, без справжніх акаунтів.
-- Docker-образ і CI ще не запускалися. Режим `ollama` перевірено лише без Docker, з контейнера доведеться змінити `OLLAMA_URL`.
+- У Docker перевірено лише режим `baseline`. Режим `ollama` запускали без Docker, з контейнера доведеться змінити `OLLAMA_URL`.
 - Частину ключових слів `baseline`, слово «Замовник» в інструкції для `ollama` і вислови «рахунок №», «строк оплати», «оплата до» у [звірці з текстом](src/docflow/crosscheck.py) взято із загальних знань, і вони трапляються на макетах `test`. Тому результати на `test` можуть бути завищені.
 
 Інше:
