@@ -1,0 +1,77 @@
+{
+  "doc_id": "97dc7ea54af0b4da934d2671d1c9509daab5b86d18b4dc38722cd3c933cf0022",
+  "filename": "hold_007.jpg",
+  "status": "accepted",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": "ЛЖ00-002045",
+    "issue_date": "2026-11-26",
+    "due_date": null,
+    "supplier_name": "ПП «Кругла Ложка»",
+    "supplier_code": "99392436",
+    "supplier_iban": "UA489999994161100208527334509",
+    "buyer_name": "Приватний заклад «Ліцей «Рудий Їжак»",
+    "buyer_code": "99403507",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Рукавички нітрилові M, 100 шт.",
+        "unit": "упак.",
+        "quantity": 12.0,
+        "unit_price": 186.4,
+        "amount": 2236.8
+      },
+      {
+        "name": "Пакет для сміття 120 л, 10 шт.",
+        "unit": "рул.",
+        "quantity": 25.0,
+        "unit_price": 57.3,
+        "amount": 1432.5
+      },
+      {
+        "name": "Плівка харчова 45 см x 300 м",
+        "unit": "рул.",
+        "quantity": 5.0,
+        "unit_price": 264.8,
+        "amount": 1324.0
+      },
+      {
+        "name": "Рушник паперовий V-складання, 160 арк.",
+        "unit": "пач.",
+        "quantity": 60.0,
+        "unit_price": 39.6,
+        "amount": 2376.0
+      },
+      {
+        "name": "Контейнер алюмінієвий 850 мл",
+        "unit": "шт.",
+        "quantity": 400.0,
+        "unit_price": 7.2,
+        "amount": 2880.0
+      },
+      {
+        "name": "Соломинка паперова 6x200 мм, 250 шт.",
+        "unit": "упак.",
+        "quantity": 8.0,
+        "unit_price": 92.1,
+        "amount": 736.8
+      },
+      {
+        "name": "Губка кухонна, 10 шт.",
+        "unit": "упак.",
+        "quantity": 15.0,
+        "unit_price": 48.7,
+        "amount": 730.5
+      }
+    ],
+    "subtotal": 11716.6,
+    "vat_rate": 20.0,
+    "vat_amount": 2343.32,
+    "total": 14059.92
+  },
+  "issues": [],
+  "extractor": "claude:claude-opus-5-6",
+  "seconds": 7.37,
+  "cost_usd": 0.04312,
+  "approved": false
+}

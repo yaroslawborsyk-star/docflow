@@ -1,0 +1,94 @@
+{
+  "doc_id": "d907afeac1c546b4bd03d2ebac0b2e09a25d645080dd796dce3d9f66b5211a44",
+  "filename": "hold_008.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": "1149",
+    "issue_date": "2026-09-08",
+    "due_date": null,
+    "supplier_name": "ПрАТ «Завод Крилатих Гайок»",
+    "supplier_code": "99413434",
+    "supplier_iban": "UA519999990717532332266911628",
+    "buyer_name": "ТОВ «Хмаровоз Логистика»",
+    "buyer_code": "99282895",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Арматура A500С d12",
+        "unit": null,
+        "quantity": null,
+        "unit_price": 1.35,
+        "amount": 38664.0
+      },
+      {
+        "name": "Труба профильна 40х20х2 мм",
+        "unit": "м",
+        "quantity": null,
+        "unit_price": 120.0,
+        "amount": 11610.0
+      },
+      {
+        "name": "Лист оцинкований 0.5х1250х2500",
+        "unit": "шт",
+        "quantity": null,
+        "unit_price": 16.0,
+        "amount": 15171.2
+      },
+      {
+        "name": "Електроди 3 мм, пачка 2.,5 кг",
+        "unit": "пач.",
+        "quantity": null,
+        "unit_price": 8.0,
+        "amount": 2620.0
+      },
+      {
+        "name": "Круг відрізний 125х1,2 мм",
+        "unit": "Wr.",
+        "quantity": null,
+        "unit_price": 75.0,
+        "amount": 1845.0
+      }
+    ],
+    "subtotal": 69910.2,
+    "vat_rate": null,
+    "vat_amount": 13982.04,
+    "total": 83892.24
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Ставка ПДВ» (vat_rate)",
+      "field": "vat_rate"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 1: немає кількості, ціни або суми",
+      "field": "items[0]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 2: немає кількості, ціни або суми",
+      "field": "items[1]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 3: немає кількості, ціни або суми",
+      "field": "items[2]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 4: немає кількості, ціни або суми",
+      "field": "items[3]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 5: немає кількості, ціни або суми",
+      "field": "items[4]"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 14.41,
+  "cost_usd": 0.0,
+  "approved": false
+}

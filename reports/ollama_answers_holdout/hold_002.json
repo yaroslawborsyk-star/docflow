@@ -1,0 +1,89 @@
+{
+  "doc_id": "c2c223fb1cd8513b8b647576dd434cb085f1f911f4b570b93e3a177d34f9fabb",
+  "filename": "hold_002.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": "1149",
+    "issue_date": "2026-09-08",
+    "due_date": null,
+    "supplier_name": "ПрАТ «Завод Крилатих Гайок»",
+    "supplier_code": "UA519999990717532332266911628",
+    "supplier_iban": null,
+    "buyer_name": "ТОВ «Хмаровоз Логістика»",
+    "buyer_code": "UA799999995537073557474971919",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Арматура А500С d12",
+        "unit": "т",
+        "quantity": 1.35,
+        "unit_price": 28640.0,
+        "amount": 38664.0
+      },
+      {
+        "name": "Труба профільна 40х20х2 мм",
+        "unit": "м",
+        "quantity": 120.0,
+        "unit_price": 96.75,
+        "amount": 11610.0
+      },
+      {
+        "name": "Лист оцинкований 0,5х1250х2500",
+        "unit": "шт.",
+        "quantity": 16.0,
+        "unit_price": 948.2,
+        "amount": 15171.2
+      },
+      {
+        "name": "Електроди 3 мм, пачка 2,5 кг",
+        "unit": "пач.",
+        "quantity": 8.0,
+        "unit_price": 327.5,
+        "amount": 2620.0
+      },
+      {
+        "name": "Круг відрізний 125х1,2 мм",
+        "unit": "шт.",
+        "quantity": 75.0,
+        "unit_price": 24.6,
+        "amount": 1845.0
+      }
+    ],
+    "subtotal": 69910.2,
+    "vat_rate": 20.0,
+    "vat_amount": 13982.04,
+    "total": 83892.24
+  },
+  "issues": [
+    {
+      "code": "bad_code",
+      "message": "Код UA519999990717532332266911628 не проходить контрольну суму",
+      "field": "supplier_code"
+    },
+    {
+      "code": "bad_code",
+      "message": "Код UA799999995537073557474971919 не проходить контрольну суму",
+      "field": "buyer_code"
+    },
+    {
+      "code": "not_extracted",
+      "message": "У документі є IBAN UA519999990717532332266911628, а поле «IBAN постачальника» порожнє",
+      "field": "supplier_iban"
+    },
+    {
+      "code": "not_in_text",
+      "message": "«Код постачальника»: UA519999990717532332266911628 не знайдено в тексті, натомість є 99413434",
+      "field": "supplier_code"
+    },
+    {
+      "code": "not_in_text",
+      "message": "«Код покупця»: UA799999995537073557474971919 не знайдено в тексті, натомість є 99413434",
+      "field": "buyer_code"
+    }
+  ],
+  "extractor": "ollama:qwen3.5:4b-q4_K_M",
+  "seconds": 133.52,
+  "cost_usd": 0.0,
+  "approved": false
+}

@@ -1,0 +1,33 @@
+{
+  "doc_id": "e9d572cdf98c70e2e8f240fb853aa148cda3a108a60ff8fdad68ccbe5ecab9e2",
+  "filename": "doc_007.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "other",
+    "number": null,
+    "issue_date": "2026-09-20",
+    "due_date": "2026-09-11",
+    "supplier_name": "ФОП Демченко-Умовна Ірина Зразківна",
+    "supplier_code": "9996384790",
+    "supplier_iban": "UA599999995274618283024848156",
+    "buyer_name": "ТОВ «Вигадана Нива»",
+    "buyer_code": "99042541",
+    "currency": "UAH",
+    "items": [],
+    "subtotal": 0.0,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": 15447.45
+  },
+  "issues": [
+    {
+      "code": "unsupported_type",
+      "message": "Не рахунок і не накладна",
+      "field": "doc_type"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 0.02,
+  "cost_usd": 0.0,
+  "approved": false
+}

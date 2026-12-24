@@ -1,0 +1,33 @@
+{
+  "doc_id": "dc0ca75a6fbb71b7b829c55a7fb64afd741b2ce4b4dc2317558ceb266427062e",
+  "filename": "hold_009.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "other",
+    "number": null,
+    "issue_date": "2026-12-02",
+    "due_date": null,
+    "supplier_name": "тОв «Хмаровоз Логистика»",
+    "supplier_code": "99282895",
+    "supplier_iban": "UA799999995537073557474971919",
+    "buyer_name": null,
+    "buyer_code": null,
+    "currency": "UAH",
+    "items": [],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": null
+  },
+  "issues": [
+    {
+      "code": "unsupported_type",
+      "message": "Не рахунок і не накладна",
+      "field": "doc_type"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 12.03,
+  "cost_usd": 0.0,
+  "approved": false
+}

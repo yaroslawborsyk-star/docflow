@@ -1,0 +1,56 @@
+{
+  "doc_id": "1845e20c0f0f6895cdd19982fbdccbdf37c16dafb58e7da2beba190ed3b697eb",
+  "filename": "doc_017.jpg",
+  "status": "accepted",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": "0305",
+    "issue_date": "2026-10-12",
+    "due_date": null,
+    "supplier_name": "ПП «Синій Жолудь»",
+    "supplier_code": "99158663",
+    "supplier_iban": "UA789999999660374659000638868",
+    "buyer_name": "ФОП Вигаданюк Марія Уявівна",
+    "buyer_code": "9970807467",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Скотч пакувальний 48 мм х 66 м",
+        "unit": "рул.",
+        "quantity": 12.0,
+        "unit_price": 56.55,
+        "amount": 678.6
+      },
+      {
+        "name": "Картридж лазерний сумісний CF283A",
+        "unit": "шт",
+        "quantity": 1.0,
+        "unit_price": 538.65,
+        "amount": 538.65
+      },
+      {
+        "name": "Блокнот А5 на пружині, 96 арк.",
+        "unit": "шт",
+        "quantity": 10.0,
+        "unit_price": 64.6,
+        "amount": 646.0
+      },
+      {
+        "name": "Папір офісний А4, 80 г/м², 500 арк.",
+        "unit": "пач.",
+        "quantity": 5.0,
+        "unit_price": 173.05,
+        "amount": 865.25
+      }
+    ],
+    "subtotal": 2728.5,
+    "vat_rate": 20.0,
+    "vat_amount": 545.7,
+    "total": 3274.2
+  },
+  "issues": [],
+  "extractor": "claude:claude-opus-5-6",
+  "seconds": 4.68,
+  "cost_usd": 0.027872,
+  "approved": false
+}

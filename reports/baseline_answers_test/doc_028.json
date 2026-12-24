@@ -1,0 +1,63 @@
+{
+  "doc_id": "fe102778e039a7aa02ff8c5e4f772dd0657d4709ae6a1df059c76d8a088f2370",
+  "filename": "doc_028.png",
+  "status": "review",
+  "document": {
+    "doc_type": "invoice",
+    "number": null,
+    "issue_date": "2026-09-06",
+    "due_date": null,
+    "supplier_name": "ТОВ «Модельна Вежа»",
+    "supplier_code": "99196409",
+    "supplier_iban": "UA929999995535648804224880849",
+    "buyer_name": "ФОП Прикладний Тарас Макетович",
+    "buyer_code": "9951354774",
+    "currency": "UAH",
+    "items": [],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": null
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Номер» (number)",
+      "field": "number"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума без ПДВ» (subtotal)",
+      "field": "subtotal"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Ставка ПДВ» (vat_rate)",
+      "field": "vat_rate"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума ПДВ» (vat_amount)",
+      "field": "vat_amount"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Разом» (total)",
+      "field": "total"
+    },
+    {
+      "code": "missing_field",
+      "message": "Немає жодної позиції",
+      "field": "items"
+    },
+    {
+      "code": "suspect_letters",
+      "message": "У тексті майже немає літери «і»: її, ймовірно, прочитано як «и». Звірте назви",
+      "field": null
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 2.69,
+  "cost_usd": 0.0,
+  "approved": false
+}

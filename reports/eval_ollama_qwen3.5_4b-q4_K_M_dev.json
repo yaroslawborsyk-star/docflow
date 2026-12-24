@@ -1,0 +1,141 @@
+{
+  "extractor": "ollama:qwen3.5:4b-q4_K_M",
+  "split": "dev",
+  "documents": 10,
+  "field_accuracy": [
+    341,
+    346
+  ],
+  "perfect_documents": [
+    6,
+    10
+  ],
+  "defects_caught": [
+    3,
+    4
+  ],
+  "defects_caught_exact": [
+    2,
+    3
+  ],
+  "clean_auto_accepted": [
+    4,
+    6
+  ],
+  "accepted_with_errors": [
+    0,
+    4
+  ],
+  "file_duplicates_skipped": 0,
+  "median_seconds": 47.65,
+  "max_seconds": 106.75,
+  "cost_usd": 0.0,
+  "by_field": {
+    "doc_type": [
+      10,
+      10
+    ],
+    "number": [
+      9,
+      9
+    ],
+    "issue_date": [
+      9,
+      10
+    ],
+    "supplier_name": [
+      10,
+      10
+    ],
+    "supplier_code": [
+      10,
+      10
+    ],
+    "supplier_iban": [
+      10,
+      10
+    ],
+    "buyer_name": [
+      10,
+      10
+    ],
+    "buyer_code": [
+      10,
+      10
+    ],
+    "currency": [
+      10,
+      10
+    ],
+    "subtotal": [
+      10,
+      10
+    ],
+    "vat_rate": [
+      10,
+      10
+    ],
+    "vat_amount": [
+      10,
+      10
+    ],
+    "total": [
+      9,
+      10
+    ],
+    "items.name": [
+      40,
+      43
+    ],
+    "items.unit": [
+      43,
+      43
+    ],
+    "items.quantity": [
+      43,
+      43
+    ],
+    "items.unit_price": [
+      43,
+      43
+    ],
+    "items.amount": [
+      43,
+      43
+    ],
+    "due_date": [
+      2,
+      2
+    ]
+  },
+  "by_quality": {
+    "digital": [
+      140,
+      143
+    ],
+    "scan": [
+      101,
+      103
+    ],
+    "bad_scan": [
+      100,
+      100
+    ]
+  },
+  "by_layout": {
+    "known": {
+      "documents": 10,
+      "field_accuracy": [
+        341,
+        346
+      ]
+    },
+    "new": {
+      "documents": 0,
+      "field_accuracy": [
+        0,
+        0
+      ]
+    }
+  }
+}

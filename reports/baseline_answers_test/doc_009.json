@@ -1,0 +1,33 @@
+{
+  "doc_id": "61862eef7f3a440fc0ae2862aa60c6829067eeb63ed2b26754a3c15af0853353",
+  "filename": "doc_009.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "other",
+    "number": null,
+    "issue_date": "2026-11-17",
+    "due_date": "2026-11-24",
+    "supplier_name": null,
+    "supplier_code": null,
+    "supplier_iban": "UA579999991074705896103214176",
+    "buyer_name": "ТОВ «Нефритовий Глек»",
+    "buyer_code": "99217740",
+    "currency": "UAH",
+    "items": [],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": null
+  },
+  "issues": [
+    {
+      "code": "unsupported_type",
+      "message": "Не рахунок і не накладна",
+      "field": "doc_type"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 0.02,
+  "cost_usd": 0.0,
+  "approved": false
+}

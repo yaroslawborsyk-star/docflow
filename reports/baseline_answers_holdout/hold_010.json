@@ -1,0 +1,33 @@
+{
+  "doc_id": "a442c4ad64c6eef09daace1d86fd960d239c161d93b7ddd071c32e73126559f2",
+  "filename": "hold_010.png",
+  "status": "review",
+  "document": {
+    "doc_type": "other",
+    "number": null,
+    "issue_date": "2026-11-16",
+    "due_date": null,
+    "supplier_name": null,
+    "supplier_code": null,
+    "supplier_iban": "UA649999999186501442197400176",
+    "buyer_name": "покупцеві № TT-319 від 16.11.2026",
+    "buyer_code": "99399119",
+    "currency": "UAH",
+    "items": [],
+    "subtotal": null,
+    "vat_rate": 20.0,
+    "vat_amount": 9229.0,
+    "total": 55374.0
+  },
+  "issues": [
+    {
+      "code": "unsupported_type",
+      "message": "Не рахунок і не накладна",
+      "field": "doc_type"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 2.73,
+  "cost_usd": 0.0,
+  "approved": false
+}

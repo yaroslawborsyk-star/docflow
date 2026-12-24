@@ -1,0 +1,62 @@
+{
+  "doc_id": "dc0ca75a6fbb71b7b829c55a7fb64afd741b2ce4b4dc2317558ceb266427062e",
+  "filename": "hold_009.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "invoice",
+    "number": "77/26-П",
+    "issue_date": "2026-12-02",
+    "due_date": "2026-12-09",
+    "supplier_name": "ТОВ «Хмаровоз Логістика»",
+    "supplier_code": "99282895",
+    "supplier_iban": "UA799999995537073557474971919",
+    "buyer_name": "ПП «Кругла Ложка»",
+    "buyer_code": "99392036",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Перевезення вантажу Дніпро — Полтава, авто 5 т",
+        "unit": "рейс",
+        "quantity": 2.0,
+        "unit_price": 9450.0,
+        "amount": 18900.0
+      },
+      {
+        "name": "Перевезення вантажу Дніпро — Суми, авто 10 т",
+        "unit": "рейс",
+        "quantity": 1.0,
+        "unit_price": 16800.0,
+        "amount": 16800.0
+      },
+      {
+        "name": "Послуги вантажника",
+        "unit": "люд.-год",
+        "quantity": 12.0,
+        "unit_price": 185.0,
+        "amount": 2220.0
+      },
+      {
+        "name": "Простій автомобіля під розвантаженням",
+        "unit": "год",
+        "quantity": 3.5,
+        "unit_price": 420.0,
+        "amount": 1470.0
+      }
+    ],
+    "subtotal": 39390.0,
+    "vat_rate": 20.0,
+    "vat_amount": 7878.0,
+    "total": 47268.0
+  },
+  "issues": [
+    {
+      "code": "bad_code",
+      "message": "Код 99392036 не проходить контрольну суму",
+      "field": "buyer_code"
+    }
+  ],
+  "extractor": "claude:claude-opus-5-6",
+  "seconds": 5.98,
+  "cost_usd": 0.036592,
+  "approved": false
+}

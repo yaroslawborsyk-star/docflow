@@ -1,0 +1,46 @@
+{
+ "doc_type": "invoice",
+ "number": "480-В",
+ "issue_date": "2026-09-08",
+ "due_date": null,
+ "supplier_name": "ТОВ «Вигадана Нива»",
+ "supplier_code": "99042541",
+ "supplier_iban": "UA359999995966320741326283076",
+ "buyer_name": "ТОВ «Тестова Криниця»",
+ "buyer_code": "99516450",
+ "currency": "UAH",
+ "items": [
+  {
+   "name": "Борошно пшеничне вищого гатунку",
+   "unit": "кг",
+   "quantity": 250,
+   "unit_price": 25.4,
+   "amount": 6350.0
+  },
+  {
+   "name": "Чай чорний листовий",
+   "unit": "кг",
+   "quantity": 4,
+   "unit_price": 368.4,
+   "amount": 1473.6
+  },
+  {
+   "name": "Олія соняшникова рафінована",
+   "unit": "л",
+   "quantity": 20,
+   "unit_price": 74.1,
+   "amount": 1482.0
+  },
+  {
+   "name": "Вода питна негазована 18,9 л",
+   "unit": "бут.",
+   "quantity": 12,
+   "unit_price": 122.75,
+   "amount": 1473.0
+  }
+ ],
+ "subtotal": 10778.6,
+ "vat_rate": 20,
+ "vat_amount": 2155.72,
+ "total": 12934.32
+}

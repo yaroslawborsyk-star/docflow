@@ -1,0 +1,17 @@
+{
+ "doc_type": "other",
+ "number": null,
+ "issue_date": "2026-10-21",
+ "due_date": null,
+ "supplier_name": null,
+ "supplier_code": null,
+ "supplier_iban": null,
+ "buyer_name": null,
+ "buyer_code": null,
+ "currency": "UAH",
+ "items": [],
+ "subtotal": null,
+ "vat_rate": null,
+ "vat_amount": null,
+ "total": null
+}

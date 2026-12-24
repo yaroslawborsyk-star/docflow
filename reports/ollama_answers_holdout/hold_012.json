@@ -1,0 +1,100 @@
+{
+  "doc_id": "42ffb4290b22dfd4e52af9e9a52b7009c839665029c809118d3dc043ebcadb8c",
+  "filename": "hold_012.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "invoice",
+    "number": "СЕ-004817",
+    "issue_date": "2026-10-12",
+    "due_date": null,
+    "supplier_name": "ТОВ «Сорока-Електромонтаж Плюс»",
+    "supplier_code": "99961963",
+    "supplier_iban": "UA36999999035645558126245888",
+    "buyer_name": "ПрАТ «Завод Крилатих Гайок»",
+    "buyer_code": "99413434",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Кабель ВВГ-Пнг 3х1,5 (бухта 100 м)",
+        "unit": "бухта",
+        "quantity": 3.0,
+        "unit_price": 2486.5,
+        "amount": 7459.5
+      },
+      {
+        "name": "Автоматичний вимикач 1Р С16 4,5 кА",
+        "unit": "шт.",
+        "quantity": 24.0,
+        "unit_price": 98.4,
+        "amount": 2361.6
+      },
+      {
+        "name": "Розетка подвійна із заземленням, біла",
+        "unit": "шт.",
+        "quantity": 36.0,
+        "unit_price": 127.75,
+        "amount": 4599.0
+      },
+      {
+        "name": "Коробка розподільча 100х100х50 IP55",
+        "unit": "шт.",
+        "quantity": 18.0,
+        "unit_price": 64.2,
+        "amount": 1155.6
+      },
+      {
+        "name": "Гофротруба ПВХ d20 з протяжкою",
+        "unit": "м",
+        "quantity": 250.0,
+        "unit_price": 9.85,
+        "amount": 2462.5
+      },
+      {
+        "name": "Світильник LED накладний 18 Вт 4000К",
+        "unit": "шт.",
+        "quantity": 14.0,
+        "unit_price": 312.6,
+        "amount": 4376.4
+      },
+      {
+        "name": "Стрічка ізоляційна 19 мм х 20 м, синя",
+        "unit": "рул.",
+        "quantity": 30.0,
+        "unit_price": 38.9,
+        "amount": 1167.0
+      },
+      {
+        "name": "Клема з'єднувальна на 3 дрони (уп. 50 шт.)",
+        "unit": "упак.",
+        "quantity": 4.0,
+        "unit_price": 415.0,
+        "amount": 1660.0
+      }
+    ],
+    "subtotal": 25241.6,
+    "vat_rate": 20.0,
+    "vat_amount": 5048.32,
+    "total": 30289.92
+  },
+  "issues": [
+    {
+      "code": "bad_iban",
+      "message": "IBAN UA36999999035645558126245888 не проходить контрольну суму",
+      "field": "supplier_iban"
+    },
+    {
+      "code": "not_in_text",
+      "message": "IBAN UA36999999035645558126245888 не знайдено в тексті, натомість є UA369999990356455558126245888",
+      "field": "supplier_iban"
+    },
+    {
+      "code": "not_in_text",
+      "message": "Рядок 8: у тексті інакше написано «дрони»",
+      "field": "items[7]"
+    }
+  ],
+  "extractor": "ollama:qwen3.5:4b-q4_K_M",
+  "seconds": 144.33,
+  "cost_usd": 0.0,
+  "approved": false
+}

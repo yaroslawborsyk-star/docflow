@@ -1,0 +1,42 @@
+{
+  "doc_id": "a1b9dd6dce5df5ccca68bed7cd8290e0a717fb804d64841aab6f3ec5736a51ed",
+  "filename": "doc_010.jpg",
+  "status": "accepted",
+  "document": {
+    "doc_type": "invoice",
+    "number": "Р-000846",
+    "issue_date": "2026-12-06",
+    "due_date": "2026-12-09",
+    "supplier_name": "ФОП Демченко-Умовна Ірина Зразківна",
+    "supplier_code": "9996384790",
+    "supplier_iban": "UA599999995274618283024848156",
+    "buyer_name": "ТОВ «Сонячний Макет»",
+    "buyer_code": "99746147",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Монтаж кондиціонера",
+        "unit": "послуга",
+        "quantity": 2.0,
+        "unit_price": 2589.3,
+        "amount": 5178.6
+      },
+      {
+        "name": "Прибирання офісних приміщень",
+        "unit": "м²",
+        "quantity": 340.0,
+        "unit_price": 25.85,
+        "amount": 8789.0
+      }
+    ],
+    "subtotal": 13967.6,
+    "vat_rate": 0.0,
+    "vat_amount": 0.0,
+    "total": 13967.6
+  },
+  "issues": [],
+  "extractor": "claude:claude-opus-5-6",
+  "seconds": 3.97,
+  "cost_usd": 0.026608,
+  "approved": false
+}

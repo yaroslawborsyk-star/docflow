@@ -1,0 +1,164 @@
+{
+  "doc_id": "6a04a06a7707c0c90e439db1cfa919c0503c50f49297b858e01dd14739ea66c7",
+  "filename": "hold_016.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": "ЛЖ00-001962",
+    "issue_date": "2026-11-03",
+    "due_date": null,
+    "supplier_name": "ПП «Кругла Ложка»",
+    "supplier_code": "99392436",
+    "supplier_iban": "UA489999994161100208527334509",
+    "buyer_name": "ТОВ «Готель «Сонна Видра»",
+    "buyer_code": "99399119",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "",
+        "unit": null,
+        "quantity": 4.0,
+        "unit_price": 7.0,
+        "amount": 8.0
+      },
+      {
+        "name": "Серветка паперова 33х33 двошарова, 200 шт.",
+        "unit": "пач.",
+        "quantity": 40.0,
+        "unit_price": 74.5,
+        "amount": 2980.0
+      },
+      {
+        "name": "Стакан паперовий 250 мл, крафт",
+        "unit": "шт",
+        "quantity": 1500.0,
+        "unit_price": 1.9,
+        "amount": 2850.0
+      },
+      {
+        "name": "Кришка для стакана d80, чорна",
+        "unit": "шт",
+        "quantity": 1500.0,
+        "unit_price": 0.9,
+        "amount": 1350.0
+      },
+      {
+        "name": "Мийний засіб для посуду, каністра 5 л",
+        "unit": "кан.",
+        "quantity": 6.0,
+        "unit_price": 238.0,
+        "amount": 1428.0
+      },
+      {
+        "name": "Рукавички нітрилові M, 100 шт.",
+        "unit": "упак.",
+        "quantity": 12.0,
+        "unit_price": 186.4,
+        "amount": 2236.8
+      },
+      {
+        "name": "Пакет для сміття 120 л, 10 шт.",
+        "unit": "рул.",
+        "quantity": 25.0,
+        "unit_price": 57.3,
+        "amount": 1432.5
+      },
+      {
+        "name": "Плівка харчова 45 см х 300 м",
+        "unit": "рул.",
+        "quantity": 5.0,
+        "unit_price": 264.8,
+        "amount": 1324.0
+      },
+      {
+        "name": "Рушник паперовий V-складання, 160 арк.",
+        "unit": "пач.",
+        "quantity": 60.0,
+        "unit_price": 39.6,
+        "amount": 2376.0
+      },
+      {
+        "name": "Контейнер алюмінієвий 850 мл",
+        "unit": "шт",
+        "quantity": 400.0,
+        "unit_price": 7.2,
+        "amount": 2880.0
+      },
+      {
+        "name": "Соломинка паперова 6х200 мм, 250 шт.",
+        "unit": "упак.",
+        "quantity": 8.0,
+        "unit_price": 92.1,
+        "amount": 736.8
+      },
+      {
+        "name": "Губка кухонна, 10 шт.",
+        "unit": "упак.",
+        "quantity": 15.0,
+        "unit_price": 48.7,
+        "amount": 730.5
+      },
+      {
+        "name": "Мило рідке «Лаванда», 5 л",
+        "unit": "кан.",
+        "quantity": 4.0,
+        "unit_price": 171.5,
+        "amount": 686.0
+      },
+      {
+        "name": "Папір пергаментний 38 см х 50 м",
+        "unit": "рул.",
+        "quantity": 9.0,
+        "unit_price": 143.2,
+        "amount": 1288.8
+      },
+      {
+        "name": "Цукор у стіках 5 г, 1000 шт.",
+        "unit": "кор.",
+        "quantity": 3.0,
+        "unit_price": 498.6,
+        "amount": 1495.8
+      }
+    ],
+    "subtotal": 28554.24,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": null
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Ставка ПДВ» (vat_rate)",
+      "field": "vat_rate"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума ПДВ» (vat_amount)",
+      "field": "vat_amount"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Разом» (total)",
+      "field": "total"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 1: немає одиниці виміру",
+      "field": "items[0]"
+    },
+    {
+      "code": "line_amount_mismatch",
+      "message": "Рядок 1: 4 × 7 = 28.00, вказано 8.00",
+      "field": "items[0]"
+    },
+    {
+      "code": "items_sum_mismatch",
+      "message": "Сума рядків 23803.20, вказано 28554.24",
+      "field": "subtotal"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 0.07,
+  "cost_usd": 0.0,
+  "approved": false
+}

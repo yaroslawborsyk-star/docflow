@@ -1,0 +1,46 @@
+{
+  "doc_id": "e5b3e73b958ef4f15bad129efe4b767eda671cc0f3cafed273cfaeabc7e5a8d6",
+  "filename": "doc_013.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "invoice",
+    "number": "CΦ-0000264",
+    "issue_date": "2026-10-05",
+    "due_date": null,
+    "supplier_name": "ФОП Демченко-Умовна Ирина Зразкивна",
+    "supplier_code": "9996384790",
+    "supplier_iban": "UA599999995274618283024848156",
+    "buyer_name": "ТОВ «Модельна Вежа»",
+    "buyer_code": "99196409",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Прибирання офисних примищень",
+        "unit": "м²",
+        "quantity": 340.0,
+        "unit_price": 25.7,
+        "amount": 8738.0
+      }
+    ],
+    "subtotal": 8738.0,
+    "vat_rate": 0.0,
+    "vat_amount": 0.0,
+    "total": 8738.0
+  },
+  "issues": [
+    {
+      "code": "suspect_letters",
+      "message": "«Номер»: літери, яких немає в українській абетці: Φ",
+      "field": "number"
+    },
+    {
+      "code": "suspect_letters",
+      "message": "У тексті майже немає літери «і»: її, ймовірно, прочитано як «и». Звірте назви",
+      "field": null
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 2.54,
+  "cost_usd": 0.0,
+  "approved": false
+}

@@ -1,0 +1,33 @@
+{
+  "doc_id": "9f588e431d88bb187f57887a34cd62f46fbcdb00427de080ac206e360d465e28",
+  "filename": "hold_015.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "other",
+    "number": null,
+    "issue_date": "2026-08-17",
+    "due_date": "2026-08-28",
+    "supplier_name": null,
+    "supplier_code": "99855847",
+    "supplier_iban": "UA579999993097287763983488747",
+    "buyer_name": "Приватний заклад «Ліцей «Рудий Їжак»",
+    "buyer_code": "99403507",
+    "currency": "UAH",
+    "items": [],
+    "subtotal": 60035.35,
+    "vat_rate": 20.0,
+    "vat_amount": null,
+    "total": 138629.65
+  },
+  "issues": [
+    {
+      "code": "unsupported_type",
+      "message": "Не рахунок і не накладна",
+      "field": "doc_type"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 0.03,
+  "cost_usd": 0.0,
+  "approved": false
+}

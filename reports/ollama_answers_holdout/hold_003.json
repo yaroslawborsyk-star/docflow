@@ -1,0 +1,77 @@
+{
+  "doc_id": "c61ca39786d9fbc60efd6c5e4531d6ae531ca6233fd97ead52c7650c88c1c1dc",
+  "filename": "hold_003.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "invoice",
+    "number": "INV-2026-0713",
+    "issue_date": "2026-09-30",
+    "due_date": "2026-10-14",
+    "supplier_name": "ТОВ «Цифровий Кіт Солюнз»",
+    "supplier_code": "99596966",
+    "supplier_iban": "UA51 9999 9905 0344 4467 5768 7525 6",
+    "buyer_name": "ТОВ «Добрий Подорожник Мед»",
+    "buyer_code": "99833030",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Абонентська підтримка сайту (тариф «Бізнес») ",
+        "unit": "міс.",
+        "quantity": 3.0,
+        "unit_price": 4800.0,
+        "amount": 14400.0
+      },
+      {
+        "name": "Налаштування резервного копіювання ",
+        "unit": "год.",
+        "quantity": 6.5,
+        "unit_price": 750.0,
+        "amount": 4875.0
+      },
+      {
+        "name": "Доопрацювання модуля онлайн-запису ",
+        "unit": "год.",
+        "quantity": 14.0,
+        "unit_price": 920.0,
+        "amount": 12880.0
+      },
+      {
+        "name": "Хмарне сховище 500 ГБ ",
+        "unit": "міс.",
+        "quantity": 3.0,
+        "unit_price": 389.5,
+        "amount": 1168.5
+      }
+    ],
+    "subtotal": 33323.5,
+    "vat_rate": 20.0,
+    "vat_amount": 6664.7,
+    "total": 40988.2
+  },
+  "issues": [
+    {
+      "code": "total_mismatch",
+      "message": "Разом має бути 39988.20, вказано 40988.20",
+      "field": "total"
+    },
+    {
+      "code": "bad_iban",
+      "message": "IBAN UA51 9999 9905 0344 4467 5768 7525 6 не проходить контрольну суму",
+      "field": "supplier_iban"
+    },
+    {
+      "code": "not_in_text",
+      "message": "IBAN UA51 9999 9905 0344 4467 5768 7525 6 не знайдено в тексті, натомість є UA519999990503444467576875256",
+      "field": "supplier_iban"
+    },
+    {
+      "code": "not_in_text",
+      "message": "«Постачальник»: у тексті інакше написано «Солюнз»",
+      "field": "supplier_name"
+    }
+  ],
+  "extractor": "ollama:qwen3.5:4b-q4_K_M",
+  "seconds": 89.3,
+  "cost_usd": 0.0,
+  "approved": false
+}

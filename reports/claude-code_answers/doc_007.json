@@ -1,0 +1,39 @@
+{
+ "doc_type": "invoice",
+ "number": "0640",
+ "issue_date": "2026-09-20",
+ "due_date": "2026-09-11",
+ "supplier_name": "ФОП Демченко-Умовна Ірина Зразківна",
+ "supplier_code": "9996384790",
+ "supplier_iban": "UA599999995274618283024848156",
+ "buyer_name": "ТОВ «Вигадана Нива»",
+ "buyer_code": "99042541",
+ "currency": "UAH",
+ "items": [
+  {
+   "name": "Технічне обслуговування комп’ютерної техніки",
+   "unit": "послуга",
+   "quantity": 1,
+   "unit_price": 3971.45,
+   "amount": 3971.45
+  },
+  {
+   "name": "Прибирання офісних приміщень",
+   "unit": "м²",
+   "quantity": 260,
+   "unit_price": 18.1,
+   "amount": 4706.0
+  },
+  {
+   "name": "Монтаж кондиціонера",
+   "unit": "послуга",
+   "quantity": 2,
+   "unit_price": 3385.0,
+   "amount": 6770.0
+  }
+ ],
+ "subtotal": 15447.45,
+ "vat_rate": 0,
+ "vat_amount": 0,
+ "total": 15447.45
+}

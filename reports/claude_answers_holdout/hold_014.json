@@ -1,0 +1,67 @@
+{
+  "doc_id": "d21f764050b4b27151c0beda445228f112c0e0180d54b2da9e74444564da3750",
+  "filename": "hold_014.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": "2206",
+    "issue_date": "2026-10-05",
+    "due_date": null,
+    "supplier_name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «ГРЕЧАНИЙ АСТРОНАВТ»",
+    "supplier_code": "99145755",
+    "supplier_iban": "UA709999997709859663432076844",
+    "buyer_name": "ТОВ «Хмаровоз Логістика»",
+    "buyer_code": "99282895",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Олива моторна 5W-40, 4 л",
+        "unit": "шт",
+        "quantity": 6.0,
+        "unit_price": 1185.0,
+        "amount": 7110.0
+      },
+      {
+        "name": "Фільтр масляний",
+        "unit": "шт",
+        "quantity": 10.0,
+        "unit_price": 214.5,
+        "amount": 2415.0
+      },
+      {
+        "name": "Колодки гальмівні передні, к-т",
+        "unit": "к-т",
+        "quantity": 3.0,
+        "unit_price": 1467.0,
+        "amount": 4401.0
+      },
+      {
+        "name": "Рідина омивача зимова -20 °C, 5 л",
+        "unit": "кан",
+        "quantity": 20.0,
+        "unit_price": 132.8,
+        "amount": 2656.0
+      }
+    ],
+    "subtotal": 16582.0,
+    "vat_rate": 20.0,
+    "vat_amount": 3316.4,
+    "total": 19898.4
+  },
+  "issues": [
+    {
+      "code": "line_amount_mismatch",
+      "message": "Рядок 2: 10 × 214.5 = 2145.00, вказано 2415.00",
+      "field": "items[1]"
+    },
+    {
+      "code": "not_in_text",
+      "message": "Рядок 3: 1467.0 не знайдено в тексті, натомість є 1 457.00",
+      "field": "items[2]"
+    }
+  ],
+  "extractor": "claude:claude-opus-5-6",
+  "seconds": 5.91,
+  "cost_usd": 0.039596,
+  "approved": false
+}

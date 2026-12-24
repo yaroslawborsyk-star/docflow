@@ -1,0 +1,42 @@
+{
+  "doc_id": "de9b9853e604e7287365da4e1b063aa501538efd136ad5c46dd3ea4e77bf50f0",
+  "filename": "doc_030.pdf",
+  "status": "accepted",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": "2026-0244",
+    "issue_date": "2026-10-10",
+    "due_date": null,
+    "supplier_name": "ТОВ «Уявний Причал»",
+    "supplier_code": "99737591",
+    "supplier_iban": "UA709999993275937387603437582",
+    "buyer_name": "ПП «Кленовий Компас»",
+    "buyer_code": "99352827",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Цемент ПЦ II/A-Ш-500, мішок 25 кг",
+        "unit": "меш.",
+        "quantity": 20.0,
+        "unit_price": 152.6,
+        "amount": 3052.0
+      },
+      {
+        "name": "Фарба водоемульсійна біла, 10 л",
+        "unit": "відро",
+        "quantity": 2.0,
+        "unit_price": 939.3,
+        "amount": 1878.6
+      }
+    ],
+    "subtotal": 4930.6,
+    "vat_rate": 20.0,
+    "vat_amount": 986.12,
+    "total": 5916.72
+  },
+  "issues": [],
+  "extractor": "ollama:qwen3.5:4b-q4_K_M",
+  "seconds": 168.98,
+  "cost_usd": 0.0,
+  "approved": false
+}

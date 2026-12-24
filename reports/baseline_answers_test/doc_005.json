@@ -1,0 +1,63 @@
+{
+  "doc_id": "a1340702c37cb9a18ac62caa92fa2a8a8e2e8250fc59699ed696a4d8b58fe5e0",
+  "filename": "doc_005.pdf",
+  "status": "accepted",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": "ВН-00807",
+    "issue_date": "2026-10-11",
+    "due_date": null,
+    "supplier_name": "ПП «Весела Трансформаторна»",
+    "supplier_code": "99684400",
+    "supplier_iban": "UA579999995800007787169092262",
+    "buyer_name": "ТОВ «Квантова Бджілка»",
+    "buyer_code": "99370446",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Степлер №24/6 металевий",
+        "unit": "шт",
+        "quantity": 6.0,
+        "unit_price": 196.65,
+        "amount": 1179.9
+      },
+      {
+        "name": "Блокнот А5 на пружині, 96 арк.",
+        "unit": "шт",
+        "quantity": 25.0,
+        "unit_price": 62.7,
+        "amount": 1567.5
+      },
+      {
+        "name": "Ручка кулькова синя",
+        "unit": "шт",
+        "quantity": 50.0,
+        "unit_price": 11.25,
+        "amount": 562.5
+      },
+      {
+        "name": "Папка-реєстратор 75 мм",
+        "unit": "шт",
+        "quantity": 15.0,
+        "unit_price": 121.4,
+        "amount": 1821.0
+      },
+      {
+        "name": "Картридж лазерний сумісний CF283A",
+        "unit": "шт",
+        "quantity": 1.0,
+        "unit_price": 648.85,
+        "amount": 648.85
+      }
+    ],
+    "subtotal": 5779.75,
+    "vat_rate": 20.0,
+    "vat_amount": 1155.95,
+    "total": 6935.7
+  },
+  "issues": [],
+  "extractor": "baseline",
+  "seconds": 0.05,
+  "cost_usd": 0.0,
+  "approved": false
+}

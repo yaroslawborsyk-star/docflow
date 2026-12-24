@@ -1,0 +1,91 @@
+{
+  "doc_id": "0b818d83e0867764b686edddbcd13d6c54323cebe25ea3619d5516775e23a555",
+  "filename": "doc_002.pdf",
+  "status": "accepted",
+  "document": {
+    "doc_type": "invoice",
+    "number": "0715",
+    "issue_date": "2026-11-19",
+    "due_date": "2026-12-03",
+    "supplier_name": "ПП «Срібна Черепаха»",
+    "supplier_code": "99219904",
+    "supplier_iban": "UA859999999583635297458104329",
+    "buyer_name": "ТОВ «Мідний Їжачок»",
+    "buyer_code": "99018784",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Пісок річковий митий",
+        "unit": "т",
+        "quantity": 7.2,
+        "unit_price": 447.3,
+        "amount": 3220.56
+      },
+      {
+        "name": "Цement ПЦ II/A-Ш-500, мішок 25 кг",
+        "unit": "меш.",
+        "quantity": 40.0,
+        "unit_price": 171.7,
+        "amount": 6868.0
+      },
+      {
+        "name": "Цегла керамічна повнотіла М100",
+        "unit": "шт",
+        "quantity": 1200.0,
+        "unit_price": 11.2,
+        "amount": 13440.0
+      },
+      {
+        "name": "Грунтовка глибокого проникнення",
+        "unit": "л",
+        "quantity": 20.0,
+        "unit_price": 61.45,
+        "amount": 1229.0
+      },
+      {
+        "name": "Фарба водоемульсійна біла, 10 л",
+        "unit": "відро",
+        "quantity": 4.0,
+        "unit_price": 969.4,
+        "amount": 3877.6
+      },
+      {
+        "name": "Плитка керамічна 30х60",
+        "unit": "м²",
+        "quantity": 24.8,
+        "unit_price": 570.35,
+        "amount": 14144.68
+      },
+      {
+        "name": "Гіпсокартон 12,5 мм 1200х2500",
+        "unit": "лист",
+        "quantity": 45.0,
+        "unit_price": 313.55,
+        "amount": 14109.75
+      },
+      {
+        "name": "Кабель ВВГнг 3х2,5",
+        "unit": "м",
+        "quantity": 250.0,
+        "unit_price": 49.2,
+        "amount": 12300.0
+      },
+      {
+        "name": "Саморізи по металу 3,5х25",
+        "unit": "уп.",
+        "quantity": 5.0,
+        "unit_price": 78.05,
+        "amount": 390.25
+      }
+    ],
+    "subtotal": 69579.84,
+    "vat_rate": 20.0,
+    "vat_amount": 13915.97,
+    "total": 83495.81
+  },
+  "issues": [],
+  "extractor": "ollama:qwen3.5:4b-q4_K_M",
+  "seconds": 76.26,
+  "cost_usd": 0.0,
+  "approved": false
+}

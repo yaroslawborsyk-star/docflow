@@ -1,0 +1,81 @@
+{
+  "doc_id": "fcbc4364168ec37892721da1b9b246e9b2d9b63bb2eabdaed046c9c89a443620",
+  "filename": "doc_019.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": "801/10",
+    "issue_date": "2026-10-09",
+    "due_date": null,
+    "supplier_name": "ТОВ «Паперовий Журавель»",
+    "supplier_code": "99558463",
+    "supplier_iban": "UA489999993699023096158380389",
+    "buyer_name": "ТОВ «Зразковий Обрий»",
+    "buyer_code": "99413983",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Пісок річковий митий",
+        "unit": "т",
+        "quantity": 7.2,
+        "unit_price": 625.7,
+        "amount": 4505.04
+      },
+      {
+        "name": "Кабель ВВГнг Зх2,5",
+        "unit": "м",
+        "quantity": 250.0,
+        "unit_price": 68.85,
+        "amount": 17212.5
+      },
+      {
+        "name": "Цегла керамічна повнотіла М100",
+        "unit": "шт",
+        "quantity": 500.0,
+        "unit_price": 9.0,
+        "amount": 4500.0
+      },
+      {
+        "name": "Гипсокартон 12,5 мм 1200х2500",
+        "unit": null,
+        "quantity": 30.0,
+        "unit_price": 257.5,
+        "amount": 7725.0
+      },
+      {
+        "name": "Саморізи по металу 3,5х25",
+        "unit": "уп.",
+        "quantity": 10.0,
+        "unit_price": 102.7,
+        "amount": 1027.0
+      },
+      {
+        "name": "Ґрунтовка глибокого проникнення",
+        "unit": null,
+        "quantity": 50.0,
+        "unit_price": 52.75,
+        "amount": 2637.5
+      }
+    ],
+    "subtotal": 37607.04,
+    "vat_rate": 20.0,
+    "vat_amount": 7521.41,
+    "total": 45128.45
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Рядок 4: немає одиниці виміру",
+      "field": "items[3]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 6: немає одиниці виміру",
+      "field": "items[5]"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 4.07,
+  "cost_usd": 0.0,
+  "approved": false
+}

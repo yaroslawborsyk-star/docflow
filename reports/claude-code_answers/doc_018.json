@@ -1,0 +1,39 @@
+{
+ "doc_type": "delivery_note",
+ "number": "493/09",
+ "issue_date": "2026-09-19",
+ "due_date": null,
+ "supplier_name": "ТОВ «Нефритовий Глек»",
+ "supplier_code": "99217740",
+ "supplier_iban": "UA539999990990566348740038328",
+ "buyer_name": "ТОВ «Північна Вигадка»",
+ "buyer_code": "99207841",
+ "currency": "UAH",
+ "items": [
+  {
+   "name": "Папка-реєстратор 75 мм",
+   "unit": "шт",
+   "quantity": 10,
+   "unit_price": 73.45,
+   "amount": 734.5
+  },
+  {
+   "name": "Клавіатура дротова USB",
+   "unit": "шт",
+   "quantity": 3,
+   "unit_price": 606.95,
+   "amount": 1820.85
+  },
+  {
+   "name": "Конверт поштовий С5",
+   "unit": "уп.",
+   "quantity": 3,
+   "unit_price": 125.25,
+   "amount": 375.75
+  }
+ ],
+ "subtotal": 2931.1,
+ "vat_rate": 20,
+ "vat_amount": 586.22,
+ "total": 3517.32
+}

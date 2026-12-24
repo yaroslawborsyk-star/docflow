@@ -1,0 +1,48 @@
+{
+  "doc_id": "12c05035d94c7261a0b4bb93f1c0f4896766a341dedf8c5135042492b94eab57",
+  "filename": "doc_016.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "invoice",
+    "number": "СФ-0000191",
+    "issue_date": "2026-11-04",
+    "due_date": null,
+    "supplier_name": "ТОВ «Квантова Бджілка»",
+    "supplier_code": "99370446",
+    "supplier_iban": "UA739999990952686779908959074",
+    "buyer_name": "ТОВ «Хмарна Комора»",
+    "buyer_code": "99096927",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Транспортні послуги по місту",
+        "unit": "рейс",
+        "quantity": 5.0,
+        "unit_price": 1157.7,
+        "amount": 5788.5
+      },
+      {
+        "name": "Монтаж кондиціонера",
+        "unit": "послуга",
+        "quantity": 2.0,
+        "unit_price": 2759.3,
+        "amount": 5518.6
+      }
+    ],
+    "subtotal": 11307.1,
+    "vat_rate": 20.0,
+    "vat_amount": 2261.42,
+    "total": 13768.52
+  },
+  "issues": [
+    {
+      "code": "total_mismatch",
+      "message": "Разом має бути 13568.52, вказано 13768.52",
+      "field": "total"
+    }
+  ],
+  "extractor": "claude:claude-opus-5-6",
+  "seconds": 3.52,
+  "cost_usd": 0.034304,
+  "approved": false
+}

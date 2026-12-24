@@ -1,0 +1,182 @@
+{
+  "doc_id": "9f588e431d88bb187f57887a34cd62f46fbcdb00427de080ac206e360d465e28",
+  "filename": "hold_015.pdf",
+  "status": "accepted",
+  "document": {
+    "doc_type": "invoice",
+    "number": "3078",
+    "issue_date": "2026-08-17",
+    "due_date": "2026-08-28",
+    "supplier_name": "ТОВ «Дубовий Равлик Трейд»",
+    "supplier_code": "99855847",
+    "supplier_iban": "UA579999993097287763983488747",
+    "buyer_name": "Приватний заклад «Ліцей «Рудий Їжак»",
+    "buyer_code": "99403507",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Папір А4 «Еко», клас С, 500 арк.",
+        "unit": "пач.",
+        "quantity": 60.0,
+        "unit_price": 158.35,
+        "amount": 9501.0
+      },
+      {
+        "name": "Зошит шкільний 48 арк., клітинка",
+        "unit": "шт.",
+        "quantity": 180.0,
+        "unit_price": 21.45,
+        "amount": 3861.0
+      },
+      {
+        "name": "Олівець графітний HB з гумкою",
+        "unit": "шт.",
+        "quantity": 240.0,
+        "unit_price": 6.15,
+        "amount": 1476.0
+      },
+      {
+        "name": "Клей-олівець 21 г",
+        "unit": "шт.",
+        "quantity": 72.0,
+        "unit_price": 27.8,
+        "amount": 2001.6
+      },
+      {
+        "name": "Фарби акварельні, 12 кольорів",
+        "unit": "набір",
+        "quantity": 45.0,
+        "unit_price": 68.9,
+        "amount": 3100.5
+      },
+      {
+        "name": "Пластилін, 10 кольорів",
+        "unit": "набір",
+        "quantity": 45.0,
+        "unit_price": 54.25,
+        "amount": 2441.25
+      },
+      {
+        "name": "Крейда біла, 100 шт.",
+        "unit": "кор.",
+        "quantity": 12.0,
+        "unit_price": 83.6,
+        "amount": 1003.2
+      },
+      {
+        "name": "Маркер для дошки, синій",
+        "unit": "шт.",
+        "quantity": 50.0,
+        "unit_price": 32.7,
+        "amount": 1635.0
+      },
+      {
+        "name": "Губка магнітна для дошки",
+        "unit": "шт.",
+        "quantity": 16.0,
+        "unit_price": 61.1,
+        "amount": 977.6
+      },
+      {
+        "name": "Файл А4 прозорий 40 мкм, 100 шт.",
+        "unit": "упак.",
+        "quantity": 30.0,
+        "unit_price": 97.45,
+        "amount": 2923.5
+      },
+      {
+        "name": "Скріпки 28 мм, 100 шт.",
+        "unit": "кор.",
+        "quantity": 40.0,
+        "unit_price": 14.3,
+        "amount": 572.0
+      },
+      {
+        "name": "Ножиці дитячі 13 см",
+        "unit": "шт.",
+        "quantity": 60.0,
+        "unit_price": 39.95,
+        "amount": 2397.0
+      },
+      {
+        "name": "Лінійка пластикова 30 см",
+        "unit": "шт.",
+        "quantity": 90.0,
+        "unit_price": 11.6,
+        "amount": 1044.0
+      },
+      {
+        "name": "Папка на гумці А4",
+        "unit": "шт.",
+        "quantity": 64.0,
+        "unit_price": 43.75,
+        "amount": 2800.0
+      },
+      {
+        "name": "Картон кольоровий А4, 14 арк.",
+        "unit": "набір",
+        "quantity": 80.0,
+        "unit_price": 36.2,
+        "amount": 2896.0
+      },
+      {
+        "name": "Щоденник шкільний, тверда обкладинка",
+        "unit": "шт.",
+        "quantity": 55.0,
+        "unit_price": 88.15,
+        "amount": 4848.25
+      },
+      {
+        "name": "Дошка магнітно-маркерна 120х180 см",
+        "unit": "шт.",
+        "quantity": 2.0,
+        "unit_price": 3264.0,
+        "amount": 6528.0
+      },
+      {
+        "name": "Глобус політичний 32 см",
+        "unit": "шт.",
+        "quantity": 3.0,
+        "unit_price": 1127.4,
+        "amount": 3382.2
+      },
+      {
+        "name": "Калькулятор настільний 12-розрядний",
+        "unit": "шт.",
+        "quantity": 10.0,
+        "unit_price": 246.85,
+        "amount": 2468.5
+      },
+      {
+        "name": "Стікери 76х76 мм, 100 арк.",
+        "unit": "блок",
+        "quantity": 75.0,
+        "unit_price": 19.4,
+        "amount": 1455.0
+      },
+      {
+        "name": "Коректор-стрічка 5 мм х 8 м",
+        "unit": "шт.",
+        "quantity": 35.0,
+        "unit_price": 41.05,
+        "amount": 1436.75
+      },
+      {
+        "name": "Діркопробивач на 30 аркушів",
+        "unit": "шт.",
+        "quantity": 6.0,
+        "unit_price": 214.5,
+        "amount": 1287.0
+      }
+    ],
+    "subtotal": 60035.35,
+    "vat_rate": 20.0,
+    "vat_amount": 12007.07,
+    "total": 72042.42
+  },
+  "issues": [],
+  "extractor": "claude:claude-opus-5-6",
+  "seconds": 10.52,
+  "cost_usd": 0.074648,
+  "approved": false
+}

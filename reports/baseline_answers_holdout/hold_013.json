@@ -1,0 +1,33 @@
+{
+  "doc_id": "dcc1053fd9500c83ae3bc46a5f88cf58918ad0973e2d9a257ddac816b5527e3b",
+  "filename": "hold_013.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "other",
+    "number": null,
+    "issue_date": null,
+    "due_date": null,
+    "supplier_name": null,
+    "supplier_code": null,
+    "supplier_iban": null,
+    "buyer_name": null,
+    "buyer_code": null,
+    "currency": null,
+    "items": [],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": null
+  },
+  "issues": [
+    {
+      "code": "unsupported_type",
+      "message": "Не рахунок і не накладна",
+      "field": "doc_type"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 2.1,
+  "cost_usd": 0.0,
+  "approved": false
+}

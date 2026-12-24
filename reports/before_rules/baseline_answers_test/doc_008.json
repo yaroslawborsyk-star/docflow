@@ -1,0 +1,56 @@
+{
+  "doc_id": "78050547e7562cd4cb8d69418de45e9eeaaeead5ff50b2568149015b095f1485",
+  "filename": "doc_008.jpg",
+  "status": "accepted",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": "BH-00301",
+    "issue_date": "2026-09-13",
+    "due_date": null,
+    "supplier_name": "ПрАТ «Умовний Млин»",
+    "supplier_code": "99125830",
+    "supplier_iban": "UA429999990009656605608389314",
+    "buyer_name": "ПП «Весела Трансформаторна»",
+    "buyer_code": "99684400",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Саморізи по металу 3,5х25",
+        "unit": "уп.",
+        "quantity": 10.0,
+        "unit_price": 108.15,
+        "amount": 1081.5
+      },
+      {
+        "name": "Ґрунтовка глибокого проникнення",
+        "unit": null,
+        "quantity": 20.0,
+        "unit_price": 47.15,
+        "amount": 943.0
+      },
+      {
+        "name": "Писок річковий митий",
+        "unit": "т",
+        "quantity": 2.5,
+        "unit_price": 595.1,
+        "amount": 1487.75
+      },
+      {
+        "name": "Цегла керамічна повнотила М100",
+        "unit": "шт",
+        "quantity": 500.0,
+        "unit_price": 15.0,
+        "amount": 7500.0
+      }
+    ],
+    "subtotal": 11012.25,
+    "vat_rate": 20.0,
+    "vat_amount": 2202.45,
+    "total": 13214.7
+  },
+  "issues": [],
+  "extractor": "baseline",
+  "seconds": 2.42,
+  "cost_usd": 0.0,
+  "approved": false
+}

@@ -1,0 +1,35 @@
+{
+  "doc_id": "e5b3e73b958ef4f15bad129efe4b767eda671cc0f3cafed273cfaeabc7e5a8d6",
+  "filename": "doc_013.pdf",
+  "status": "accepted",
+  "document": {
+    "doc_type": "invoice",
+    "number": "СФ-0000264",
+    "issue_date": "2026-10-05",
+    "due_date": null,
+    "supplier_name": "ФОП Демченко-Умовна Ірина Зразківна",
+    "supplier_code": "9996384790",
+    "supplier_iban": "UA599999995274618283024848156",
+    "buyer_name": "ТОВ «Модельна Вежа»",
+    "buyer_code": "99196409",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Прибирання офісних приміщень",
+        "unit": "м²",
+        "quantity": 340.0,
+        "unit_price": 25.7,
+        "amount": 8738.0
+      }
+    ],
+    "subtotal": 8738.0,
+    "vat_rate": 0.0,
+    "vat_amount": 0.0,
+    "total": 8738.0
+  },
+  "issues": [],
+  "extractor": "claude:claude-opus-5-6",
+  "seconds": 6.94,
+  "cost_usd": 0.033364,
+  "approved": false
+}

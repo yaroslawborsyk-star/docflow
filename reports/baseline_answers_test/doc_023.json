@@ -1,0 +1,38 @@
+{
+  "doc_id": "da600a6d80a8a64b5bdda43aaa97343abdfdf0fdf903d5ffb100cf9186a61125",
+  "filename": "doc_023.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "other",
+    "number": null,
+    "issue_date": "2026-12-18",
+    "due_date": null,
+    "supplier_name": null,
+    "supplier_code": null,
+    "supplier_iban": "UA489999993699023096158380389",
+    "buyer_name": null,
+    "buyer_code": null,
+    "currency": "UAH",
+    "items": [],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": null
+  },
+  "issues": [
+    {
+      "code": "unsupported_type",
+      "message": "Не рахунок і не накладна",
+      "field": "doc_type"
+    },
+    {
+      "code": "suspect_letters",
+      "message": "У тексті майже немає літери «і»: її, ймовірно, прочитано як «и». Звірте назви",
+      "field": null
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 2.13,
+  "cost_usd": 0.0,
+  "approved": false
+}

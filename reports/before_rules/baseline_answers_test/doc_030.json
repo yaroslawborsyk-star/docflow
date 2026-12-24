@@ -1,0 +1,48 @@
+{
+  "doc_id": "de9b9853e604e7287365da4e1b063aa501538efd136ad5c46dd3ea4e77bf50f0",
+  "filename": "doc_030.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": "2026-0244",
+    "issue_date": "2026-10-10",
+    "due_date": null,
+    "supplier_name": "ТОВ «Уявний Причал»",
+    "supplier_code": "99737591",
+    "supplier_iban": "UA709999993275937387603437582",
+    "buyer_name": "ПП «Кленовий Компас»",
+    "buyer_code": "99352827",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Цемент ПЦ I/А-Ш-50о, мішок 25 кг",
+        "unit": "меш.",
+        "quantity": 20.0,
+        "unit_price": 152.6,
+        "amount": 3052.0
+      },
+      {
+        "name": "Фарба водоемульсійна била, 10 л",
+        "unit": null,
+        "quantity": 2.0,
+        "unit_price": 939.3,
+        "amount": 1878.6
+      }
+    ],
+    "subtotal": 4930.6,
+    "vat_rate": null,
+    "vat_amount": 986.12,
+    "total": 5916.72
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Ставка ПДВ» (vat_rate)",
+      "field": "vat_rate"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 4.01,
+  "cost_usd": 0.0,
+  "approved": false
+}

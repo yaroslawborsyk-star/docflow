@@ -1,0 +1,33 @@
+{
+  "doc_id": "6e8645caf465ec2cf670f730370634382c7de558203054571e4ba2d8ff038379",
+  "filename": "hold_004.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "other",
+    "number": null,
+    "issue_date": "2026-12-10",
+    "due_date": null,
+    "supplier_name": null,
+    "supplier_code": null,
+    "supplier_iban": "UA799999998228868915668458044",
+    "buyer_name": "покупцеви № MP-1684 Bid 10.12.2026",
+    "buyer_code": null,
+    "currency": "UAH",
+    "items": [],
+    "subtotal": null,
+    "vat_rate": 7.0,
+    "vat_amount": 683.29,
+    "total": null
+  },
+  "issues": [
+    {
+      "code": "unsupported_type",
+      "message": "Не рахунок і не накладна",
+      "field": "doc_type"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 18.76,
+  "cost_usd": 0.0,
+  "approved": false
+}

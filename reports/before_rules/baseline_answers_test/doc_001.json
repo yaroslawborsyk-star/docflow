@@ -1,0 +1,112 @@
+{
+  "doc_id": "95bab0cc7b2f2556757e50cfdfd31e22fe7fa3e41e81c24fd1d48b7ffbdbd2b6",
+  "filename": "doc_001.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": null,
+    "issue_date": "2026-10-28",
+    "due_date": null,
+    "supplier_name": null,
+    "supplier_code": null,
+    "supplier_iban": null,
+    "buyer_name": "ТОВ «Лазурна Шестерня»",
+    "buyer_code": "99560023",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "",
+        "unit": "Чай чорний листовий KΓ",
+        "quantity": null,
+        "unit_price": 393.95,
+        "amount": 1.5
+      },
+      {
+        "name": "",
+        "unit": "Кава в зернах, 1 кг yn.",
+        "quantity": null,
+        "unit_price": 541.0,
+        "amount": 10.0
+      },
+      {
+        "name": "",
+        "unit": "Цукор билий кристаличний KΓ",
+        "quantity": null,
+        "unit_price": 39.25,
+        "amount": 75.0
+      },
+      {
+        "name": "",
+        "unit": "Олия соняшникова рафинована",
+        "quantity": null,
+        "unit_price": 70.75,
+        "amount": 60.0
+      }
+    ],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": null
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Номер» (number)",
+      "field": "number"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Постачальник» (supplier_name)",
+      "field": "supplier_name"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Код постачальника» (supplier_code)",
+      "field": "supplier_code"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума без ПДВ» (subtotal)",
+      "field": "subtotal"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Ставка ПДВ» (vat_rate)",
+      "field": "vat_rate"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума ПДВ» (vat_amount)",
+      "field": "vat_amount"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Разом» (total)",
+      "field": "total"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 1: немає кількості, ціни або суми",
+      "field": "items[0]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 2: немає кількості, ціни або суми",
+      "field": "items[1]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 3: немає кількості, ціни або суми",
+      "field": "items[2]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 4: немає кількості, ціни або суми",
+      "field": "items[3]"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 2.86,
+  "cost_usd": 0.0,
+  "approved": false
+}

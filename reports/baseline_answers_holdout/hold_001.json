@@ -1,0 +1,38 @@
+{
+  "doc_id": "1d8fd1de96dca4070cc1131065ac3e9309981981497e172d8cc77f526832dead",
+  "filename": "hold_001.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "other",
+    "number": null,
+    "issue_date": "2026-12-07",
+    "due_date": null,
+    "supplier_name": null,
+    "supplier_code": null,
+    "supplier_iban": "UA329999999443369189831649850",
+    "buyer_name": "сдиного податку, 3 група, не с платником ПДВ",
+    "buyer_code": "99876424",
+    "currency": "UAH",
+    "items": [],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": null
+  },
+  "issues": [
+    {
+      "code": "unsupported_type",
+      "message": "Не рахунок і не накладна",
+      "field": "doc_type"
+    },
+    {
+      "code": "suspect_letters",
+      "message": "У тексті майже немає літери «і»: її, ймовірно, прочитано як «и». Звірте назви",
+      "field": null
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 1.95,
+  "cost_usd": 0.0,
+  "approved": false
+}

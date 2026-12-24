@@ -1,0 +1,49 @@
+{
+  "doc_id": "da600a6d80a8a64b5bdda43aaa97343abdfdf0fdf903d5ffb100cf9186a61125",
+  "filename": "doc_023.pdf",
+  "status": "accepted",
+  "document": {
+    "doc_type": "invoice",
+    "number": "РН-00326",
+    "issue_date": "2026-12-13",
+    "due_date": "2026-12-18",
+    "supplier_name": "ТОВ «Паперовий Журавель»",
+    "supplier_code": "99558463",
+    "supplier_iban": "UA489999993699023096158380389",
+    "buyer_name": "ТОВ «Зразковий Обрій»",
+    "buyer_code": "99413983",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Бинт марлевий стерильний 7х14",
+        "unit": "шт",
+        "quantity": 100.0,
+        "unit_price": 25.1,
+        "amount": 2510.0
+      },
+      {
+        "name": "Шприц одноразовий 5 мл",
+        "unit": "шт",
+        "quantity": 800.0,
+        "unit_price": 4.65,
+        "amount": 3720.0
+      },
+      {
+        "name": "Вітамін С, табл. шипучі №20",
+        "unit": "уп.",
+        "quantity": 12.0,
+        "unit_price": 112.35,
+        "amount": 1348.2
+      }
+    ],
+    "subtotal": 7578.2,
+    "vat_rate": 7.0,
+    "vat_amount": 530.47,
+    "total": 8108.67
+  },
+  "issues": [],
+  "extractor": "claude:claude-opus-5-6",
+  "seconds": 5.12,
+  "cost_usd": 0.036084,
+  "approved": false
+}

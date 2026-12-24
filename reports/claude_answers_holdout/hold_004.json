@@ -1,0 +1,87 @@
+{
+  "doc_id": "6e8645caf465ec2cf670f730370634382c7de558203054571e4ba2d8ff038379",
+  "filename": "hold_004.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "invoice",
+    "number": "МП-1684",
+    "issue_date": "2026-12-10",
+    "due_date": null,
+    "supplier_name": "ТОВ «Добрий Подорожник Мед»",
+    "supplier_code": "99833030",
+    "supplier_iban": "UA799999998228868915668458044",
+    "buyer_name": "Приватний заклад «Ліцей «Рудий Їжак»",
+    "buyer_code": "99403507",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Рукавички оглядові латексні S, 50 пар",
+        "unit": "упак.",
+        "quantity": 20.0,
+        "unit_price": null,
+        "amount": null
+      },
+      {
+        "name": "Термометр електронний",
+        "unit": "шт.",
+        "quantity": 12.0,
+        "unit_price": null,
+        "amount": null
+      },
+      {
+        "name": "Серветки спиртові 65х30 мм, 100 шт.",
+        "unit": "упак.",
+        "quantity": 35.0,
+        "unit_price": null,
+        "amount": null
+      },
+      {
+        "name": "Тонометр автоматичний на плече",
+        "unit": "шт.",
+        "quantity": 2.0,
+        "unit_price": null,
+        "amount": null
+      }
+    ],
+    "subtotal": null,
+    "vat_rate": 7.0,
+    "vat_amount": 683.29,
+    "total": 10444.5
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума без ПДВ» (subtotal)",
+      "field": "subtotal"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 1: немає кількості, ціни або суми",
+      "field": "items[0]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 2: немає кількості, ціни або суми",
+      "field": "items[1]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 3: немає кількості, ціни або суми",
+      "field": "items[2]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 4: немає кількості, ціни або суми",
+      "field": "items[3]"
+    },
+    {
+      "code": "not_in_text",
+      "message": "«Номер»: МП-1684 не знайдено в тексті документа",
+      "field": "number"
+    }
+  ],
+  "extractor": "claude:claude-opus-5-6",
+  "seconds": 6.61,
+  "cost_usd": 0.034776,
+  "approved": false
+}

@@ -1,0 +1,74 @@
+{
+  "doc_id": "8c5b6d849aca50466c5c1f7a1afa9c243005f18ea75f8cacd62ace149f0ad26c",
+  "filename": "hold_011.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "invoice",
+    "number": "СЕ-005230",
+    "issue_date": "2026-11-19",
+    "due_date": null,
+    "supplier_name": "ТОВ«Сорока-Електромонтаж Плюс»",
+    "supplier_code": "99961963",
+    "supplier_iban": "UA369999990356455558126245888",
+    "buyer_name": "ТОВ «Дубовий Равлик Трейд»",
+    "buyer_code": null,
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "8536-018 Розетка подвийна из заземленням била",
+        "unit": "шт",
+        "quantity": 36.0,
+        "unit_price": 127.75,
+        "amount": 4599.0
+      },
+      {
+        "name": "8538-025 Коробка розподильча 100х100х50 IP55",
+        "unit": "шт",
+        "quantity": 18.0,
+        "unit_price": 64.2,
+        "amount": 1155.6
+      },
+      {
+        "name": "3917-032 Гофротруба ПВХ d20 з протяжкою",
+        "unit": "м",
+        "quantity": 250.0,
+        "unit_price": 9.85,
+        "amount": 2462.5
+      },
+      {
+        "name": "9405-039",
+        "unit": "шт",
+        "quantity": 14.0,
+        "unit_price": 312.6,
+        "amount": 4376.4
+      },
+      {
+        "name": "3919-046 Стричка золяцйна 19 мм х 20 м, сня",
+        "unit": "pyn.",
+        "quantity": 30.0,
+        "unit_price": 38.9,
+        "amount": 1167.0
+      }
+    ],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": 16512.6,
+    "total": 13760.5
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума без ПДВ» (subtotal)",
+      "field": "subtotal"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Ставка ПДВ» (vat_rate)",
+      "field": "vat_rate"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 20.77,
+  "cost_usd": 0.0,
+  "approved": false
+}

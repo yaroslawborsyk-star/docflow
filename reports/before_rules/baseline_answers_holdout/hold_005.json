@@ -1,0 +1,33 @@
+{
+  "doc_id": "4a6e610f4010946d6faa8f9af7e9e020c88b6cddf8095014e189248ef244c00d",
+  "filename": "hold_005.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "other",
+    "number": null,
+    "issue_date": "2026-11-24",
+    "due_date": null,
+    "supplier_name": null,
+    "supplier_code": null,
+    "supplier_iban": "UA659999998070155729537465909",
+    "buyer_name": "ФОП Тихосниг Юрий Остапович",
+    "buyer_code": "9912091630",
+    "currency": "UAH",
+    "items": [],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": null
+  },
+  "issues": [
+    {
+      "code": "unsupported_type",
+      "message": "Не рахунок і не накладна",
+      "field": "doc_type"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 9.69,
+  "cost_usd": 0.0,
+  "approved": false
+}

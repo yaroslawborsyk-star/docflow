@@ -1,0 +1,94 @@
+{
+  "doc_id": "2f272be6353522c7fb863896f1c19b13b170fe399c8f10f492df308000092bc2",
+  "filename": "doc_015.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "invoice",
+    "number": "575",
+    "issue_date": "2026-12-01",
+    "due_date": "2026-12-11",
+    "supplier_name": "ПП «Теплий Сниговик»",
+    "supplier_code": "99905485",
+    "supplier_iban": null,
+    "buyer_name": "ТОВ «Дзвинка Підкова»",
+    "buyer_code": "99663496",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Цегла керамчна повнотила М100",
+        "unit": null,
+        "quantity": 500.0,
+        "unit_price": 13.75,
+        "amount": 6875.0
+      },
+      {
+        "name": "Гипсокартон 12.5 мм 12002500",
+        "unit": null,
+        "quantity": 45.0,
+        "unit_price": 282.95,
+        "amount": 12732.75
+      },
+      {
+        "name": "Кабель ВВГнг 3x2,5",
+        "unit": "м",
+        "quantity": 100.0,
+        "unit_price": 53.85,
+        "amount": 5475.0
+      },
+      {
+        "name": "M²",
+        "unit": null,
+        "quantity": 12.5,
+        "unit_price": 551.4,
+        "amount": 6892.5
+      },
+      {
+        "name": "Саморізи по металу 3.5x25",
+        "unit": "уп.",
+        "quantity": 10.0,
+        "unit_price": 115.85,
+        "amount": 1158.5
+      }
+    ],
+    "subtotal": 33133.75,
+    "vat_rate": 20.0,
+    "vat_amount": 6626.75,
+    "total": 39760.5
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Рядок 1: немає одиниці виміру",
+      "field": "items[0]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 2: немає одиниці виміру",
+      "field": "items[1]"
+    },
+    {
+      "code": "line_amount_mismatch",
+      "message": "Рядок 3: 100 × 53.85 = 5385.00, вказано 5475.00",
+      "field": "items[2]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 4: немає одиниці виміру",
+      "field": "items[3]"
+    },
+    {
+      "code": "not_extracted",
+      "message": "У документі є IBAN, який не вдалося прочитати, а поле «IBAN постачальника» порожнє",
+      "field": "supplier_iban"
+    },
+    {
+      "code": "suspect_letters",
+      "message": "У тексті майже немає літери «і»: її, ймовірно, прочитано як «и». Звірте назви",
+      "field": null
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 3.2,
+  "cost_usd": 0.0,
+  "approved": false
+}

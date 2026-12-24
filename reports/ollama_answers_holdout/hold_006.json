@@ -1,0 +1,84 @@
+{
+  "doc_id": "ad3b5dd1ebdbbbbe9d3a7bd81343b6c55f7c43d2c6db8fd3390f15eccf09e4d7",
+  "filename": "hold_006.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "invoice",
+    "number": "KE/652",
+    "issue_date": "2026-10-21",
+    "due_date": null,
+    "supplier_name": "ТОВ «Кавуновий Експрес»",
+    "supplier_code": "99129704",
+    "supplier_iban": "UA039999993038007954415363217",
+    "buyer_name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «ГРЕЧАНИЙ АСТРОНАВТ»",
+    "buyer_code": "99145755",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Саджанець яблуні «Голден», 2-річний",
+        "unit": "шт.",
+        "quantity": 40.0,
+        "unit_price": 185.0,
+        "amount": 7400.0
+      },
+      {
+        "name": "Субстрат торф'яний, 70 л",
+        "unit": "мішок",
+        "quantity": 25.0,
+        "unit_price": 214.6,
+        "amount": 5365.0
+      },
+      {
+        "name": "Добриво мінеральне NPK 16-16-16",
+        "unit": "кг",
+        "quantity": 150.0,
+        "unit_price": 38.45,
+        "amount": 5767.5
+      },
+      {
+        "name": "Агроволокно біле 23 г/м², 3,2x100 м",
+        "unit": "рул.",
+        "quantity": 3.0,
+        "unit_price": 1196.0,
+        "amount": 3588.0
+      },
+      {
+        "name": "Шпагат джутовий 500 г",
+        "unit": "шт.",
+        "quantity": 18.0,
+        "unit_price": 92.3,
+        "amount": 1661.4
+      }
+    ],
+    "subtotal": 22861.9,
+    "vat_rate": 20.0,
+    "vat_amount": 4572.38,
+    "total": 27434.28
+  },
+  "issues": [
+    {
+      "code": "items_sum_mismatch",
+      "message": "Сума рядків 23781.90, вказано 22861.90",
+      "field": "subtotal"
+    },
+    {
+      "code": "not_in_text",
+      "message": "«Разом»: 27434.28 не знайдено в тексті документа",
+      "field": "total"
+    },
+    {
+      "code": "not_in_text",
+      "message": "«Сума без ПДВ»: 22861.90 не знайдено в тексті, натомість є 4 572,21",
+      "field": "subtotal"
+    },
+    {
+      "code": "not_in_text",
+      "message": "«Сума ПДВ»: 4572.38 не знайдено в тексті, натомість є 4 572,21",
+      "field": "vat_amount"
+    }
+  ],
+  "extractor": "ollama:qwen3.5:4b-q4_K_M",
+  "seconds": 202.03,
+  "cost_usd": 0.0,
+  "approved": false
+}

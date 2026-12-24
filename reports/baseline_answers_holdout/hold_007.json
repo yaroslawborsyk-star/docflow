@@ -1,0 +1,162 @@
+{
+  "doc_id": "97dc7ea54af0b4da934d2671d1c9509daab5b86d18b4dc38722cd3c933cf0022",
+  "filename": "hold_007.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": "ЛЖО0-002045",
+    "issue_date": "2026-11-26",
+    "due_date": null,
+    "supplier_name": "ПП «Кругла Ложка»",
+    "supplier_code": "99392436",
+    "supplier_iban": "UA489999994161100208527334509",
+    "buyer_name": "Приватний закпад «Ліцей Рудий жак»",
+    "buyer_code": "99403507",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "",
+        "unit": null,
+        "quantity": 4.0,
+        "unit_price": 6.0,
+        "amount": 8.0
+      },
+      {
+        "name": "",
+        "unit": null,
+        "quantity": 1.0,
+        "unit_price": 186.4,
+        "amount": 223.68
+      },
+      {
+        "name": "",
+        "unit": "Рукавички нітрипов М, 100 шт. ynak.",
+        "quantity": 1.0,
+        "unit_price": null,
+        "amount": 68.76
+      },
+      {
+        "name": "",
+        "unit": "Пакет для сміття 120 л, 10 шт. pyn.",
+        "quantity": 2.0,
+        "unit_price": 57.3,
+        "amount": 1324.0
+      },
+      {
+        "name": "",
+        "unit": "Плвка харчова 45 см х 300 м pyn.",
+        "quantity": 3.0,
+        "unit_price": 264.8,
+        "amount": 317.76
+      },
+      {
+        "name": "",
+        "unit": "Рушник паперовий V-скпадання, 160 арк. нач.",
+        "quantity": 4.0,
+        "unit_price": 39.6,
+        "amount": 47.52
+      },
+      {
+        "name": "",
+        "unit": "шт",
+        "quantity": 5.0,
+        "unit_price": 7.2,
+        "amount": 8.64
+      },
+      {
+        "name": "",
+        "unit": "Саломинка паперова 6x200 мм, 250 шт. ynak.",
+        "quantity": 6.0,
+        "unit_price": 92.1,
+        "amount": 110.52
+      },
+      {
+        "name": "",
+        "unit": "Губка кухонна, 10 шт. ynak",
+        "quantity": 7.0,
+        "unit_price": 48.7,
+        "amount": 58.44
+      }
+    ],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": 14059.92
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума без ПДВ» (subtotal)",
+      "field": "subtotal"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Ставка ПДВ» (vat_rate)",
+      "field": "vat_rate"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума ПДВ» (vat_amount)",
+      "field": "vat_amount"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 1: немає одиниці виміру",
+      "field": "items[0]"
+    },
+    {
+      "code": "line_amount_mismatch",
+      "message": "Рядок 1: 4 × 6 = 24.00, вказано 8.00",
+      "field": "items[0]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 2: немає одиниці виміру",
+      "field": "items[1]"
+    },
+    {
+      "code": "line_amount_mismatch",
+      "message": "Рядок 2: 1 × 186.40 = 186.40, вказано 223.68",
+      "field": "items[1]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 3: немає кількості, ціни або суми",
+      "field": "items[2]"
+    },
+    {
+      "code": "line_amount_mismatch",
+      "message": "Рядок 4: 2 × 57.30 = 114.60, вказано 1324.00",
+      "field": "items[3]"
+    },
+    {
+      "code": "line_amount_mismatch",
+      "message": "Рядок 5: 3 × 264.80 = 794.40, вказано 317.76",
+      "field": "items[4]"
+    },
+    {
+      "code": "line_amount_mismatch",
+      "message": "Рядок 6: 4 × 39.60 = 158.40, вказано 47.52",
+      "field": "items[5]"
+    },
+    {
+      "code": "line_amount_mismatch",
+      "message": "Рядок 7: 5 × 7.20 = 36.00, вказано 8.64",
+      "field": "items[6]"
+    },
+    {
+      "code": "line_amount_mismatch",
+      "message": "Рядок 8: 6 × 92.10 = 552.60, вказано 110.52",
+      "field": "items[7]"
+    },
+    {
+      "code": "line_amount_mismatch",
+      "message": "Рядок 9: 7 × 48.70 = 340.90, вказано 58.44",
+      "field": "items[8]"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 4.01,
+  "cost_usd": 0.0,
+  "approved": false
+}

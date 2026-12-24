@@ -1,0 +1,53 @@
+{
+ "doc_type": "invoice",
+ "number": "742-В",
+ "issue_date": "2026-09-06",
+ "due_date": null,
+ "supplier_name": "ТОВ «Модельна Вежа»",
+ "supplier_code": "99196409",
+ "supplier_iban": "UA929999995535648804224880849",
+ "buyer_name": "ФОП Прикладний Тарас Макетович",
+ "buyer_code": "9951354774",
+ "currency": "UAH",
+ "items": [
+  {
+   "name": "Конверт поштовий С5",
+   "unit": "уп.",
+   "quantity": 2,
+   "unit_price": 112.5,
+   "amount": 225.0
+  },
+  {
+   "name": "Клавіатура дротова USB",
+   "unit": "шт",
+   "quantity": 1,
+   "unit_price": 337.15,
+   "amount": 337.15
+  },
+  {
+   "name": "Ручка кулькова синя",
+   "unit": "шт",
+   "quantity": 100,
+   "unit_price": 12.5,
+   "amount": 1250.0
+  },
+  {
+   "name": "Папір офісний А4, 80 г/м², 500 арк.",
+   "unit": "пач.",
+   "quantity": 5,
+   "unit_price": 181.35,
+   "amount": 906.75
+  },
+  {
+   "name": "Блокнот А5 на пружині, 96 арк.",
+   "unit": "шт",
+   "quantity": 25,
+   "unit_price": 78.85,
+   "amount": 1971.25
+  }
+ ],
+ "subtotal": 4690.15,
+ "vat_rate": 20,
+ "vat_amount": 938.03,
+ "total": 5628.18
+}

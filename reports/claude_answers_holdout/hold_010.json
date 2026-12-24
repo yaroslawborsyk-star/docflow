@@ -1,0 +1,82 @@
+{
+  "doc_id": "a442c4ad64c6eef09daace1d86fd960d239c161d93b7ddd071c32e73126559f2",
+  "filename": "hold_010.png",
+  "status": "review",
+  "document": {
+    "doc_type": "invoice",
+    "number": "ТТ-319",
+    "issue_date": "2026-11-16",
+    "due_date": null,
+    "supplier_name": "ПП «Три Табуретки»",
+    "supplier_code": "99876424",
+    "supplier_iban": "UA649999999186501442197400176",
+    "buyer_name": "ТОВ «Готель «Сонна Видра»",
+    "buyer_code": "99399119",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Стілець «Вів’єн», каркас бук, тканина сіра",
+        "unit": "шт.",
+        "quantity": 8.0,
+        "unit_price": null,
+        "amount": null
+      },
+      {
+        "name": "Стіл обідній розсувний 120/160х80",
+        "unit": "шт.",
+        "quantity": 2.0,
+        "unit_price": null,
+        "amount": null
+      },
+      {
+        "name": "Полиця настінна 90 см, дуб сонома",
+        "unit": "шт.",
+        "quantity": 5.0,
+        "unit_price": null,
+        "amount": null
+      },
+      {
+        "name": "Тумба приліжкова з двома шухлядами",
+        "unit": "шт.",
+        "quantity": 4.0,
+        "unit_price": null,
+        "amount": null
+      }
+    ],
+    "subtotal": null,
+    "vat_rate": 20.0,
+    "vat_amount": 9229.0,
+    "total": 55374.0
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума без ПДВ» (subtotal)",
+      "field": "subtotal"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 1: немає кількості, ціни або суми",
+      "field": "items[0]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 2: немає кількості, ціни або суми",
+      "field": "items[1]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 3: немає кількості, ціни або суми",
+      "field": "items[2]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 4: немає кількості, ціни або суми",
+      "field": "items[3]"
+    }
+  ],
+  "extractor": "claude:claude-opus-5-6",
+  "seconds": 7.77,
+  "cost_usd": 0.035004,
+  "approved": false
+}

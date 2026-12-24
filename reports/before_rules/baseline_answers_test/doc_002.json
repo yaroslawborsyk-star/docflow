@@ -1,0 +1,33 @@
+{
+  "doc_id": "0b818d83e0867764b686edddbcd13d6c54323cebe25ea3619d5516775e23a555",
+  "filename": "doc_002.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "other",
+    "number": null,
+    "issue_date": "2026-11-19",
+    "due_date": "2026-12-03",
+    "supplier_name": "п «Срібна Черепаха»",
+    "supplier_code": "99219904",
+    "supplier_iban": "UA859999999583635297458104329",
+    "buyer_name": "ТОВ «Мідний Їжачок",
+    "buyer_code": "99018784",
+    "currency": "UAH",
+    "items": [],
+    "subtotal": null,
+    "vat_rate": 20.0,
+    "vat_amount": 13915.97,
+    "total": 83495.81
+  },
+  "issues": [
+    {
+      "code": "unsupported_type",
+      "message": "Не рахунок і не накладна",
+      "field": "doc_type"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 6.99,
+  "cost_usd": 0.0,
+  "approved": false
+}

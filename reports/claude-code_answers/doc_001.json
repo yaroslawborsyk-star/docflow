@@ -1,0 +1,46 @@
+{
+ "doc_type": "delivery_note",
+ "number": "Р-000033",
+ "issue_date": "2026-10-28",
+ "due_date": null,
+ "supplier_name": "ПрАТ «Казковий Елеватор»",
+ "supplier_code": "99102705",
+ "supplier_iban": "UA919999995387620097671559747",
+ "buyer_name": "ТОВ «Лазурна Шестерня»",
+ "buyer_code": "99560023",
+ "currency": "UAH",
+ "items": [
+  {
+   "name": "Чай чорний листовий",
+   "unit": "кг",
+   "quantity": 1.5,
+   "unit_price": 393.95,
+   "amount": 590.93
+  },
+  {
+   "name": "Кава в зернах, 1 кг",
+   "unit": "уп.",
+   "quantity": 10,
+   "unit_price": 541.0,
+   "amount": 5410.0
+  },
+  {
+   "name": "Цукор білий кристалічний",
+   "unit": "кг",
+   "quantity": 75,
+   "unit_price": 39.25,
+   "amount": 2943.75
+  },
+  {
+   "name": "Олія соняшникова рафінована",
+   "unit": "л",
+   "quantity": 60,
+   "unit_price": 70.75,
+   "amount": 4245.0
+  }
+ ],
+ "subtotal": 13189.68,
+ "vat_rate": 20,
+ "vat_amount": 2737.94,
+ "total": 15927.62
+}

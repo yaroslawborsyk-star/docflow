@@ -1,0 +1,58 @@
+{
+  "doc_id": "1845e20c0f0f6895cdd19982fbdccbdf37c16dafb58e7da2beba190ed3b697eb",
+  "filename": "doc_017.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": "0305",
+    "issue_date": "2026-10-12",
+    "due_date": null,
+    "supplier_name": "ПП «Синий Жолудь»",
+    "supplier_code": "99158663",
+    "supplier_iban": "UA789999999660374659000638868",
+    "buyer_name": "ФОп Вигаданюк Мария Уявівна",
+    "buyer_code": null,
+    "currency": "UAH",
+    "items": [],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": null
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума без ПДВ» (subtotal)",
+      "field": "subtotal"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Ставка ПДВ» (vat_rate)",
+      "field": "vat_rate"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума ПДВ» (vat_amount)",
+      "field": "vat_amount"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Разом» (total)",
+      "field": "total"
+    },
+    {
+      "code": "missing_field",
+      "message": "Немає жодної позиції",
+      "field": "items"
+    },
+    {
+      "code": "suspect_letters",
+      "message": "У тексті майже немає літери «і»: її, ймовірно, прочитано як «и». Звірте назви",
+      "field": null
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 1.76,
+  "cost_usd": 0.0,
+  "approved": false
+}

@@ -1,0 +1,33 @@
+{
+  "doc_id": "606b414eb0232234927cf11622c051a8171f5691522b7cb4e702fa6a39e1693e",
+  "filename": "doc_004.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "other",
+    "number": null,
+    "issue_date": "2026-10-21",
+    "due_date": null,
+    "supplier_name": null,
+    "supplier_code": null,
+    "supplier_iban": null,
+    "buyer_name": null,
+    "buyer_code": null,
+    "currency": "UAH",
+    "items": [],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": null
+  },
+  "issues": [
+    {
+      "code": "unsupported_type",
+      "message": "Не рахунок і не накладна",
+      "field": "doc_type"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 0.03,
+  "cost_usd": 0.0,
+  "approved": false
+}

@@ -1,0 +1,1724 @@
+{
+ "test/claude": {
+  "doc_001.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "vat_mismatch"
+    ],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "vat_mismatch"
+    ],
+    "wrong_fields": 0
+   }
+  },
+  "doc_002.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "doc_004.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 1
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 1
+   }
+  },
+  "doc_005.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "doc_007.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "date_order"
+    ],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "date_order"
+    ],
+    "wrong_fields": 0
+   }
+  },
+  "doc_008.jpg": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "doc_009.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "doc_010.jpg": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "not_in_text"
+    ],
+    "wrong_fields": 0
+   }
+  },
+  "doc_012.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "doc_017.jpg": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "not_in_text"
+    ],
+    "wrong_fields": 0
+   }
+  },
+  "doc_018.png": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "doc_020.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "doc_023.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "not_in_text"
+    ],
+    "wrong_fields": 0
+   }
+  },
+  "doc_024.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_code"
+    ],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_code",
+     "not_in_text"
+    ],
+    "wrong_fields": 0
+   }
+  },
+  "doc_025.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "doc_027.jpg": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "doc_028.png": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "doc_029.png": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "doc_030.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  }
+ },
+ "test/ollama": {
+  "doc_001.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "vat_mismatch"
+    ],
+    "wrong_fields": 2
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "not_in_text",
+     "vat_mismatch"
+    ],
+    "wrong_fields": 2
+   }
+  },
+  "doc_002.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 2
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "not_in_text"
+    ],
+    "wrong_fields": 2
+   }
+  },
+  "doc_004.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 1
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 1
+   }
+  },
+  "doc_005.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 1
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "not_in_text"
+    ],
+    "wrong_fields": 1
+   }
+  },
+  "doc_007.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "date_order"
+    ],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "date_order"
+    ],
+    "wrong_fields": 0
+   }
+  },
+  "doc_008.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_iban"
+    ],
+    "wrong_fields": 1
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_iban",
+     "not_in_text"
+    ],
+    "wrong_fields": 1
+   }
+  },
+  "doc_009.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_iban"
+    ],
+    "wrong_fields": 1
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_iban",
+     "not_in_text"
+    ],
+    "wrong_fields": 1
+   }
+  },
+  "doc_010.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_code"
+    ],
+    "wrong_fields": 2
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_code",
+     "not_in_text"
+    ],
+    "wrong_fields": 2
+   }
+  },
+  "doc_012.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "doc_017.jpg": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 1
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 1
+   }
+  },
+  "doc_018.png": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_iban"
+    ],
+    "wrong_fields": 2
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_iban",
+     "not_in_text"
+    ],
+    "wrong_fields": 2
+   }
+  },
+  "doc_020.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 1
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "not_in_text"
+    ],
+    "wrong_fields": 1
+   }
+  },
+  "doc_023.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_iban"
+    ],
+    "wrong_fields": 3
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_iban",
+     "not_in_text"
+    ],
+    "wrong_fields": 3
+   }
+  },
+  "doc_024.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_code"
+    ],
+    "wrong_fields": 1
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_code",
+     "not_in_text"
+    ],
+    "wrong_fields": 1
+   }
+  },
+  "doc_025.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 3
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "not_in_text"
+    ],
+    "wrong_fields": 3
+   }
+  },
+  "doc_027.jpg": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 1
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "not_in_text"
+    ],
+    "wrong_fields": 1
+   }
+  },
+  "doc_028.png": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 1
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "not_in_text"
+    ],
+    "wrong_fields": 1
+   }
+  },
+  "doc_029.png": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_iban"
+    ],
+    "wrong_fields": 3
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_iban",
+     "not_in_text"
+    ],
+    "wrong_fields": 3
+   }
+  },
+  "doc_030.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  }
+ },
+ "test/baseline": {
+  "doc_001.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 24
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "missing_field",
+     "suspect_letters"
+    ],
+    "wrong_fields": 24
+   }
+  },
+  "doc_002.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 49
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 49
+   }
+  },
+  "doc_004.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 5
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 5
+   }
+  },
+  "doc_005.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "doc_007.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 20
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 20
+   }
+  },
+  "doc_008.jpg": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 3
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 3
+   }
+  },
+  "doc_009.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 23
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 23
+   }
+  },
+  "doc_010.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 20
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "suspect_letters",
+     "unsupported_type"
+    ],
+    "wrong_fields": 20
+   }
+  },
+  "doc_012.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "doc_017.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 27
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "missing_field",
+     "suspect_letters"
+    ],
+    "wrong_fields": 27
+   }
+  },
+  "doc_018.png": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 1
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "suspect_letters"
+    ],
+    "wrong_fields": 1
+   }
+  },
+  "doc_020.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "doc_023.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 27
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "suspect_letters",
+     "unsupported_type"
+    ],
+    "wrong_fields": 27
+   }
+  },
+  "doc_024.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_code",
+     "missing_field"
+    ],
+    "wrong_fields": 25
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_code",
+     "missing_field",
+     "suspect_letters"
+    ],
+    "wrong_fields": 25
+   }
+  },
+  "doc_025.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 45
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 45
+   }
+  },
+  "doc_027.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 8
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "missing_field",
+     "suspect_letters"
+    ],
+    "wrong_fields": 8
+   }
+  },
+  "doc_028.png": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 30
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "missing_field",
+     "suspect_letters"
+    ],
+    "wrong_fields": 30
+   }
+  },
+  "doc_029.png": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 3
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 3
+   }
+  },
+  "doc_030.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 4
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "missing_field",
+     "suspect_letters"
+    ],
+    "wrong_fields": 4
+   }
+  }
+ },
+ "holdout/claude": {
+  "hold_001.jpg": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "hold_002.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "hold_003.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "total_mismatch"
+    ],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "total_mismatch"
+    ],
+    "wrong_fields": 0
+   }
+  },
+  "hold_004.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "missing_field",
+     "not_in_text"
+    ],
+    "wrong_fields": 0
+   }
+  },
+  "hold_005.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 0
+   }
+  },
+  "hold_006.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "line_amount_mismatch"
+    ],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "line_amount_mismatch"
+    ],
+    "wrong_fields": 0
+   }
+  },
+  "hold_007.jpg": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "hold_008.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "duplicate"
+    ],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "duplicate"
+    ],
+    "wrong_fields": 0
+   }
+  },
+  "hold_009.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_code"
+    ],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_code"
+    ],
+    "wrong_fields": 0
+   }
+  },
+  "hold_010.png": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 0
+   }
+  },
+  "hold_011.jpg": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "hold_012.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "hold_013.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "missing_field",
+     "not_in_text"
+    ],
+    "wrong_fields": 0
+   }
+  },
+  "hold_014.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "line_amount_mismatch"
+    ],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "line_amount_mismatch",
+     "not_in_text"
+    ],
+    "wrong_fields": 0
+   }
+  },
+  "hold_015.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "hold_016.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "hold_017.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "missing_field",
+     "not_in_text"
+    ],
+    "wrong_fields": 0
+   }
+  },
+  "hold_018.jpg": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  }
+ },
+ "holdout/ollama": {
+  "hold_001.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_iban"
+    ],
+    "wrong_fields": 1
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_iban",
+     "not_in_text"
+    ],
+    "wrong_fields": 1
+   }
+  },
+  "hold_002.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_code"
+    ],
+    "wrong_fields": 3
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_code",
+     "not_extracted",
+     "not_in_text"
+    ],
+    "wrong_fields": 3
+   }
+  },
+  "hold_003.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_iban",
+     "total_mismatch"
+    ],
+    "wrong_fields": 1
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_iban",
+     "not_in_text",
+     "total_mismatch"
+    ],
+    "wrong_fields": 1
+   }
+  },
+  "hold_004.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "vat_mismatch"
+    ],
+    "wrong_fields": 10
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "not_in_text",
+     "vat_mismatch"
+    ],
+    "wrong_fields": 10
+   }
+  },
+  "hold_005.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 6
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 6
+   }
+  },
+  "hold_006.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "items_sum_mismatch"
+    ],
+    "wrong_fields": 7
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "items_sum_mismatch",
+     "not_in_text"
+    ],
+    "wrong_fields": 7
+   }
+  },
+  "hold_007.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_iban",
+     "items_sum_mismatch",
+     "line_amount_mismatch",
+     "total_mismatch",
+     "vat_mismatch"
+    ],
+    "wrong_fields": 6
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_iban",
+     "items_sum_mismatch",
+     "line_amount_mismatch",
+     "not_in_text",
+     "total_mismatch",
+     "vat_mismatch"
+    ],
+    "wrong_fields": 6
+   }
+  },
+  "hold_008.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_code",
+     "duplicate"
+    ],
+    "wrong_fields": 5
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_code",
+     "duplicate",
+     "not_extracted",
+     "not_in_text"
+    ],
+    "wrong_fields": 5
+   }
+  },
+  "hold_009.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_code"
+    ],
+    "wrong_fields": 1
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_code"
+    ],
+    "wrong_fields": 1
+   }
+  },
+  "hold_010.png": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_code",
+     "items_sum_mismatch",
+     "vat_mismatch"
+    ],
+    "wrong_fields": 13
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_code",
+     "items_sum_mismatch",
+     "not_in_text",
+     "vat_mismatch"
+    ],
+    "wrong_fields": 13
+   }
+  },
+  "hold_011.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_code"
+    ],
+    "wrong_fields": 2
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_code"
+    ],
+    "wrong_fields": 2
+   }
+  },
+  "hold_012.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_iban"
+    ],
+    "wrong_fields": 2
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_iban",
+     "not_in_text"
+    ],
+    "wrong_fields": 2
+   }
+  },
+  "hold_013.jpg": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 3
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "not_in_text"
+    ],
+    "wrong_fields": 3
+   }
+  },
+  "hold_014.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "line_amount_mismatch"
+    ],
+    "wrong_fields": 9
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "line_amount_mismatch",
+     "not_extracted",
+     "not_in_text"
+    ],
+    "wrong_fields": 9
+   }
+  },
+  "hold_015.pdf": {
+   "before": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   },
+   "after": {
+    "status": "accepted",
+    "issues": [],
+    "wrong_fields": 0
+   }
+  },
+  "hold_016.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_iban"
+    ],
+    "wrong_fields": 2
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_iban",
+     "not_in_text"
+    ],
+    "wrong_fields": 2
+   }
+  },
+  "hold_017.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 3
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "missing_field",
+     "not_in_text"
+    ],
+    "wrong_fields": 3
+   }
+  },
+  "hold_018.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "bad_iban"
+    ],
+    "wrong_fields": 1
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "bad_iban",
+     "not_in_text"
+    ],
+    "wrong_fields": 1
+   }
+  }
+ },
+ "holdout/baseline": {
+  "hold_001.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 21
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "suspect_letters",
+     "unsupported_type"
+    ],
+    "wrong_fields": 21
+   }
+  },
+  "hold_002.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 15
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 15
+   }
+  },
+  "hold_003.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 31
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 31
+   }
+  },
+  "hold_004.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 19
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "suspect_letters",
+     "unsupported_type"
+    ],
+    "wrong_fields": 19
+   }
+  },
+  "hold_005.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 6
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "suspect_letters",
+     "unsupported_type"
+    ],
+    "wrong_fields": 6
+   }
+  },
+  "hold_006.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 29
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 29
+   }
+  },
+  "hold_007.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "line_amount_mismatch",
+     "missing_field"
+    ],
+    "wrong_fields": 50
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "line_amount_mismatch",
+     "missing_field"
+    ],
+    "wrong_fields": 50
+   }
+  },
+  "hold_008.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "duplicate",
+     "missing_field"
+    ],
+    "wrong_fields": 17
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "duplicate",
+     "missing_field"
+    ],
+    "wrong_fields": 17
+   }
+  },
+  "hold_009.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 30
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 30
+   }
+  },
+  "hold_010.png": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 17
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 17
+   }
+  },
+  "hold_011.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 11
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "missing_field",
+     "suspect_letters"
+    ],
+    "wrong_fields": 11
+   }
+  },
+  "hold_012.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 9
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 9
+   }
+  },
+  "hold_013.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 31
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 31
+   }
+  },
+  "hold_014.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "missing_field"
+    ],
+    "wrong_fields": 18
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "missing_field",
+     "not_extracted"
+    ],
+    "wrong_fields": 18
+   }
+  },
+  "hold_015.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 115
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 115
+   }
+  },
+  "hold_016.pdf": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "items_sum_mismatch",
+     "line_amount_mismatch",
+     "missing_field"
+    ],
+    "wrong_fields": 75
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "items_sum_mismatch",
+     "line_amount_mismatch",
+     "missing_field"
+    ],
+    "wrong_fields": 75
+   }
+  },
+  "hold_017.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 23
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 23
+   }
+  },
+  "hold_018.jpg": {
+   "before": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 26
+   },
+   "after": {
+    "status": "review",
+    "issues": [
+     "unsupported_type"
+    ],
+    "wrong_fields": 26
+   }
+  }
+ }
+}

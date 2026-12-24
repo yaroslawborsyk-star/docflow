@@ -1,0 +1,70 @@
+name: ci
+on:
+  push:
+  pull_request:
+  workflow_dispatch: # a "Run workflow" button on the Actions page
+permissions:
+  contents: read
+defaults:
+  run:
+    shell: bash # unlike the default, fails when any part of a pipe fails
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - run: pipx install uv==0.14.0
+      - run: uvx ruff@0.17.8 check
+      - run: uv sync --frozen --extra dev --python 3.12
+      - uses: actions/cache@v6
+        with:
+          path: models
+          key: ocr-models-${{ hashFiles('uv.lock') }}
+      - name: Download OCR models if they are not cached
+        run: |
+          for try in 1 2 3; do
+            uv run --no-sync python -c "from pathlib import Path; from docflow.reader import load; load(Path('data/samples/doc_022.jpg'), Path('models'))" && exit 0
+            sleep 15
+          done
+          exit 1
+      - run: uv run --no-sync pytest -q
+
+  docker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker compose build docflow
+
+      # 30 files, one of them a byte copy. How many are accepted depends on OCR, so only the sum is fixed.
+      - name: Demo from scratch
+        run: |
+          docker compose run --rm -T docflow demo
+          docker compose run --rm -T docflow status | tee status.txt
+          grep -Ex 'Помилка +0' status.txt
+          grep -Fx 'excel: доставлено 29' status.txt
+          test -s var/documents.xlsx
+          test -O var/documents.xlsx # belongs to whoever cloned the repository, not to root
+
+      - name: A second run adds nothing
+        run: |
+          sha256sum var/documents.xlsx > before.txt
+          docker compose run --rm -T docflow demo | tee second.txt
+          grep -Fx 'вже оброблено раніше: 30' second.txt
+          docker compose run --rm -T docflow status | diff status.txt -
+          sha256sum --check before.txt
+
+      # An extra line at the end makes it a new file; the worker has to pick it up by itself.
+      - name: Scheduled worker with the Prefect server
+        run: |
+          { cat data/samples/doc_003.pdf; echo; } > inbox/new.pdf
+          docker compose up --detach --wait --wait-timeout 240
+          for try in $(seq 30); do
+            sleep 10
+            docker compose run --rm -T docflow status | grep -Fx 'excel: доставлено 30' && exit 0
+          done
+          exit 1
+
+      - if: failure()
+        run: docker compose logs --tail 200

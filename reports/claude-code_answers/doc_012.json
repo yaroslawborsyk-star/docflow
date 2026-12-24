@@ -1,0 +1,32 @@
+{
+ "doc_type": "delivery_note",
+ "number": "ВН-00817",
+ "issue_date": "2026-09-15",
+ "due_date": null,
+ "supplier_name": "ТОВ «Зразковий Обрій»",
+ "supplier_code": "99413983",
+ "supplier_iban": "UA129999992539584322883231652",
+ "buyer_name": "ПП «Синій Жолудь»",
+ "buyer_code": "99158663",
+ "currency": "UAH",
+ "items": [
+  {
+   "name": "Цукор білий кристалічний",
+   "unit": "кг",
+   "quantity": 150,
+   "unit_price": 29.4,
+   "amount": 4410.0
+  },
+  {
+   "name": "Кава в зернах, 1 кг",
+   "unit": "уп.",
+   "quantity": 3,
+   "unit_price": 678.5,
+   "amount": 2035.5
+  }
+ ],
+ "subtotal": 6445.5,
+ "vat_rate": 20,
+ "vat_amount": 1289.1,
+ "total": 7734.6
+}

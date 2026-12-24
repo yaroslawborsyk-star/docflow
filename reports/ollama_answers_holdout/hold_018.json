@@ -1,0 +1,60 @@
+{
+  "doc_id": "aeb978ea8c659bc258c1365abd0a33df8cfb22d5d3d243cce9ea2afbbc94aed3",
+  "filename": "hold_018.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "invoice",
+    "number": "INV-2026-0098",
+    "issue_date": "2026-10-27",
+    "due_date": "2026-11-06",
+    "supplier_name": "Фізична особа-підприємець Борщівник Ганна Левківна",
+    "supplier_code": "9987274600",
+    "supplier_iban": "UA36 9999 9999 1385 3587 6052 3596 4",
+    "buyer_name": "ТОВ «Готель «Сонна Видра»",
+    "buyer_code": "99399119",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Поштова фартухів за ескізом",
+        "unit": "шт",
+        "quantity": 25.0,
+        "unit_price": 385.0,
+        "amount": 9625.0
+      },
+      {
+        "name": "Вишивка логотипу до 10 см",
+        "unit": "шт",
+        "quantity": 25.0,
+        "unit_price": 95.0,
+        "amount": 2375.0
+      },
+      {
+        "name": "Доставка кур'єром",
+        "unit": "посл.",
+        "quantity": 1.0,
+        "unit_price": 180.0,
+        "amount": 180.0
+      }
+    ],
+    "subtotal": 12180.0,
+    "vat_rate": 0.0,
+    "vat_amount": 0.0,
+    "total": 12180.0
+  },
+  "issues": [
+    {
+      "code": "bad_iban",
+      "message": "IBAN UA36 9999 9999 1385 3587 6052 3596 4 не проходить контрольну суму",
+      "field": "supplier_iban"
+    },
+    {
+      "code": "not_in_text",
+      "message": "IBAN UA36 9999 9999 1385 3587 6052 3596 4 не знайдено в тексті, натомість є UA369999999913853587605235964",
+      "field": "supplier_iban"
+    }
+  ],
+  "extractor": "ollama:qwen3.5:4b-q4_K_M",
+  "seconds": 141.9,
+  "cost_usd": 0.0,
+  "approved": false
+}

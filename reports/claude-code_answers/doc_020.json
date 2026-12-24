@@ -1,0 +1,60 @@
+{
+ "doc_type": "invoice",
+ "number": "РН-00816",
+ "issue_date": "2026-09-24",
+ "due_date": "2026-09-29",
+ "supplier_name": "ТОВ «Дзвінка Підкова»",
+ "supplier_code": "99663496",
+ "supplier_iban": "UA799999994461175136670728993",
+ "buyer_name": "ПрАТ «Умовний Млин»",
+ "buyer_code": "99125830",
+ "currency": "UAH",
+ "items": [
+  {
+   "name": "Парацетамол, табл. 500 мг №10",
+   "unit": "уп.",
+   "quantity": 30,
+   "unit_price": 21.6,
+   "amount": 648.0
+  },
+  {
+   "name": "Вітамін С, табл. шипучі №20",
+   "unit": "уп.",
+   "quantity": 12,
+   "unit_price": 95.05,
+   "amount": 1140.6
+  },
+  {
+   "name": "Шприц одноразовий 5 мл",
+   "unit": "шт",
+   "quantity": 800,
+   "unit_price": 4.35,
+   "amount": 3480.0
+  },
+  {
+   "name": "Розчин натрію хлориду 0,9% 200 мл",
+   "unit": "фл.",
+   "quantity": 50,
+   "unit_price": 40.95,
+   "amount": 2047.5
+  },
+  {
+   "name": "Бинт марлевий стерильний 7х14",
+   "unit": "шт",
+   "quantity": 150,
+   "unit_price": 18.3,
+   "amount": 2745.0
+  },
+  {
+   "name": "Пластир бактерицидний, набір",
+   "unit": "уп.",
+   "quantity": 45,
+   "unit_price": 55.65,
+   "amount": 2504.25
+  }
+ ],
+ "subtotal": 12565.35,
+ "vat_rate": 7,
+ "vat_amount": 879.57,
+ "total": 13444.92
+}

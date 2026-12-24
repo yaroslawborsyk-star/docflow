@@ -1,0 +1,49 @@
+{
+  "doc_id": "78f81cd1af94d980a694d62f09cef743f1a91ae178ddb6421ec7bbed214e2a7d",
+  "filename": "doc_027.jpg",
+  "status": "accepted",
+  "document": {
+    "doc_type": "invoice",
+    "number": "325/10",
+    "issue_date": "2026-10-02",
+    "due_date": null,
+    "supplier_name": "ТОВ «Лазурна Шестерня»",
+    "supplier_code": "99560023",
+    "supplier_iban": "UA739999996908866414425396426",
+    "buyer_name": "ТОВ «Малиновий Маяк»",
+    "buyer_code": "99569811",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Прибирання офісних приміщень",
+        "unit": "м²",
+        "quantity": 260.0,
+        "unit_price": 24.4,
+        "amount": 6344.0
+      },
+      {
+        "name": "Монтаж кондиціонера",
+        "unit": "послуга",
+        "quantity": 2.0,
+        "unit_price": 3894.0,
+        "amount": 7788.0
+      },
+      {
+        "name": "Консультаційні послуги з налаштування мереж",
+        "unit": "год",
+        "quantity": 3.0,
+        "unit_price": 777.65,
+        "amount": 2332.95
+      }
+    ],
+    "subtotal": 16464.95,
+    "vat_rate": 20.0,
+    "vat_amount": 3292.99,
+    "total": 19757.94
+  },
+  "issues": [],
+  "extractor": "ollama:qwen3.5:4b-q4_K_M",
+  "seconds": 205.31,
+  "cost_usd": 0.0,
+  "approved": false
+}

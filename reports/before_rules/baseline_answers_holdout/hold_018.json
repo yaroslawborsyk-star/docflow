@@ -1,0 +1,33 @@
+{
+  "doc_id": "aeb978ea8c659bc258c1365abd0a33df8cfb22d5d3d243cce9ea2afbbc94aed3",
+  "filename": "hold_018.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "other",
+    "number": null,
+    "issue_date": "2026-10-27",
+    "due_date": null,
+    "supplier_name": null,
+    "supplier_code": null,
+    "supplier_iban": "UA369999999913853587605235964",
+    "buyer_name": null,
+    "buyer_code": null,
+    "currency": "UAH",
+    "items": [],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": null
+  },
+  "issues": [
+    {
+      "code": "unsupported_type",
+      "message": "Не рахунок і не накладна",
+      "field": "doc_type"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 15.48,
+  "cost_usd": 0.0,
+  "approved": false
+}

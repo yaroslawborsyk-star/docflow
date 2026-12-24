@@ -1,0 +1,58 @@
+{
+  "doc_id": "adfff56fd002a1e9c67890bd3c94b5868a85177d0209427923b866871b335159",
+  "filename": "doc_025.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": null,
+    "issue_date": "2026-11-09",
+    "due_date": null,
+    "supplier_name": "ПП «Бурштиновий Кит»",
+    "supplier_code": "99819643",
+    "supplier_iban": "UA919999999945779672198629453",
+    "buyer_name": "ПП «Жовта Парасоля»",
+    "buyer_code": "99204877",
+    "currency": "UAH",
+    "items": [],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": null
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Номер» (number)",
+      "field": "number"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума без ПДВ» (subtotal)",
+      "field": "subtotal"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Ставка ПДВ» (vat_rate)",
+      "field": "vat_rate"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума ПДВ» (vat_amount)",
+      "field": "vat_amount"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Разом» (total)",
+      "field": "total"
+    },
+    {
+      "code": "missing_field",
+      "message": "Немає жодної позиції",
+      "field": "items"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 0.03,
+  "cost_usd": 0.0,
+  "approved": false
+}

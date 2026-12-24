@@ -1,0 +1,60 @@
+{
+  "doc_id": "01fc19a203f6bff076fa55c455aef38a7f36a01d34a40faa5b9b25cd2fc63cc6",
+  "filename": "doc_029.png",
+  "status": "review",
+  "document": {
+    "doc_type": "invoice",
+    "number": "275",
+    "issue_date": "2026-11-16",
+    "due_date": "2026-11-21",
+    "supplier_name": "ТОВ«Квантова Бджілка»",
+    "supplier_code": "99370446",
+    "supplier_iban": "UA739999990952686779908959074",
+    "buyer_name": "ТОВ«Хмарна Комора»",
+    "buyer_code": "99096927",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Кабель ВВГнг 3x2.5",
+        "unit": "м",
+        "quantity": 250.0,
+        "unit_price": 60.35,
+        "amount": 15087.5
+      },
+      {
+        "name": "Гіпсокартон 12,5 мм 1200х2500",
+        "unit": null,
+        "quantity": 15.0,
+        "unit_price": 286.85,
+        "amount": 4302.75
+      },
+      {
+        "name": "Плитка керамічна 30х60",
+        "unit": null,
+        "quantity": 18.36,
+        "unit_price": 414.1,
+        "amount": 7602.88
+      }
+    ],
+    "subtotal": 26993.13,
+    "vat_rate": 20.0,
+    "vat_amount": 5398.63,
+    "total": 32391.76
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Рядок 2: немає одиниці виміру",
+      "field": "items[1]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 3: немає одиниці виміру",
+      "field": "items[2]"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 4.34,
+  "cost_usd": 0.0,
+  "approved": false
+}

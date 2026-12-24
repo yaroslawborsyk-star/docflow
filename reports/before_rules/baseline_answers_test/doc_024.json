@@ -1,0 +1,63 @@
+{
+  "doc_id": "d733cf30bae5f508879de76a05f25359dc30e6ae5d4a9aa2604f0ae850fea007",
+  "filename": "doc_024.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "invoice",
+    "number": null,
+    "issue_date": "2026-09-08",
+    "due_date": null,
+    "supplier_name": "ТОВ «Вигадана Нива»",
+    "supplier_code": "99042541",
+    "supplier_iban": "UA359999995966320741326283076",
+    "buyer_name": "ТОВ«Тестова Криниця",
+    "buyer_code": "99516450",
+    "currency": "UAH",
+    "items": [],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": null
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Номер» (number)",
+      "field": "number"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума без ПДВ» (subtotal)",
+      "field": "subtotal"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Ставка ПДВ» (vat_rate)",
+      "field": "vat_rate"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума ПДВ» (vat_amount)",
+      "field": "vat_amount"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Разом» (total)",
+      "field": "total"
+    },
+    {
+      "code": "missing_field",
+      "message": "Немає жодної позиції",
+      "field": "items"
+    },
+    {
+      "code": "bad_code",
+      "message": "Код 99516450 не проходить контрольну суму",
+      "field": "buyer_code"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 2.99,
+  "cost_usd": 0.0,
+  "approved": false
+}

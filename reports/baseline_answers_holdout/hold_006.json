@@ -1,0 +1,53 @@
+{
+  "doc_id": "ad3b5dd1ebdbbbbe9d3a7bd81343b6c55f7c43d2c6db8fd3390f15eccf09e4d7",
+  "filename": "hold_006.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "invoice",
+    "number": "КЕ/652",
+    "issue_date": "2026-10-21",
+    "due_date": null,
+    "supplier_name": "ТОВ «Кавуновий Експрес»",
+    "supplier_code": "99129704",
+    "supplier_iban": "UA039999993038007954415363217",
+    "buyer_name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «ГРЕЧАНИЙ АСТРОНАВТ»",
+    "buyer_code": "99145755",
+    "currency": "UAH",
+    "items": [],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": null
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума без ПДВ» (subtotal)",
+      "field": "subtotal"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Ставка ПДВ» (vat_rate)",
+      "field": "vat_rate"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума ПДВ» (vat_amount)",
+      "field": "vat_amount"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Разом» (total)",
+      "field": "total"
+    },
+    {
+      "code": "missing_field",
+      "message": "Немає жодної позиції",
+      "field": "items"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 0.05,
+  "cost_usd": 0.0,
+  "approved": false
+}

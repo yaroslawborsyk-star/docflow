@@ -1,0 +1,49 @@
+{
+  "doc_id": "1d8fd1de96dca4070cc1131065ac3e9309981981497e172d8cc77f526832dead",
+  "filename": "hold_001.jpg",
+  "status": "accepted",
+  "document": {
+    "doc_type": "invoice",
+    "number": "47",
+    "issue_date": "2026-12-07",
+    "due_date": null,
+    "supplier_name": "ФОП Хмароплет Оксана Дмитрівна",
+    "supplier_code": "9911489827",
+    "supplier_iban": "UA329999999443369189831649850",
+    "buyer_name": "ПП «Три Табуретки»",
+    "buyer_code": "99876424",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Предметна фотозйомка, пакет «Каталог»",
+        "unit": null,
+        "quantity": 48.0,
+        "unit_price": 145.0,
+        "amount": 6960.0
+      },
+      {
+        "name": "Ретушування фотографій",
+        "unit": null,
+        "quantity": 48.0,
+        "unit_price": 65.0,
+        "amount": 3120.0
+      },
+      {
+        "name": "Оренда студії, година",
+        "unit": null,
+        "quantity": 4.0,
+        "unit_price": 550.0,
+        "amount": 2200.0
+      }
+    ],
+    "subtotal": 12280.0,
+    "vat_rate": 0.0,
+    "vat_amount": 0.0,
+    "total": 12280.0
+  },
+  "issues": [],
+  "extractor": "claude:claude-opus-5-6",
+  "seconds": 9.11,
+  "cost_usd": null,
+  "approved": false
+}

@@ -1,0 +1,141 @@
+{
+  "extractor": "baseline",
+  "split": "holdout",
+  "documents": 18,
+  "field_accuracy": [
+    201,
+    744
+  ],
+  "perfect_documents": [
+    0,
+    18
+  ],
+  "defects_caught": [
+    2,
+    6
+  ],
+  "defects_caught_exact": [
+    0,
+    2
+  ],
+  "clean_auto_accepted": [
+    0,
+    12
+  ],
+  "accepted_with_errors": [
+    0,
+    0
+  ],
+  "file_duplicates_skipped": 0,
+  "median_seconds": 2.4800000000000004,
+  "max_seconds": 4.01,
+  "cost_usd": 0.0,
+  "by_field": {
+    "doc_type": [
+      9,
+      18
+    ],
+    "number": [
+      7,
+      17
+    ],
+    "issue_date": [
+      16,
+      18
+    ],
+    "supplier_name": [
+      7,
+      18
+    ],
+    "supplier_code": [
+      10,
+      18
+    ],
+    "supplier_iban": [
+      14,
+      16
+    ],
+    "buyer_name": [
+      5,
+      18
+    ],
+    "buyer_code": [
+      9,
+      18
+    ],
+    "currency": [
+      16,
+      16
+    ],
+    "subtotal": [
+      5,
+      15
+    ],
+    "vat_rate": [
+      3,
+      17
+    ],
+    "vat_amount": [
+      6,
+      17
+    ],
+    "total": [
+      6,
+      18
+    ],
+    "items.name": [
+      9,
+      107
+    ],
+    "items.quantity": [
+      14,
+      107
+    ],
+    "items.unit_price": [
+      13,
+      99
+    ],
+    "items.amount": [
+      27,
+      99
+    ],
+    "items.unit": [
+      24,
+      104
+    ],
+    "due_date": [
+      1,
+      4
+    ]
+  },
+  "by_quality": {
+    "bad_scan": [
+      85,
+      301
+    ],
+    "scan": [
+      38,
+      106
+    ],
+    "digital": [
+      78,
+      337
+    ]
+  },
+  "by_layout": {
+    "known": {
+      "documents": 0,
+      "field_accuracy": [
+        0,
+        0
+      ]
+    },
+    "new": {
+      "documents": 18,
+      "field_accuracy": [
+        201,
+        744
+      ]
+    }
+  }
+}

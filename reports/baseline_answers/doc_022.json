@@ -1,0 +1,60 @@
+{
+  "doc_id": "593ca19fd3b3544b636e26c6a3d2333377f6d1c65f034e04d91b51a2d867427d",
+  "filename": "doc_022.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": null,
+    "issue_date": "2026-10-27",
+    "due_date": null,
+    "supplier_name": "ТОВ «Мідний Їжачок»",
+    "supplier_code": "99018784",
+    "supplier_iban": "UA539999993907857553746863044",
+    "buyer_name": "ПрАТ «Казковий Елеватор»",
+    "buyer_code": "99102705",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Блокнот А5 на пружині, 96 арк.",
+        "unit": "шт",
+        "quantity": 40.0,
+        "unit_price": 52.1,
+        "amount": 2084.0
+      },
+      {
+        "name": "Клавиатура дротова USB",
+        "unit": "шт",
+        "quantity": 3.0,
+        "unit_price": 539.35,
+        "amount": 1618.05
+      },
+      {
+        "name": "Скотч пакувальний 48 мм х 66 м",
+        "unit": "рул.",
+        "quantity": 72.0,
+        "unit_price": 44.95,
+        "amount": 3236.4
+      }
+    ],
+    "subtotal": 6938.45,
+    "vat_rate": 20.0,
+    "vat_amount": 1387.69,
+    "total": 8326.14
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Номер» (number)",
+      "field": "number"
+    },
+    {
+      "code": "suspect_letters",
+      "message": "У тексті майже немає літери «і»: її, ймовірно, прочитано як «и». Звірте назви",
+      "field": null
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 2.92,
+  "cost_usd": 0.0,
+  "approved": false
+}

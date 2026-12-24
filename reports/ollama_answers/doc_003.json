@@ -1,0 +1,77 @@
+{
+  "doc_id": "1b899729497991acbc51ec639fc67af24472816b27a5a721ec80e09d5dbc388c",
+  "filename": "doc_003.pdf",
+  "status": "accepted",
+  "document": {
+    "doc_type": "invoice",
+    "number": "2026-0933",
+    "issue_date": "2026-12-02",
+    "due_date": null,
+    "supplier_name": "ПП «Кленовий Компас»",
+    "supplier_code": "99352827",
+    "supplier_iban": "UA779999996518867514744071944",
+    "buyer_name": "ПП «Срібна Черепаха»",
+    "buyer_code": "99219904",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Клавіатура дротова USB",
+        "unit": "шт",
+        "quantity": 3.0,
+        "unit_price": 503.55,
+        "amount": 1510.65
+      },
+      {
+        "name": "Скотч пакувальний 48 мм х 66 м",
+        "unit": "рул.",
+        "quantity": 72.0,
+        "unit_price": 31.3,
+        "amount": 2253.6
+      },
+      {
+        "name": "Маркер перманентний чорний",
+        "unit": "шт",
+        "quantity": 30.0,
+        "unit_price": 36.15,
+        "amount": 1084.5
+      },
+      {
+        "name": "Блокнот А5 на пружині, 96 ark.",
+        "unit": "шт",
+        "quantity": 40.0,
+        "unit_price": 72.6,
+        "amount": 2904.0
+      },
+      {
+        "name": "Папір офісний А4, 80 г/м², 500 ark.",
+        "unit": "пач.",
+        "quantity": 20.0,
+        "unit_price": 215.55,
+        "amount": 4311.0
+      },
+      {
+        "name": "Ручка кулькова синя",
+        "unit": "шт",
+        "quantity": 200.0,
+        "unit_price": 11.9,
+        "amount": 2380.0
+      },
+      {
+        "name": "Конверт поштовий С5",
+        "unit": "уп.",
+        "quantity": 3.0,
+        "unit_price": 111.6,
+        "amount": 334.8
+      }
+    ],
+    "subtotal": 14778.55,
+    "vat_rate": 20.0,
+    "vat_amount": 2955.71,
+    "total": 17734.26
+  },
+  "issues": [],
+  "extractor": "ollama:qwen3.5:4b-q4_K_M",
+  "seconds": 106.75,
+  "cost_usd": 0.0,
+  "approved": false
+}

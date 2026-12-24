@@ -1,0 +1,33 @@
+# Secrets and settings
+.env
+.env.*
+!.env.example
+secrets/
+
+# Working data: documents, state, results, downloaded OCR models
+inbox/
+var/
+models/
+
+# Environment, tools, caches
+.venv/
+.tools/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+
+# System, editor and stray files
+.DS_Store
+._*
+.idea/
+.vscode/
+.claude/
+*.log
+*.tar.gz
+*.tgz
+*.zip

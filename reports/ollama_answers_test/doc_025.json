@@ -1,0 +1,84 @@
+{
+  "doc_id": "adfff56fd002a1e9c67890bd3c94b5868a85177d0209427923b866871b335159",
+  "filename": "doc_025.pdf",
+  "status": "accepted",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": "335-B",
+    "issue_date": "2026-11-09",
+    "due_date": null,
+    "supplier_name": "ПП «Бурштиновий Кит»",
+    "supplier_code": "99819643",
+    "supplier_iban": "UA919999999945779672198629453",
+    "buyer_name": "ПП «Жовта Парасоля»",
+    "buyer_code": "99204877",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Фарба водоємulsійна біла, 10 л",
+        "unit": "відро",
+        "quantity": 2.0,
+        "unit_price": 952.0,
+        "amount": 1904.0
+      },
+      {
+        "name": "Грунтовка глибокого проникнення",
+        "unit": "л",
+        "quantity": 50.0,
+        "unit_price": 63.0,
+        "amount": 3150.0
+      },
+      {
+        "name": "Гіпсокартон 12,5 мм 1200x2500",
+        "unit": "лист",
+        "quantity": 45.0,
+        "unit_price": 266.55,
+        "amount": 11994.75
+      },
+      {
+        "name": "Саморізи по металу 3,5x25",
+        "unit": "уп.",
+        "quantity": 10.0,
+        "unit_price": 86.1,
+        "amount": 861.0
+      },
+      {
+        "name": "Плитка керамічна 30x60",
+        "unit": "м²",
+        "quantity": 24.8,
+        "unit_price": 619.55,
+        "amount": 15364.84
+      },
+      {
+        "name": "Пісок річковий митий",
+        "unit": "т",
+        "quantity": 7.2,
+        "unit_price": 609.45,
+        "amount": 4388.04
+      },
+      {
+        "name": "Кабель ВВГнг 3х2,5",
+        "unit": "м",
+        "quantity": 100.0,
+        "unit_price": 73.05,
+        "amount": 7305.0
+      },
+      {
+        "name": "Цement ПЦ II/A-ШІ-500, мішок 25 кг",
+        "unit": "меш.",
+        "quantity": 40.0,
+        "unit_price": 148.4,
+        "amount": 5936.0
+      }
+    ],
+    "subtotal": 50903.63,
+    "vat_rate": 20.0,
+    "vat_amount": 10180.73,
+    "total": 61084.36
+  },
+  "issues": [],
+  "extractor": "ollama:qwen3.5:4b-q4_K_M",
+  "seconds": 349.21,
+  "cost_usd": 0.0,
+  "approved": false
+}

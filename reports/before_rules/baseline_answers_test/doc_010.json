@@ -1,0 +1,33 @@
+{
+  "doc_id": "a1b9dd6dce5df5ccca68bed7cd8290e0a717fb804d64841aab6f3ec5736a51ed",
+  "filename": "doc_010.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "other",
+    "number": null,
+    "issue_date": "2026-12-06",
+    "due_date": null,
+    "supplier_name": null,
+    "supplier_code": null,
+    "supplier_iban": "UA599999995274618283024848156",
+    "buyer_name": "ТОВ «Сонячний Макет»",
+    "buyer_code": null,
+    "currency": "UAH",
+    "items": [],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": null
+  },
+  "issues": [
+    {
+      "code": "unsupported_type",
+      "message": "Не рахунок і не накладна",
+      "field": "doc_type"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 1.88,
+  "cost_usd": 0.0,
+  "approved": false
+}

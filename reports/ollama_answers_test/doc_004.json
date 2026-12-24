@@ -1,0 +1,33 @@
+{
+  "doc_id": "606b414eb0232234927cf11622c051a8171f5691522b7cb4e702fa6a39e1693e",
+  "filename": "doc_004.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "other",
+    "number": null,
+    "issue_date": "2026-07-21",
+    "due_date": null,
+    "supplier_name": "ТОВ «Малиновий Маяк»",
+    "supplier_code": "99569811",
+    "supplier_iban": null,
+    "buyer_name": "ТОВ «Паперовий Журавель»",
+    "buyer_code": "99558463",
+    "currency": "UAH",
+    "items": [],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": null,
+    "total": 18450.0
+  },
+  "issues": [
+    {
+      "code": "unsupported_type",
+      "message": "Не рахунок і не накладна",
+      "field": "doc_type"
+    }
+  ],
+  "extractor": "ollama:qwen3.5:4b-q4_K_M",
+  "seconds": 26.28,
+  "cost_usd": 0.0,
+  "approved": false
+}

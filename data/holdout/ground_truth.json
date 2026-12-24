@@ -1,0 +1,1212 @@
+{
+  "note": "Fully synthetic data: every company, person, code, IBAN and amount is invented. Values are what is printed on the page, including seeded errors. Prices and sums printed only with VAT are null, because the schema asks for them without VAT.",
+  "documents": [
+    {
+      "file": "hold_001.jpg",
+      "split": "holdout",
+      "quality": "bad_scan",
+      "layout": "holdout_solo",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "47",
+        "issue_date": "2026-12-07",
+        "due_date": null,
+        "supplier_name": "ФОП Хмароплет Оксана Дмитрівна",
+        "supplier_code": "9911489827",
+        "supplier_iban": "UA329999999443369189831649850",
+        "buyer_name": "ПП «Три Табуретки»",
+        "buyer_code": "99876424",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Предметна фотозйомка, пакет «Каталог»",
+            "unit": null,
+            "quantity": 48.0,
+            "unit_price": 145.0,
+            "amount": 6960.0
+          },
+          {
+            "name": "Ретушування фотографій",
+            "unit": null,
+            "quantity": 48.0,
+            "unit_price": 65.0,
+            "amount": 3120.0
+          },
+          {
+            "name": "Оренда студії, година",
+            "unit": null,
+            "quantity": 4.0,
+            "unit_price": 550.0,
+            "amount": 2200.0
+          }
+        ],
+        "subtotal": 12280.0,
+        "vat_rate": 0.0,
+        "vat_amount": 0.0,
+        "total": 12280.0
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "hold_002.pdf",
+      "split": "holdout",
+      "quality": "scan",
+      "layout": "holdout_release",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": "1149",
+        "issue_date": "2026-09-08",
+        "due_date": null,
+        "supplier_name": "ПрАТ «Завод Крилатих Гайок»",
+        "supplier_code": "99413434",
+        "supplier_iban": "UA519999990717532332266911628",
+        "buyer_name": "ТОВ «Хмаровоз Логістика»",
+        "buyer_code": "99282895",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Арматура А500С d12",
+            "unit": "т",
+            "quantity": 1.35,
+            "unit_price": 28640.0,
+            "amount": 38664.0
+          },
+          {
+            "name": "Труба профільна 40х20х2 мм",
+            "unit": "м",
+            "quantity": 120.0,
+            "unit_price": 96.75,
+            "amount": 11610.0
+          },
+          {
+            "name": "Лист оцинкований 0,5х1250х2500",
+            "unit": "шт.",
+            "quantity": 16.0,
+            "unit_price": 948.2,
+            "amount": 15171.2
+          },
+          {
+            "name": "Електроди 3 мм, пачка 2,5 кг",
+            "unit": "пач.",
+            "quantity": 8.0,
+            "unit_price": 327.5,
+            "amount": 2620.0
+          },
+          {
+            "name": "Круг відрізний 125х1,2 мм",
+            "unit": "шт.",
+            "quantity": 75.0,
+            "unit_price": 24.6,
+            "amount": 1845.0
+          }
+        ],
+        "subtotal": 69910.2,
+        "vat_rate": 20.0,
+        "vat_amount": 13982.04,
+        "total": 83892.24
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "hold_003.pdf",
+      "split": "holdout",
+      "quality": "digital",
+      "layout": "holdout_online",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "INV-2026-0713",
+        "issue_date": "2026-09-30",
+        "due_date": "2026-10-14",
+        "supplier_name": "ТОВ «Цифровий Кіт Солюшнз»",
+        "supplier_code": "99596966",
+        "supplier_iban": "UA519999990503444467576875256",
+        "buyer_name": "ТОВ «Добрий Подорожник Мед»",
+        "buyer_code": "99833030",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Абонентська підтримка сайту (тариф «Бізнес»)",
+            "unit": "міс.",
+            "quantity": 3.0,
+            "unit_price": 4800.0,
+            "amount": 14400.0
+          },
+          {
+            "name": "Налаштування резервного копіювання",
+            "unit": "год.",
+            "quantity": 6.5,
+            "unit_price": 750.0,
+            "amount": 4875.0
+          },
+          {
+            "name": "Доопрацювання модуля онлайн-запису",
+            "unit": "год.",
+            "quantity": 14.0,
+            "unit_price": 920.0,
+            "amount": 12880.0
+          },
+          {
+            "name": "Хмарне сховище 500 ГБ",
+            "unit": "міс.",
+            "quantity": 3.0,
+            "unit_price": 389.5,
+            "amount": 1168.5
+          }
+        ],
+        "subtotal": 33323.5,
+        "vat_rate": 20.0,
+        "vat_amount": 6664.7,
+        "total": 40988.2
+      },
+      "expected_status": "review",
+      "expected_issues": [
+        "total_mismatch"
+      ]
+    },
+    {
+      "file": "hold_004.jpg",
+      "split": "holdout",
+      "quality": "bad_scan",
+      "layout": "holdout_gross",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "МП-1684",
+        "issue_date": "2026-12-10",
+        "due_date": null,
+        "supplier_name": "ТОВ «Добрий Подорожник Мед»",
+        "supplier_code": "99833030",
+        "supplier_iban": "UA799999998228868915668458044",
+        "buyer_name": "Приватний заклад «Ліцей «Рудий Їжак»",
+        "buyer_code": "99403507",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Рукавички оглядові латексні S, 50 пар",
+            "unit": "упак.",
+            "quantity": 20.0,
+            "unit_price": null,
+            "amount": null
+          },
+          {
+            "name": "Термометр електронний",
+            "unit": "шт.",
+            "quantity": 12.0,
+            "unit_price": null,
+            "amount": null
+          },
+          {
+            "name": "Серветки спиртові 65х30 мм, 100 шт.",
+            "unit": "упак.",
+            "quantity": 35.0,
+            "unit_price": null,
+            "amount": null
+          },
+          {
+            "name": "Тонометр автоматичний на плече",
+            "unit": "шт.",
+            "quantity": 2.0,
+            "unit_price": null,
+            "amount": null
+          }
+        ],
+        "subtotal": null,
+        "vat_rate": 7.0,
+        "vat_amount": 683.29,
+        "total": 10444.5
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "hold_005.jpg",
+      "split": "holdout",
+      "quality": "scan",
+      "layout": "holdout_payment",
+      "expected": {
+        "doc_type": "other",
+        "number": "508",
+        "issue_date": "2026-11-24",
+        "due_date": null,
+        "supplier_name": "ТОВ «Дубовий Равлик Трейд»",
+        "supplier_code": "99855847",
+        "supplier_iban": "UA579999993097287763983488747",
+        "buyer_name": "ФОП Тихосніг Юрій Остапович",
+        "buyer_code": "9912091630",
+        "currency": "UAH",
+        "items": [],
+        "subtotal": null,
+        "vat_rate": null,
+        "vat_amount": null,
+        "total": 27436.8
+      },
+      "expected_status": "review",
+      "expected_issues": [
+        "unsupported_type"
+      ]
+    },
+    {
+      "file": "hold_006.pdf",
+      "split": "holdout",
+      "quality": "digital",
+      "layout": "holdout_discount",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "КЕ/652",
+        "issue_date": "2026-10-21",
+        "due_date": null,
+        "supplier_name": "ТОВ «Кавуновий Експрес»",
+        "supplier_code": "99129704",
+        "supplier_iban": "UA039999993038007954415363217",
+        "buyer_name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «ГРЕЧАНИЙ АСТРОНАВТ»",
+        "buyer_code": "99145755",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Саджанець яблуні «Голден», 2-річний",
+            "unit": "шт.",
+            "quantity": 40.0,
+            "unit_price": 185.0,
+            "amount": 7030.0
+          },
+          {
+            "name": "Субстрат торф’яний, 70 л",
+            "unit": "мішок",
+            "quantity": 25.0,
+            "unit_price": 214.6,
+            "amount": 5365.0
+          },
+          {
+            "name": "Добриво мінеральне NPK 16-16-16",
+            "unit": "кг",
+            "quantity": 150.0,
+            "unit_price": 38.45,
+            "amount": 5479.12
+          },
+          {
+            "name": "Агроволокно біле 23 г/м², 3,2х100 м",
+            "unit": "рул.",
+            "quantity": 3.0,
+            "unit_price": 1196.0,
+            "amount": 3408.6
+          },
+          {
+            "name": "Шпагат джутовий 500 г",
+            "unit": "шт.",
+            "quantity": 18.0,
+            "unit_price": 92.3,
+            "amount": 1578.33
+          }
+        ],
+        "subtotal": 22861.05,
+        "vat_rate": 20.0,
+        "vat_amount": 4572.21,
+        "total": 27433.26
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "hold_007.jpg",
+      "split": "holdout",
+      "quality": "bad_scan",
+      "layout": "holdout_register",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": "ЛЖ00-002045",
+        "issue_date": "2026-11-26",
+        "due_date": null,
+        "supplier_name": "ПП «Кругла Ложка»",
+        "supplier_code": "99392436",
+        "supplier_iban": "UA489999994161100208527334509",
+        "buyer_name": "Приватний заклад «Ліцей «Рудий Їжак»",
+        "buyer_code": "99403507",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Рукавички нітрилові M, 100 шт.",
+            "unit": "упак.",
+            "quantity": 12.0,
+            "unit_price": 186.4,
+            "amount": 2236.8
+          },
+          {
+            "name": "Пакет для сміття 120 л, 10 шт.",
+            "unit": "рул.",
+            "quantity": 25.0,
+            "unit_price": 57.3,
+            "amount": 1432.5
+          },
+          {
+            "name": "Плівка харчова 45 см х 300 м",
+            "unit": "рул.",
+            "quantity": 5.0,
+            "unit_price": 264.8,
+            "amount": 1324.0
+          },
+          {
+            "name": "Рушник паперовий V-складання, 160 арк.",
+            "unit": "пач.",
+            "quantity": 60.0,
+            "unit_price": 39.6,
+            "amount": 2376.0
+          },
+          {
+            "name": "Контейнер алюмінієвий 850 мл",
+            "unit": "шт.",
+            "quantity": 400.0,
+            "unit_price": 7.2,
+            "amount": 2880.0
+          },
+          {
+            "name": "Соломинка паперова 6х200 мм, 250 шт.",
+            "unit": "упак.",
+            "quantity": 8.0,
+            "unit_price": 92.1,
+            "amount": 736.8
+          },
+          {
+            "name": "Губка кухонна, 10 шт.",
+            "unit": "упак.",
+            "quantity": 15.0,
+            "unit_price": 48.7,
+            "amount": 730.5
+          }
+        ],
+        "subtotal": 11716.6,
+        "vat_rate": 20.0,
+        "vat_amount": 2343.32,
+        "total": 14059.92
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "hold_008.jpg",
+      "split": "holdout",
+      "quality": "bad_scan",
+      "layout": "holdout_release",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": "1149",
+        "issue_date": "2026-09-08",
+        "due_date": null,
+        "supplier_name": "ПрАТ «Завод Крилатих Гайок»",
+        "supplier_code": "99413434",
+        "supplier_iban": "UA519999990717532332266911628",
+        "buyer_name": "ТОВ «Хмаровоз Логістика»",
+        "buyer_code": "99282895",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Арматура А500С d12",
+            "unit": "т",
+            "quantity": 1.35,
+            "unit_price": 28640.0,
+            "amount": 38664.0
+          },
+          {
+            "name": "Труба профільна 40х20х2 мм",
+            "unit": "м",
+            "quantity": 120.0,
+            "unit_price": 96.75,
+            "amount": 11610.0
+          },
+          {
+            "name": "Лист оцинкований 0,5х1250х2500",
+            "unit": "шт.",
+            "quantity": 16.0,
+            "unit_price": 948.2,
+            "amount": 15171.2
+          },
+          {
+            "name": "Електроди 3 мм, пачка 2,5 кг",
+            "unit": "пач.",
+            "quantity": 8.0,
+            "unit_price": 327.5,
+            "amount": 2620.0
+          },
+          {
+            "name": "Круг відрізний 125х1,2 мм",
+            "unit": "шт.",
+            "quantity": 75.0,
+            "unit_price": 24.6,
+            "amount": 1845.0
+          }
+        ],
+        "subtotal": 69910.2,
+        "vat_rate": 20.0,
+        "vat_amount": 13982.04,
+        "total": 83892.24
+      },
+      "expected_status": "review",
+      "expected_issues": [
+        "duplicate"
+      ]
+    },
+    {
+      "file": "hold_009.jpg",
+      "split": "holdout",
+      "quality": "scan",
+      "layout": "holdout_tariff",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "77/26-П",
+        "issue_date": "2026-12-02",
+        "due_date": "2026-12-09",
+        "supplier_name": "ТОВ «Хмаровоз Логістика»",
+        "supplier_code": "99282895",
+        "supplier_iban": "UA799999995537073557474971919",
+        "buyer_name": "ПП «Кругла Ложка»",
+        "buyer_code": "99392036",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Перевезення вантажу Дніпро — Полтава, авто 5 т",
+            "unit": "рейс",
+            "quantity": 2.0,
+            "unit_price": 9450.0,
+            "amount": 18900.0
+          },
+          {
+            "name": "Перевезення вантажу Дніпро — Суми, авто 10 т",
+            "unit": "рейс",
+            "quantity": 1.0,
+            "unit_price": 16800.0,
+            "amount": 16800.0
+          },
+          {
+            "name": "Послуги вантажника",
+            "unit": "люд.-год",
+            "quantity": 12.0,
+            "unit_price": 185.0,
+            "amount": 2220.0
+          },
+          {
+            "name": "Простій автомобіля під розвантаженням",
+            "unit": "год",
+            "quantity": 3.5,
+            "unit_price": 420.0,
+            "amount": 1470.0
+          }
+        ],
+        "subtotal": 39390.0,
+        "vat_rate": 20.0,
+        "vat_amount": 7878.0,
+        "total": 47268.0
+      },
+      "expected_status": "review",
+      "expected_issues": [
+        "bad_code"
+      ]
+    },
+    {
+      "file": "hold_010.png",
+      "split": "holdout",
+      "quality": "scan",
+      "layout": "holdout_gross",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "ТТ-319",
+        "issue_date": "2026-11-16",
+        "due_date": null,
+        "supplier_name": "ПП «Три Табуретки»",
+        "supplier_code": "99876424",
+        "supplier_iban": "UA649999999186501442197400176",
+        "buyer_name": "ТОВ «Готель «Сонна Видра»",
+        "buyer_code": "99399119",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Стілець «Вів’єн», каркас бук, тканина сіра",
+            "unit": "шт.",
+            "quantity": 8.0,
+            "unit_price": null,
+            "amount": null
+          },
+          {
+            "name": "Стіл обідній розсувний 120/160х80",
+            "unit": "шт.",
+            "quantity": 2.0,
+            "unit_price": null,
+            "amount": null
+          },
+          {
+            "name": "Полиця настінна 90 см, дуб сонома",
+            "unit": "шт.",
+            "quantity": 5.0,
+            "unit_price": null,
+            "amount": null
+          },
+          {
+            "name": "Тумба приліжкова з двома шухлядами",
+            "unit": "шт.",
+            "quantity": 4.0,
+            "unit_price": null,
+            "amount": null
+          }
+        ],
+        "subtotal": null,
+        "vat_rate": 20.0,
+        "vat_amount": 9229.0,
+        "total": 55374.0
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "hold_011.jpg",
+      "split": "holdout",
+      "quality": "bad_scan",
+      "layout": "holdout_payslip",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "СЕ-005230",
+        "issue_date": "2026-11-19",
+        "due_date": null,
+        "supplier_name": "ТОВ «Сорока-Електромонтаж Плюс»",
+        "supplier_code": "99961963",
+        "supplier_iban": "UA369999990356455558126245888",
+        "buyer_name": "ТОВ «Дубовий Равлик Трейд»",
+        "buyer_code": "99855847",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Розетка подвійна із заземленням, біла",
+            "unit": "шт.",
+            "quantity": 36.0,
+            "unit_price": 127.75,
+            "amount": 4599.0
+          },
+          {
+            "name": "Коробка розподільча 100х100х50 IP55",
+            "unit": "шт.",
+            "quantity": 18.0,
+            "unit_price": 64.2,
+            "amount": 1155.6
+          },
+          {
+            "name": "Гофротруба ПВХ d20 з протяжкою",
+            "unit": "м",
+            "quantity": 250.0,
+            "unit_price": 9.85,
+            "amount": 2462.5
+          },
+          {
+            "name": "Світильник LED накладний 18 Вт 4000K",
+            "unit": "шт.",
+            "quantity": 14.0,
+            "unit_price": 312.6,
+            "amount": 4376.4
+          },
+          {
+            "name": "Стрічка ізоляційна 19 мм х 20 м, синя",
+            "unit": "рул.",
+            "quantity": 30.0,
+            "unit_price": 38.9,
+            "amount": 1167.0
+          }
+        ],
+        "subtotal": 13760.5,
+        "vat_rate": 20.0,
+        "vat_amount": 2752.1,
+        "total": 16512.6
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "hold_012.pdf",
+      "split": "holdout",
+      "quality": "digital",
+      "layout": "holdout_payslip",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "СЕ-004817",
+        "issue_date": "2026-10-12",
+        "due_date": null,
+        "supplier_name": "ТОВ «Сорока-Електромонтаж Плюс»",
+        "supplier_code": "99961963",
+        "supplier_iban": "UA369999990356455558126245888",
+        "buyer_name": "ПрАТ «Завод Крилатих Гайок»",
+        "buyer_code": "99413434",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Кабель ВВГ-Пнг 3х1,5 (бухта 100 м)",
+            "unit": "бухта",
+            "quantity": 3.0,
+            "unit_price": 2486.5,
+            "amount": 7459.5
+          },
+          {
+            "name": "Автоматичний вимикач 1P C16 4,5 кА",
+            "unit": "шт.",
+            "quantity": 24.0,
+            "unit_price": 98.4,
+            "amount": 2361.6
+          },
+          {
+            "name": "Розетка подвійна із заземленням, біла",
+            "unit": "шт.",
+            "quantity": 36.0,
+            "unit_price": 127.75,
+            "amount": 4599.0
+          },
+          {
+            "name": "Коробка розподільча 100х100х50 IP55",
+            "unit": "шт.",
+            "quantity": 18.0,
+            "unit_price": 64.2,
+            "amount": 1155.6
+          },
+          {
+            "name": "Гофротруба ПВХ d20 з протяжкою",
+            "unit": "м",
+            "quantity": 250.0,
+            "unit_price": 9.85,
+            "amount": 2462.5
+          },
+          {
+            "name": "Світильник LED накладний 18 Вт 4000K",
+            "unit": "шт.",
+            "quantity": 14.0,
+            "unit_price": 312.6,
+            "amount": 4376.4
+          },
+          {
+            "name": "Стрічка ізоляційна 19 мм х 20 м, синя",
+            "unit": "рул.",
+            "quantity": 30.0,
+            "unit_price": 38.9,
+            "amount": 1167.0
+          },
+          {
+            "name": "Клема з’єднувальна на 3 дроти (уп. 50 шт.)",
+            "unit": "упак.",
+            "quantity": 4.0,
+            "unit_price": 415.0,
+            "amount": 1660.0
+          }
+        ],
+        "subtotal": 25241.6,
+        "vat_rate": 20.0,
+        "vat_amount": 5048.32,
+        "total": 30289.92
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "hold_013.jpg",
+      "split": "holdout",
+      "quality": "bad_scan",
+      "layout": "holdout_form",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": "915",
+        "issue_date": "2026-12-01",
+        "due_date": null,
+        "supplier_name": "ПП «Кругла Ложка»",
+        "supplier_code": "99392436",
+        "supplier_iban": null,
+        "buyer_name": "ФОП Тихосніг Юрій Остапович",
+        "buyer_code": "9912091630",
+        "currency": null,
+        "items": [
+          {
+            "name": "Хліб житній формовий 0,6 кг",
+            "unit": "шт.",
+            "quantity": 80.0,
+            "unit_price": 28.4,
+            "amount": 2272.0
+          },
+          {
+            "name": "Булочка з маком 80 г",
+            "unit": "шт.",
+            "quantity": 120.0,
+            "unit_price": 14.75,
+            "amount": 1770.0
+          },
+          {
+            "name": "Борошно пшеничне в/ґ",
+            "unit": "кг",
+            "quantity": 75.0,
+            "unit_price": 19.6,
+            "amount": 1470.0
+          },
+          {
+            "name": "Дріжджі пресовані",
+            "unit": "кг",
+            "quantity": 4.5,
+            "unit_price": 88.5,
+            "amount": 398.25
+          }
+        ],
+        "subtotal": 5910.25,
+        "vat_rate": 20.0,
+        "vat_amount": 1182.05,
+        "total": 7092.3
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "hold_014.jpg",
+      "split": "holdout",
+      "quality": "bad_scan",
+      "layout": "holdout_release",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": "2206",
+        "issue_date": "2026-10-05",
+        "due_date": null,
+        "supplier_name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНІСТЮ «ГРЕЧАНИЙ АСТРОНАВТ»",
+        "supplier_code": "99145755",
+        "supplier_iban": "UA709999997709859663432076844",
+        "buyer_name": "ТОВ «Хмаровоз Логістика»",
+        "buyer_code": "99282895",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Олива моторна 5W-40, 4 л",
+            "unit": "шт",
+            "quantity": 6.0,
+            "unit_price": 1185.0,
+            "amount": 7110.0
+          },
+          {
+            "name": "Фільтр масляний",
+            "unit": "шт",
+            "quantity": 10.0,
+            "unit_price": 214.5,
+            "amount": 2415.0
+          },
+          {
+            "name": "Колодки гальмівні передні, к-т",
+            "unit": "к-т",
+            "quantity": 3.0,
+            "unit_price": 1467.0,
+            "amount": 4401.0
+          },
+          {
+            "name": "Рідина омивача зимова -20 °С, 5 л",
+            "unit": "кан",
+            "quantity": 20.0,
+            "unit_price": 132.8,
+            "amount": 2656.0
+          }
+        ],
+        "subtotal": 16582.0,
+        "vat_rate": 20.0,
+        "vat_amount": 3316.4,
+        "total": 19898.4
+      },
+      "expected_status": "review",
+      "expected_issues": [
+        "line_amount_mismatch"
+      ]
+    },
+    {
+      "file": "hold_015.pdf",
+      "split": "holdout",
+      "quality": "digital",
+      "layout": "holdout_longlist",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "3078",
+        "issue_date": "2026-08-17",
+        "due_date": "2026-08-28",
+        "supplier_name": "ТОВ «Дубовий Равлик Трейд»",
+        "supplier_code": "99855847",
+        "supplier_iban": "UA579999993097287763983488747",
+        "buyer_name": "Приватний заклад «Ліцей «Рудий Їжак»",
+        "buyer_code": "99403507",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Папір А4 «Еко», клас С, 500 арк.",
+            "unit": "пач.",
+            "quantity": 60.0,
+            "unit_price": 158.35,
+            "amount": 9501.0
+          },
+          {
+            "name": "Зошит шкільний 48 арк., клітинка",
+            "unit": "шт.",
+            "quantity": 180.0,
+            "unit_price": 21.45,
+            "amount": 3861.0
+          },
+          {
+            "name": "Олівець графітний HB з гумкою",
+            "unit": "шт.",
+            "quantity": 240.0,
+            "unit_price": 6.15,
+            "amount": 1476.0
+          },
+          {
+            "name": "Клей-олівець 21 г",
+            "unit": "шт.",
+            "quantity": 72.0,
+            "unit_price": 27.8,
+            "amount": 2001.6
+          },
+          {
+            "name": "Фарби акварельні, 12 кольорів",
+            "unit": "набір",
+            "quantity": 45.0,
+            "unit_price": 68.9,
+            "amount": 3100.5
+          },
+          {
+            "name": "Пластилін, 10 кольорів",
+            "unit": "набір",
+            "quantity": 45.0,
+            "unit_price": 54.25,
+            "amount": 2441.25
+          },
+          {
+            "name": "Крейда біла, 100 шт.",
+            "unit": "кор.",
+            "quantity": 12.0,
+            "unit_price": 83.6,
+            "amount": 1003.2
+          },
+          {
+            "name": "Маркер для дошки, синій",
+            "unit": "шт.",
+            "quantity": 50.0,
+            "unit_price": 32.7,
+            "amount": 1635.0
+          },
+          {
+            "name": "Губка магнітна для дошки",
+            "unit": "шт.",
+            "quantity": 16.0,
+            "unit_price": 61.1,
+            "amount": 977.6
+          },
+          {
+            "name": "Файл А4 прозорий 40 мкм, 100 шт.",
+            "unit": "упак.",
+            "quantity": 30.0,
+            "unit_price": 97.45,
+            "amount": 2923.5
+          },
+          {
+            "name": "Скріпки 28 мм, 100 шт.",
+            "unit": "кор.",
+            "quantity": 40.0,
+            "unit_price": 14.3,
+            "amount": 572.0
+          },
+          {
+            "name": "Ножиці дитячі 13 см",
+            "unit": "шт.",
+            "quantity": 60.0,
+            "unit_price": 39.95,
+            "amount": 2397.0
+          },
+          {
+            "name": "Лінійка пластикова 30 см",
+            "unit": "шт.",
+            "quantity": 90.0,
+            "unit_price": 11.6,
+            "amount": 1044.0
+          },
+          {
+            "name": "Папка на гумці А4",
+            "unit": "шт.",
+            "quantity": 64.0,
+            "unit_price": 43.75,
+            "amount": 2800.0
+          },
+          {
+            "name": "Картон кольоровий А4, 14 арк.",
+            "unit": "набір",
+            "quantity": 80.0,
+            "unit_price": 36.2,
+            "amount": 2896.0
+          },
+          {
+            "name": "Щоденник шкільний, тверда обкладинка",
+            "unit": "шт.",
+            "quantity": 55.0,
+            "unit_price": 88.15,
+            "amount": 4848.25
+          },
+          {
+            "name": "Дошка магнітно-маркерна 120х180 см",
+            "unit": "шт.",
+            "quantity": 2.0,
+            "unit_price": 3264.0,
+            "amount": 6528.0
+          },
+          {
+            "name": "Глобус політичний 32 см",
+            "unit": "шт.",
+            "quantity": 3.0,
+            "unit_price": 1127.4,
+            "amount": 3382.2
+          },
+          {
+            "name": "Калькулятор настільний 12-розрядний",
+            "unit": "шт.",
+            "quantity": 10.0,
+            "unit_price": 246.85,
+            "amount": 2468.5
+          },
+          {
+            "name": "Стікери 76х76 мм, 100 арк.",
+            "unit": "блок",
+            "quantity": 75.0,
+            "unit_price": 19.4,
+            "amount": 1455.0
+          },
+          {
+            "name": "Коректор-стрічка 5 мм х 8 м",
+            "unit": "шт.",
+            "quantity": 35.0,
+            "unit_price": 41.05,
+            "amount": 1436.75
+          },
+          {
+            "name": "Діркопробивач на 30 аркушів",
+            "unit": "шт.",
+            "quantity": 6.0,
+            "unit_price": 214.5,
+            "amount": 1287.0
+          }
+        ],
+        "subtotal": 60035.35,
+        "vat_rate": 20.0,
+        "vat_amount": 12007.07,
+        "total": 72042.42
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "hold_016.pdf",
+      "split": "holdout",
+      "quality": "digital",
+      "layout": "holdout_register",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": "ЛЖ00-001962",
+        "issue_date": "2026-11-03",
+        "due_date": null,
+        "supplier_name": "ПП «Кругла Ложка»",
+        "supplier_code": "99392436",
+        "supplier_iban": "UA489999994161100208527334509",
+        "buyer_name": "ТОВ «Готель «Сонна Видра»",
+        "buyer_code": "99399119",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Серветка паперова 33х33 двошарова, 200 шт.",
+            "unit": "пач.",
+            "quantity": 40.0,
+            "unit_price": 74.5,
+            "amount": 2980.0
+          },
+          {
+            "name": "Стакан паперовий 250 мл, крафт",
+            "unit": "шт.",
+            "quantity": 1500.0,
+            "unit_price": 1.9,
+            "amount": 2850.0
+          },
+          {
+            "name": "Кришка для стакана d80, чорна",
+            "unit": "шт.",
+            "quantity": 1500.0,
+            "unit_price": 0.9,
+            "amount": 1350.0
+          },
+          {
+            "name": "Мийний засіб для посуду, каністра 5 л",
+            "unit": "кан.",
+            "quantity": 6.0,
+            "unit_price": 238.0,
+            "amount": 1428.0
+          },
+          {
+            "name": "Рукавички нітрилові M, 100 шт.",
+            "unit": "упак.",
+            "quantity": 12.0,
+            "unit_price": 186.4,
+            "amount": 2236.8
+          },
+          {
+            "name": "Пакет для сміття 120 л, 10 шт.",
+            "unit": "рул.",
+            "quantity": 25.0,
+            "unit_price": 57.3,
+            "amount": 1432.5
+          },
+          {
+            "name": "Плівка харчова 45 см х 300 м",
+            "unit": "рул.",
+            "quantity": 5.0,
+            "unit_price": 264.8,
+            "amount": 1324.0
+          },
+          {
+            "name": "Рушник паперовий V-складання, 160 арк.",
+            "unit": "пач.",
+            "quantity": 60.0,
+            "unit_price": 39.6,
+            "amount": 2376.0
+          },
+          {
+            "name": "Контейнер алюмінієвий 850 мл",
+            "unit": "шт.",
+            "quantity": 400.0,
+            "unit_price": 7.2,
+            "amount": 2880.0
+          },
+          {
+            "name": "Соломинка паперова 6х200 мм, 250 шт.",
+            "unit": "упак.",
+            "quantity": 8.0,
+            "unit_price": 92.1,
+            "amount": 736.8
+          },
+          {
+            "name": "Губка кухонна, 10 шт.",
+            "unit": "упак.",
+            "quantity": 15.0,
+            "unit_price": 48.7,
+            "amount": 730.5
+          },
+          {
+            "name": "Мило рідке «Лаванда», 5 л",
+            "unit": "кан.",
+            "quantity": 4.0,
+            "unit_price": 171.5,
+            "amount": 686.0
+          },
+          {
+            "name": "Папір пергаментний 38 см х 50 м",
+            "unit": "рул.",
+            "quantity": 9.0,
+            "unit_price": 143.2,
+            "amount": 1288.8
+          },
+          {
+            "name": "Цукор у стіках 5 г, 1000 шт.",
+            "unit": "кор.",
+            "quantity": 3.0,
+            "unit_price": 498.6,
+            "amount": 1495.8
+          }
+        ],
+        "subtotal": 23795.2,
+        "vat_rate": 20.0,
+        "vat_amount": 4759.04,
+        "total": 28554.24
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "hold_017.jpg",
+      "split": "holdout",
+      "quality": "bad_scan",
+      "layout": "holdout_form",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": null,
+        "issue_date": "2026-09-23",
+        "due_date": null,
+        "supplier_name": "ПП «Кругла Ложка»",
+        "supplier_code": "99392436",
+        "supplier_iban": null,
+        "buyer_name": "Фізична особа-підприємець Борщівник Ганна Левківна",
+        "buyer_code": "9987274600",
+        "currency": null,
+        "items": [
+          {
+            "name": "Хліб житній формовий 0,6 кг",
+            "unit": "шт.",
+            "quantity": 80.0,
+            "unit_price": 28.4,
+            "amount": 2272.0
+          },
+          {
+            "name": "Булочка з маком 80 г",
+            "unit": "шт.",
+            "quantity": 120.0,
+            "unit_price": 14.75,
+            "amount": 1770.0
+          },
+          {
+            "name": "Борошно пшеничне в/ґ",
+            "unit": "кг",
+            "quantity": 75.0,
+            "unit_price": 19.6,
+            "amount": 1470.0
+          }
+        ],
+        "subtotal": 5512.0,
+        "vat_rate": 20.0,
+        "vat_amount": 1102.4,
+        "total": 6614.4
+      },
+      "expected_status": "review",
+      "expected_issues": [
+        "missing_field"
+      ]
+    },
+    {
+      "file": "hold_018.jpg",
+      "split": "holdout",
+      "quality": "bad_scan",
+      "layout": "holdout_online",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "INV-2026-0098",
+        "issue_date": "2026-10-27",
+        "due_date": "2026-11-06",
+        "supplier_name": "Фізична особа-підприємець Борщівник Ганна Левківна",
+        "supplier_code": "9987274600",
+        "supplier_iban": "UA369999999913853587605235964",
+        "buyer_name": "ТОВ «Готель «Сонна Видра»",
+        "buyer_code": "99399119",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Пошиття фартухів за ескізом",
+            "unit": "шт",
+            "quantity": 25.0,
+            "unit_price": 385.0,
+            "amount": 9625.0
+          },
+          {
+            "name": "Вишивка логотипу до 10 см",
+            "unit": "шт",
+            "quantity": 25.0,
+            "unit_price": 95.0,
+            "amount": 2375.0
+          },
+          {
+            "name": "Доставка кур’єром",
+            "unit": "посл.",
+            "quantity": 1.0,
+            "unit_price": 180.0,
+            "amount": 180.0
+          }
+        ],
+        "subtotal": 12180.0,
+        "vat_rate": 0.0,
+        "vat_amount": 0.0,
+        "total": 12180.0
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    }
+  ]
+}

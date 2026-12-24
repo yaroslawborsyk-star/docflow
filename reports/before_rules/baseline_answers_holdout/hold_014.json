@@ -1,0 +1,87 @@
+{
+  "doc_id": "d21f764050b4b27151c0beda445228f112c0e0180d54b2da9e74444564da3750",
+  "filename": "hold_014.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": "2206",
+    "issue_date": "2026-10-05",
+    "due_date": null,
+    "supplier_name": "ТОВАРИСТВО З ОБМЕЖЕНОЮ ВІДПОВІДАЛЬНИСТЮ «ГРЕЧАНИЙ АСТРОНАВТ",
+    "supplier_code": "99145755",
+    "supplier_iban": null,
+    "buyer_name": "ТОВ«Хмаровоз Логистика»",
+    "buyer_code": null,
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Олива моторна 5W-40, 4 л",
+        "unit": "шт",
+        "quantity": null,
+        "unit_price": 6.0,
+        "amount": 7110.0
+      },
+      {
+        "name": "Фільтр масляний",
+        "unit": "шт",
+        "quantity": null,
+        "unit_price": 10.0,
+        "amount": 2415.0
+      },
+      {
+        "name": "Колодки гальмівні передні, к-т",
+        "unit": null,
+        "quantity": null,
+        "unit_price": 3.0,
+        "amount": 4401.0
+      },
+      {
+        "name": "Рідина омивача зимова -20 С. 5 л",
+        "unit": null,
+        "quantity": null,
+        "unit_price": 20.0,
+        "amount": 2656.0
+      }
+    ],
+    "subtotal": null,
+    "vat_rate": null,
+    "vat_amount": 3316.4,
+    "total": 16582.0
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Сума без ПДВ» (subtotal)",
+      "field": "subtotal"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Ставка ПДВ» (vat_rate)",
+      "field": "vat_rate"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 1: немає кількості, ціни або суми",
+      "field": "items[0]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 2: немає кількості, ціни або суми",
+      "field": "items[1]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 3: немає кількості, ціни або суми",
+      "field": "items[2]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 4: немає кількості, ціни або суми",
+      "field": "items[3]"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 13.87,
+  "cost_usd": 0.0,
+  "approved": false
+}

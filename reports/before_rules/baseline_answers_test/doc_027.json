@@ -1,0 +1,60 @@
+{
+  "doc_id": "78f81cd1af94d980a694d62f09cef743f1a91ae178ddb6421ec7bbed214e2a7d",
+  "filename": "doc_027.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "invoice",
+    "number": "325/10",
+    "issue_date": "2026-10-02",
+    "due_date": null,
+    "supplier_name": "ТОВ «Лазурна Шестерня»",
+    "supplier_code": "99560023",
+    "supplier_iban": "UA739999996908866414425396426",
+    "buyer_name": "ТОВ «Малиновий Маяк»",
+    "buyer_code": "99569811",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Прибирання офісних приміщень 260 4²",
+        "unit": null,
+        "quantity": null,
+        "unit_price": 24.4,
+        "amount": 6344.0
+      },
+      {
+        "name": "Монтаж кондицонера 2 пocnyгa",
+        "unit": null,
+        "quantity": null,
+        "unit_price": 3894.0,
+        "amount": 7788.0
+      },
+      {
+        "name": "Консультацийни послуги з налаштування мереж",
+        "unit": "род",
+        "quantity": 3.0,
+        "unit_price": 777.65,
+        "amount": 2332.95
+      }
+    ],
+    "subtotal": 16464.95,
+    "vat_rate": 20.0,
+    "vat_amount": 3292.99,
+    "total": 19757.94
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Рядок 1: немає кількості, ціни або суми",
+      "field": "items[0]"
+    },
+    {
+      "code": "missing_field",
+      "message": "Рядок 2: немає кількості, ціни або суми",
+      "field": "items[1]"
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 2.6,
+  "cost_usd": 0.0,
+  "approved": false
+}

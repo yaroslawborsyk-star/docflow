@@ -1,0 +1,62 @@
+{
+  "doc_id": "e7b5ebe9b46517b6efdb7d36fd28c84f7bc8ae1244e9b8d7fca823828521cb15",
+  "filename": "doc_006.png",
+  "status": "review",
+  "document": {
+    "doc_type": "invoice",
+    "number": "2026-0113",
+    "issue_date": "2026-10-09",
+    "due_date": null,
+    "supplier_name": "ТОВ «Лазурна Шестерня»",
+    "supplier_code": "99560023",
+    "supplier_iban": "UA739999996908866414425396426",
+    "buyer_name": "ФОП Вигаданюк Мария Уявивна",
+    "buyer_code": "9970807467",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Розчин натрию хлориду о,9% 200 мл",
+        "unit": "фл.",
+        "quantity": 25.0,
+        "unit_price": 36.6,
+        "amount": 915.0
+      },
+      {
+        "name": "Парацетамол, табл. 500 мг №10",
+        "unit": "уп.",
+        "quantity": 30.0,
+        "unit_price": 28.45,
+        "amount": 853.5
+      },
+      {
+        "name": "Шприц одноразовий 5 мл",
+        "unit": "шт",
+        "quantity": 500.0,
+        "unit_price": 4.35,
+        "amount": 2175.0
+      },
+      {
+        "name": "Бинт марлевий стерильний 7х14",
+        "unit": "шт",
+        "quantity": 100.0,
+        "unit_price": 25.3,
+        "amount": 2530.0
+      }
+    ],
+    "subtotal": 6473.5,
+    "vat_rate": 7.0,
+    "vat_amount": 453.15,
+    "total": 6926.65
+  },
+  "issues": [
+    {
+      "code": "suspect_letters",
+      "message": "У тексті майже немає літери «і»: її, ймовірно, прочитано як «и». Звірте назви",
+      "field": null
+    }
+  ],
+  "extractor": "baseline",
+  "seconds": 4.22,
+  "cost_usd": 0.0,
+  "approved": false
+}

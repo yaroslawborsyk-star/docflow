@@ -1,0 +1,56 @@
+{
+  "doc_id": "9f6b5721af5be3873b12509f9a3766832322ac63d51dfa97440f6ba343cb185e",
+  "filename": "doc_011.pdf",
+  "status": "accepted",
+  "document": {
+    "doc_type": "invoice",
+    "number": "645",
+    "issue_date": "2026-11-13",
+    "due_date": "2026-11-16",
+    "supplier_name": "ТОВ «Вигадана Нива»",
+    "supplier_code": "99042541",
+    "supplier_iban": "UA359999995966320741326283076",
+    "buyer_name": "ТОВ «Тестова Криниця»",
+    "buyer_code": "99516453",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Клавіатура дротова USB",
+        "unit": "шт",
+        "quantity": 3.0,
+        "unit_price": 314.05,
+        "amount": 942.15
+      },
+      {
+        "name": "Маркер перманентний чорний",
+        "unit": "шт",
+        "quantity": 30.0,
+        "unit_price": 22.8,
+        "amount": 684.0
+      },
+      {
+        "name": "Степлер №24/6 металевий",
+        "unit": "шт",
+        "quantity": 6.0,
+        "unit_price": 174.3,
+        "amount": 1045.8
+      },
+      {
+        "name": "Картридж лазерний сумісний CF283A",
+        "unit": "шт",
+        "quantity": 1.0,
+        "unit_price": 468.8,
+        "amount": 468.8
+      }
+    ],
+    "subtotal": 3140.75,
+    "vat_rate": 20.0,
+    "vat_amount": 628.15,
+    "total": 3768.9
+  },
+  "issues": [],
+  "extractor": "ollama:qwen3.5:4b-q4_K_M",
+  "seconds": 42.26,
+  "cost_usd": 0.0,
+  "approved": false
+}

@@ -1,0 +1,49 @@
+{
+  "doc_id": "61862eef7f3a440fc0ae2862aa60c6829067eeb63ed2b26754a3c15af0853353",
+  "filename": "doc_009.pdf",
+  "status": "accepted",
+  "document": {
+    "doc_type": "invoice",
+    "number": "Р-000722",
+    "issue_date": "2026-11-17",
+    "due_date": "2026-11-24",
+    "supplier_name": "ТОВ «Сонячний Макет»",
+    "supplier_code": "99746147",
+    "supplier_iban": "UA579999991074705896103214176",
+    "buyer_name": "ТОВ «Нефритовий Глек»",
+    "buyer_code": "99217740",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Ручка кулькова синя",
+        "unit": "шт",
+        "quantity": 100.0,
+        "unit_price": 15.15,
+        "amount": 1515.0
+      },
+      {
+        "name": "Скотч пакувальний 48 мм х 66 м",
+        "unit": "рул.",
+        "quantity": 72.0,
+        "unit_price": 52.65,
+        "amount": 3790.8
+      },
+      {
+        "name": "Клавіатура дротова USB",
+        "unit": "шт",
+        "quantity": 5.0,
+        "unit_price": 326.25,
+        "amount": 1631.25
+      }
+    ],
+    "subtotal": 6937.05,
+    "vat_rate": 20.0,
+    "vat_amount": 1387.41,
+    "total": 8324.46
+  },
+  "issues": [],
+  "extractor": "claude:claude-opus-5-6",
+  "seconds": 3.58,
+  "cost_usd": 0.035332,
+  "approved": false
+}

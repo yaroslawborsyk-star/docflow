@@ -1,0 +1,65 @@
+{
+  "doc_id": "84ba3f51e99f7ca210ee494a1a529677934a9a75bfafe09b55ddad1aa7505d79",
+  "filename": "hold_017.jpg",
+  "status": "review",
+  "document": {
+    "doc_type": "delivery_note",
+    "number": null,
+    "issue_date": "2026-09-23",
+    "due_date": null,
+    "supplier_name": "ПП «Кругла Ложка»",
+    "supplier_code": "99392436",
+    "supplier_iban": null,
+    "buyer_name": "Фізична особа-підприємець Борщівник Ганна Левківна",
+    "buyer_code": "9987274600",
+    "currency": null,
+    "items": [
+      {
+        "name": "Хліб житній формовий 0,6 кг",
+        "unit": "шт.",
+        "quantity": 80.0,
+        "unit_price": 28.4,
+        "amount": 2272.0
+      },
+      {
+        "name": "Булочка з маком 80 г",
+        "unit": "шт.",
+        "quantity": 120.0,
+        "unit_price": 14.75,
+        "amount": 1770.0
+      },
+      {
+        "name": "Борошно пшеничне в/ґ",
+        "unit": "кг",
+        "quantity": 75.0,
+        "unit_price": 19.6,
+        "amount": 1470.0
+      }
+    ],
+    "subtotal": 5512.0,
+    "vat_rate": 20.0,
+    "vat_amount": 1102.4,
+    "total": 6614.4
+  },
+  "issues": [
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Номер» (number)",
+      "field": "number"
+    },
+    {
+      "code": "missing_field",
+      "message": "Не заповнено поле «Валюта» (currency)",
+      "field": "currency"
+    },
+    {
+      "code": "not_in_text",
+      "message": "«Дата»: 23.09.2026 не знайдено в тексті документа",
+      "field": "issue_date"
+    }
+  ],
+  "extractor": "claude:claude-opus-5-6",
+  "seconds": 4.75,
+  "cost_usd": 0.030036,
+  "approved": false
+}

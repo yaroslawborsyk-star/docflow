@@ -1,0 +1,62 @@
+{
+  "doc_id": "d733cf30bae5f508879de76a05f25359dc30e6ae5d4a9aa2604f0ae850fea007",
+  "filename": "doc_024.pdf",
+  "status": "review",
+  "document": {
+    "doc_type": "invoice",
+    "number": "480-В",
+    "issue_date": "2026-09-08",
+    "due_date": null,
+    "supplier_name": "ТОВ «Вигадана Нива»",
+    "supplier_code": "99042541",
+    "supplier_iban": "UA359999995966320741326283076",
+    "buyer_name": "ТОВ «Тестова Криниця»",
+    "buyer_code": "99516450",
+    "currency": "UAH",
+    "items": [
+      {
+        "name": "Борошно пшеничне вищого ґатунку",
+        "unit": "кг",
+        "quantity": 250.0,
+        "unit_price": 25.4,
+        "amount": 6350.0
+      },
+      {
+        "name": "Чай чорний листовий",
+        "unit": "кг",
+        "quantity": 4.0,
+        "unit_price": 368.4,
+        "amount": 1473.6
+      },
+      {
+        "name": "Олія соняшникова рафінована",
+        "unit": "л",
+        "quantity": 20.0,
+        "unit_price": 74.1,
+        "amount": 1482.0
+      },
+      {
+        "name": "Вода питна негазована 18,9 л",
+        "unit": "бут.",
+        "quantity": 12.0,
+        "unit_price": 122.75,
+        "amount": 1473.0
+      }
+    ],
+    "subtotal": 10778.6,
+    "vat_rate": 20.0,
+    "vat_amount": 2155.72,
+    "total": 12934.32
+  },
+  "issues": [
+    {
+      "code": "bad_code",
+      "message": "Код 99516450 не проходить контрольну суму",
+      "field": "buyer_code"
+    }
+  ],
+  "extractor": "claude:claude-opus-5-6",
+  "seconds": 6.49,
+  "cost_usd": 0.03684,
+  "approved": false
+}

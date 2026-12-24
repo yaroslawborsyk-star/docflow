@@ -1,0 +1,1633 @@
+{
+  "note": "Fully synthetic data: every company, person, code, IBAN and amount is invented. Values are what is printed on the page, including seeded errors.",
+  "documents": [
+    {
+      "file": "doc_001.jpg",
+      "split": "test",
+      "quality": "scan",
+      "layout": "layout_f",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": "Р-000033",
+        "issue_date": "2026-10-28",
+        "due_date": null,
+        "supplier_name": "ПрАТ «Казковий Елеватор»",
+        "supplier_code": "99102705",
+        "supplier_iban": "UA919999995387620097671559747",
+        "buyer_name": "ТОВ «Лазурна Шестерня»",
+        "buyer_code": "99560023",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Чай чорний листовий",
+            "unit": "кг",
+            "quantity": 1.5,
+            "unit_price": 393.95,
+            "amount": 590.93
+          },
+          {
+            "name": "Кава в зернах, 1 кг",
+            "unit": "уп.",
+            "quantity": 10.0,
+            "unit_price": 541.0,
+            "amount": 5410.0
+          },
+          {
+            "name": "Цукор білий кристалічний",
+            "unit": "кг",
+            "quantity": 75.0,
+            "unit_price": 39.25,
+            "amount": 2943.75
+          },
+          {
+            "name": "Олія соняшникова рафінована",
+            "unit": "л",
+            "quantity": 60.0,
+            "unit_price": 70.75,
+            "amount": 4245.0
+          }
+        ],
+        "subtotal": 13189.68,
+        "vat_rate": 20.0,
+        "vat_amount": 2737.94,
+        "total": 15927.62
+      },
+      "expected_status": "review",
+      "expected_issues": [
+        "vat_mismatch"
+      ]
+    },
+    {
+      "file": "doc_002.pdf",
+      "split": "test",
+      "quality": "scan",
+      "layout": "layout_h",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "0715",
+        "issue_date": "2026-11-19",
+        "due_date": "2026-12-03",
+        "supplier_name": "ПП «Срібна Черепаха»",
+        "supplier_code": "99219904",
+        "supplier_iban": "UA859999999583635297458104329",
+        "buyer_name": "ТОВ «Мідний Їжачок»",
+        "buyer_code": "99018784",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Пісок річковий митий",
+            "unit": "т",
+            "quantity": 7.2,
+            "unit_price": 447.3,
+            "amount": 3220.56
+          },
+          {
+            "name": "Цемент ПЦ II/А-Ш-500, мішок 25 кг",
+            "unit": "меш.",
+            "quantity": 40.0,
+            "unit_price": 171.7,
+            "amount": 6868.0
+          },
+          {
+            "name": "Цегла керамічна повнотіла М100",
+            "unit": "шт",
+            "quantity": 1200.0,
+            "unit_price": 11.2,
+            "amount": 13440.0
+          },
+          {
+            "name": "Ґрунтовка глибокого проникнення",
+            "unit": "л",
+            "quantity": 20.0,
+            "unit_price": 61.45,
+            "amount": 1229.0
+          },
+          {
+            "name": "Фарба водоемульсійна біла, 10 л",
+            "unit": "відро",
+            "quantity": 4.0,
+            "unit_price": 969.4,
+            "amount": 3877.6
+          },
+          {
+            "name": "Плитка керамічна 30х60",
+            "unit": "м²",
+            "quantity": 24.8,
+            "unit_price": 570.35,
+            "amount": 14144.68
+          },
+          {
+            "name": "Гіпсокартон 12,5 мм 1200х2500",
+            "unit": "лист",
+            "quantity": 45.0,
+            "unit_price": 313.55,
+            "amount": 14109.75
+          },
+          {
+            "name": "Кабель ВВГнг 3х2,5",
+            "unit": "м",
+            "quantity": 250.0,
+            "unit_price": 49.2,
+            "amount": 12300.0
+          },
+          {
+            "name": "Саморізи по металу 3,5х25",
+            "unit": "уп.",
+            "quantity": 5.0,
+            "unit_price": 78.05,
+            "amount": 390.25
+          }
+        ],
+        "subtotal": 69579.84,
+        "vat_rate": 20.0,
+        "vat_amount": 13915.97,
+        "total": 83495.81
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_003.pdf",
+      "split": "dev",
+      "quality": "digital",
+      "layout": "layout_e",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "2026-0933",
+        "issue_date": "2026-12-02",
+        "due_date": null,
+        "supplier_name": "ПП «Кленовий Компас»",
+        "supplier_code": "99352827",
+        "supplier_iban": "UA779999996518867514744071944",
+        "buyer_name": "ПП «Срібна Черепаха»",
+        "buyer_code": "99219904",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Клавіатура дротова USB",
+            "unit": "шт",
+            "quantity": 3.0,
+            "unit_price": 503.55,
+            "amount": 1510.65
+          },
+          {
+            "name": "Скотч пакувальний 48 мм х 66 м",
+            "unit": "рул.",
+            "quantity": 72.0,
+            "unit_price": 31.3,
+            "amount": 2253.6
+          },
+          {
+            "name": "Маркер перманентний чорний",
+            "unit": "шт",
+            "quantity": 30.0,
+            "unit_price": 36.15,
+            "amount": 1084.5
+          },
+          {
+            "name": "Блокнот А5 на пружині, 96 арк.",
+            "unit": "шт",
+            "quantity": 40.0,
+            "unit_price": 72.6,
+            "amount": 2904.0
+          },
+          {
+            "name": "Папір офісний А4, 80 г/м², 500 арк.",
+            "unit": "пач.",
+            "quantity": 20.0,
+            "unit_price": 215.55,
+            "amount": 4311.0
+          },
+          {
+            "name": "Ручка кулькова синя",
+            "unit": "шт",
+            "quantity": 200.0,
+            "unit_price": 11.9,
+            "amount": 2380.0
+          },
+          {
+            "name": "Конверт поштовий С5",
+            "unit": "уп.",
+            "quantity": 3.0,
+            "unit_price": 111.6,
+            "amount": 334.8
+          }
+        ],
+        "subtotal": 14778.55,
+        "vat_rate": 20.0,
+        "vat_amount": 2955.71,
+        "total": 17734.26
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_004.pdf",
+      "split": "test",
+      "quality": "digital",
+      "layout": "statement",
+      "expected": {
+        "doc_type": "other",
+        "number": null,
+        "issue_date": "2026-10-21",
+        "due_date": null,
+        "supplier_name": "ТОВ «Малиновий Маяк»",
+        "supplier_code": "99569811",
+        "supplier_iban": null,
+        "buyer_name": "ТОВ «Паперовий Журавель»",
+        "buyer_code": "99558463",
+        "currency": "UAH",
+        "items": [],
+        "subtotal": null,
+        "vat_rate": null,
+        "vat_amount": null,
+        "total": 18450.0
+      },
+      "expected_status": "review",
+      "expected_issues": [
+        "unsupported_type"
+      ]
+    },
+    {
+      "file": "doc_005.pdf",
+      "split": "test",
+      "quality": "digital",
+      "layout": "layout_c",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": "ВН-00807",
+        "issue_date": "2026-10-11",
+        "due_date": null,
+        "supplier_name": "ПП «Весела Трансформаторна»",
+        "supplier_code": "99684400",
+        "supplier_iban": "UA579999995800007787169092262",
+        "buyer_name": "ТОВ «Квантова Бджілка»",
+        "buyer_code": "99370446",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Степлер №24/6 металевий",
+            "unit": "шт",
+            "quantity": 6.0,
+            "unit_price": 196.65,
+            "amount": 1179.9
+          },
+          {
+            "name": "Блокнот А5 на пружині, 96 арк.",
+            "unit": "шт",
+            "quantity": 25.0,
+            "unit_price": 62.7,
+            "amount": 1567.5
+          },
+          {
+            "name": "Ручка кулькова синя",
+            "unit": "шт",
+            "quantity": 50.0,
+            "unit_price": 11.25,
+            "amount": 562.5
+          },
+          {
+            "name": "Папка-реєстратор 75 мм",
+            "unit": "шт",
+            "quantity": 15.0,
+            "unit_price": 121.4,
+            "amount": 1821.0
+          },
+          {
+            "name": "Картридж лазерний сумісний CF283A",
+            "unit": "шт",
+            "quantity": 1.0,
+            "unit_price": 648.85,
+            "amount": 648.85
+          }
+        ],
+        "subtotal": 5779.75,
+        "vat_rate": 20.0,
+        "vat_amount": 1155.95,
+        "total": 6935.7
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_006.png",
+      "split": "dev",
+      "quality": "scan",
+      "layout": "layout_e",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "2026-0113",
+        "issue_date": "2026-10-09",
+        "due_date": null,
+        "supplier_name": "ТОВ «Лазурна Шестерня»",
+        "supplier_code": "99560023",
+        "supplier_iban": "UA739999996908866414425396426",
+        "buyer_name": "ФОП Вигаданюк Марія Уявівна",
+        "buyer_code": "9970807467",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Розчин натрію хлориду 0,9% 200 мл",
+            "unit": "фл.",
+            "quantity": 25.0,
+            "unit_price": 36.6,
+            "amount": 915.0
+          },
+          {
+            "name": "Парацетамол, табл. 500 мг №10",
+            "unit": "уп.",
+            "quantity": 30.0,
+            "unit_price": 28.45,
+            "amount": 853.5
+          },
+          {
+            "name": "Шприц одноразовий 5 мл",
+            "unit": "шт",
+            "quantity": 500.0,
+            "unit_price": 4.35,
+            "amount": 2175.0
+          },
+          {
+            "name": "Бинт марлевий стерильний 7х14",
+            "unit": "шт",
+            "quantity": 100.0,
+            "unit_price": 25.3,
+            "amount": 2530.0
+          }
+        ],
+        "subtotal": 6473.5,
+        "vat_rate": 7.0,
+        "vat_amount": 453.15,
+        "total": 6926.65
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_007.pdf",
+      "split": "test",
+      "quality": "digital",
+      "layout": "layout_h",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "0640",
+        "issue_date": "2026-09-20",
+        "due_date": "2026-09-11",
+        "supplier_name": "ФОП Демченко-Умовна Ірина Зразківна",
+        "supplier_code": "9996384790",
+        "supplier_iban": "UA599999995274618283024848156",
+        "buyer_name": "ТОВ «Вигадана Нива»",
+        "buyer_code": "99042541",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Технічне обслуговування комп’ютерної техніки",
+            "unit": "послуга",
+            "quantity": 1.0,
+            "unit_price": 3971.45,
+            "amount": 3971.45
+          },
+          {
+            "name": "Прибирання офісних приміщень",
+            "unit": "м²",
+            "quantity": 260.0,
+            "unit_price": 18.1,
+            "amount": 4706.0
+          },
+          {
+            "name": "Монтаж кондиціонера",
+            "unit": "послуга",
+            "quantity": 2.0,
+            "unit_price": 3385.0,
+            "amount": 6770.0
+          }
+        ],
+        "subtotal": 15447.45,
+        "vat_rate": 0.0,
+        "vat_amount": 0.0,
+        "total": 15447.45
+      },
+      "expected_status": "review",
+      "expected_issues": [
+        "date_order"
+      ]
+    },
+    {
+      "file": "doc_008.jpg",
+      "split": "test",
+      "quality": "bad_scan",
+      "layout": "layout_c",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": "ВН-00301",
+        "issue_date": "2026-09-13",
+        "due_date": null,
+        "supplier_name": "ПрАТ «Умовний Млин»",
+        "supplier_code": "99125830",
+        "supplier_iban": "UA429999990009656605608389314",
+        "buyer_name": "ПП «Весела Трансформаторна»",
+        "buyer_code": "99684400",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Саморізи по металу 3,5х25",
+            "unit": "уп.",
+            "quantity": 10.0,
+            "unit_price": 108.15,
+            "amount": 1081.5
+          },
+          {
+            "name": "Ґрунтовка глибокого проникнення",
+            "unit": "л",
+            "quantity": 20.0,
+            "unit_price": 47.15,
+            "amount": 943.0
+          },
+          {
+            "name": "Пісок річковий митий",
+            "unit": "т",
+            "quantity": 2.5,
+            "unit_price": 595.1,
+            "amount": 1487.75
+          },
+          {
+            "name": "Цегла керамічна повнотіла М100",
+            "unit": "шт",
+            "quantity": 500.0,
+            "unit_price": 15.0,
+            "amount": 7500.0
+          }
+        ],
+        "subtotal": 11012.25,
+        "vat_rate": 20.0,
+        "vat_amount": 2202.45,
+        "total": 13214.7
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_009.pdf",
+      "split": "test",
+      "quality": "digital",
+      "layout": "layout_f",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "Р-000722",
+        "issue_date": "2026-11-17",
+        "due_date": "2026-11-24",
+        "supplier_name": "ТОВ «Сонячний Макет»",
+        "supplier_code": "99746147",
+        "supplier_iban": "UA579999991074705896103214176",
+        "buyer_name": "ТОВ «Нефритовий Глек»",
+        "buyer_code": "99217740",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Ручка кулькова синя",
+            "unit": "шт",
+            "quantity": 100.0,
+            "unit_price": 15.15,
+            "amount": 1515.0
+          },
+          {
+            "name": "Скотч пакувальний 48 мм х 66 м",
+            "unit": "рул.",
+            "quantity": 72.0,
+            "unit_price": 52.65,
+            "amount": 3790.8
+          },
+          {
+            "name": "Клавіатура дротова USB",
+            "unit": "шт",
+            "quantity": 5.0,
+            "unit_price": 326.25,
+            "amount": 1631.25
+          }
+        ],
+        "subtotal": 6937.05,
+        "vat_rate": 20.0,
+        "vat_amount": 1387.41,
+        "total": 8324.46
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_010.jpg",
+      "split": "test",
+      "quality": "bad_scan",
+      "layout": "layout_f",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "Р-000846",
+        "issue_date": "2026-12-06",
+        "due_date": "2026-12-09",
+        "supplier_name": "ФОП Демченко-Умовна Ірина Зразківна",
+        "supplier_code": "9996384790",
+        "supplier_iban": "UA599999995274618283024848156",
+        "buyer_name": "ТОВ «Сонячний Макет»",
+        "buyer_code": "99746147",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Монтаж кондиціонера",
+            "unit": "послуга",
+            "quantity": 2.0,
+            "unit_price": 2589.3,
+            "amount": 5178.6
+          },
+          {
+            "name": "Прибирання офісних приміщень",
+            "unit": "м²",
+            "quantity": 340.0,
+            "unit_price": 25.85,
+            "amount": 8789.0
+          }
+        ],
+        "subtotal": 13967.6,
+        "vat_rate": 0.0,
+        "vat_amount": 0.0,
+        "total": 13967.6
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_011.pdf",
+      "split": "dev",
+      "quality": "digital",
+      "layout": "layout_a",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "645",
+        "issue_date": "2026-11-13",
+        "due_date": "2026-11-16",
+        "supplier_name": "ТОВ «Вигадана Нива»",
+        "supplier_code": "99042541",
+        "supplier_iban": "UA359999995966320741326283076",
+        "buyer_name": "ТОВ «Тестова Криниця»",
+        "buyer_code": "99516453",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Клавіатура дротова USB",
+            "unit": "шт",
+            "quantity": 3.0,
+            "unit_price": 314.05,
+            "amount": 942.15
+          },
+          {
+            "name": "Маркер перманентний чорний",
+            "unit": "шт",
+            "quantity": 30.0,
+            "unit_price": 22.8,
+            "amount": 684.0
+          },
+          {
+            "name": "Степлер №24/6 металевий",
+            "unit": "шт",
+            "quantity": 6.0,
+            "unit_price": 174.3,
+            "amount": 1045.8
+          },
+          {
+            "name": "Картридж лазерний сумісний CF283A",
+            "unit": "шт",
+            "quantity": 1.0,
+            "unit_price": 468.8,
+            "amount": 468.8
+          }
+        ],
+        "subtotal": 3140.75,
+        "vat_rate": 20.0,
+        "vat_amount": 628.15,
+        "total": 3768.9
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_012.pdf",
+      "split": "test",
+      "quality": "digital",
+      "layout": "layout_a",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": "ВН-00817",
+        "issue_date": "2026-09-15",
+        "due_date": null,
+        "supplier_name": "ТОВ «Зразковий Обрій»",
+        "supplier_code": "99413983",
+        "supplier_iban": "UA129999992539584322883231652",
+        "buyer_name": "ПП «Синій Жолудь»",
+        "buyer_code": "99158663",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Цукор білий кристалічний",
+            "unit": "кг",
+            "quantity": 150.0,
+            "unit_price": 29.4,
+            "amount": 4410.0
+          },
+          {
+            "name": "Кава в зернах, 1 кг",
+            "unit": "уп.",
+            "quantity": 3.0,
+            "unit_price": 678.5,
+            "amount": 2035.5
+          }
+        ],
+        "subtotal": 6445.5,
+        "vat_rate": 20.0,
+        "vat_amount": 1289.1,
+        "total": 7734.6
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_013.pdf",
+      "split": "dev",
+      "quality": "bad_scan",
+      "layout": "layout_c",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "СФ-0000264",
+        "issue_date": "2026-10-05",
+        "due_date": null,
+        "supplier_name": "ФОП Демченко-Умовна Ірина Зразківна",
+        "supplier_code": "9996384790",
+        "supplier_iban": "UA599999995274618283024848156",
+        "buyer_name": "ТОВ «Модельна Вежа»",
+        "buyer_code": "99196409",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Прибирання офісних приміщень",
+            "unit": "м²",
+            "quantity": 340.0,
+            "unit_price": 25.7,
+            "amount": 8738.0
+          }
+        ],
+        "subtotal": 8738.0,
+        "vat_rate": 0.0,
+        "vat_amount": 0.0,
+        "total": 8738.0
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_014.pdf",
+      "split": "test",
+      "quality": "digital",
+      "layout": "layout_f",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "Р-000722",
+        "issue_date": "2026-11-17",
+        "due_date": "2026-11-24",
+        "supplier_name": "ТОВ «Сонячний Макет»",
+        "supplier_code": "99746147",
+        "supplier_iban": "UA579999991074705896103214176",
+        "buyer_name": "ТОВ «Нефритовий Глек»",
+        "buyer_code": "99217740",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Ручка кулькова синя",
+            "unit": "шт",
+            "quantity": 100.0,
+            "unit_price": 15.15,
+            "amount": 1515.0
+          },
+          {
+            "name": "Скотч пакувальний 48 мм х 66 м",
+            "unit": "рул.",
+            "quantity": 72.0,
+            "unit_price": 52.65,
+            "amount": 3790.8
+          },
+          {
+            "name": "Клавіатура дротова USB",
+            "unit": "шт",
+            "quantity": 5.0,
+            "unit_price": 326.25,
+            "amount": 1631.25
+          }
+        ],
+        "subtotal": 6937.05,
+        "vat_rate": 20.0,
+        "vat_amount": 1387.41,
+        "total": 8324.46
+      },
+      "expected_status": "duplicate_file",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_015.jpg",
+      "split": "dev",
+      "quality": "bad_scan",
+      "layout": "layout_a",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "575",
+        "issue_date": "2026-12-01",
+        "due_date": "2026-12-11",
+        "supplier_name": "ПП «Теплий Сніговик»",
+        "supplier_code": "99905485",
+        "supplier_iban": "UA469999992301741642338268581",
+        "buyer_name": "ТОВ «Дзвінка Підкова»",
+        "buyer_code": "99663496",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Цегла керамічна повнотіла М100",
+            "unit": "шт",
+            "quantity": 500.0,
+            "unit_price": 13.75,
+            "amount": 6875.0
+          },
+          {
+            "name": "Гіпсокартон 12,5 мм 1200х2500",
+            "unit": "лист",
+            "quantity": 45.0,
+            "unit_price": 282.95,
+            "amount": 12732.75
+          },
+          {
+            "name": "Кабель ВВГнг 3х2,5",
+            "unit": "м",
+            "quantity": 100.0,
+            "unit_price": 53.85,
+            "amount": 5475.0
+          },
+          {
+            "name": "Плитка керамічна 30х60",
+            "unit": "м²",
+            "quantity": 12.5,
+            "unit_price": 551.4,
+            "amount": 6892.5
+          },
+          {
+            "name": "Саморізи по металу 3,5х25",
+            "unit": "уп.",
+            "quantity": 10.0,
+            "unit_price": 115.85,
+            "amount": 1158.5
+          }
+        ],
+        "subtotal": 33133.75,
+        "vat_rate": 20.0,
+        "vat_amount": 6626.75,
+        "total": 39760.5
+      },
+      "expected_status": "review",
+      "expected_issues": [
+        "line_amount_mismatch"
+      ]
+    },
+    {
+      "file": "doc_016.pdf",
+      "split": "dev",
+      "quality": "digital",
+      "layout": "layout_c",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "СФ-0000191",
+        "issue_date": "2026-11-04",
+        "due_date": null,
+        "supplier_name": "ТОВ «Квантова Бджілка»",
+        "supplier_code": "99370446",
+        "supplier_iban": "UA739999990952686779908959074",
+        "buyer_name": "ТОВ «Хмарна Комора»",
+        "buyer_code": "99096927",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Транспортні послуги по місту",
+            "unit": "рейс",
+            "quantity": 5.0,
+            "unit_price": 1157.7,
+            "amount": 5788.5
+          },
+          {
+            "name": "Монтаж кондиціонера",
+            "unit": "послуга",
+            "quantity": 2.0,
+            "unit_price": 2759.3,
+            "amount": 5518.6
+          }
+        ],
+        "subtotal": 11307.1,
+        "vat_rate": 20.0,
+        "vat_amount": 2261.42,
+        "total": 13768.52
+      },
+      "expected_status": "review",
+      "expected_issues": [
+        "total_mismatch"
+      ]
+    },
+    {
+      "file": "doc_017.jpg",
+      "split": "test",
+      "quality": "bad_scan",
+      "layout": "layout_h",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": "0305",
+        "issue_date": "2026-10-12",
+        "due_date": null,
+        "supplier_name": "ПП «Синій Жолудь»",
+        "supplier_code": "99158663",
+        "supplier_iban": "UA789999999660374659000638868",
+        "buyer_name": "ФОП Вигаданюк Марія Уявівна",
+        "buyer_code": "9970807467",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Скотч пакувальний 48 мм х 66 м",
+            "unit": "рул.",
+            "quantity": 12.0,
+            "unit_price": 56.55,
+            "amount": 678.6
+          },
+          {
+            "name": "Картридж лазерний сумісний CF283A",
+            "unit": "шт",
+            "quantity": 1.0,
+            "unit_price": 538.65,
+            "amount": 538.65
+          },
+          {
+            "name": "Блокнот А5 на пружині, 96 арк.",
+            "unit": "шт",
+            "quantity": 10.0,
+            "unit_price": 64.6,
+            "amount": 646.0
+          },
+          {
+            "name": "Папір офісний А4, 80 г/м², 500 арк.",
+            "unit": "пач.",
+            "quantity": 5.0,
+            "unit_price": 173.05,
+            "amount": 865.25
+          }
+        ],
+        "subtotal": 2728.5,
+        "vat_rate": 20.0,
+        "vat_amount": 545.7,
+        "total": 3274.2
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_018.png",
+      "split": "test",
+      "quality": "scan",
+      "layout": "layout_d",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": "493/09",
+        "issue_date": "2026-09-19",
+        "due_date": null,
+        "supplier_name": "ТОВ «Нефритовий Глек»",
+        "supplier_code": "99217740",
+        "supplier_iban": "UA539999990990566348740038328",
+        "buyer_name": "ТОВ «Північна Вигадка»",
+        "buyer_code": "99207841",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Папка-реєстратор 75 мм",
+            "unit": "шт",
+            "quantity": 10.0,
+            "unit_price": 73.45,
+            "amount": 734.5
+          },
+          {
+            "name": "Клавіатура дротова USB",
+            "unit": "шт",
+            "quantity": 3.0,
+            "unit_price": 606.95,
+            "amount": 1820.85
+          },
+          {
+            "name": "Конверт поштовий С5",
+            "unit": "уп.",
+            "quantity": 3.0,
+            "unit_price": 125.25,
+            "amount": 375.75
+          }
+        ],
+        "subtotal": 2931.1,
+        "vat_rate": 20.0,
+        "vat_amount": 586.22,
+        "total": 3517.32
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_019.pdf",
+      "split": "dev",
+      "quality": "scan",
+      "layout": "layout_d",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": "801/10",
+        "issue_date": "2026-10-09",
+        "due_date": null,
+        "supplier_name": "ТОВ «Паперовий Журавель»",
+        "supplier_code": "99558463",
+        "supplier_iban": "UA489999993699023096158380389",
+        "buyer_name": "ТОВ «Зразковий Обрій»",
+        "buyer_code": "99413983",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Пісок річковий митий",
+            "unit": "т",
+            "quantity": 7.2,
+            "unit_price": 625.7,
+            "amount": 4505.04
+          },
+          {
+            "name": "Кабель ВВГнг 3х2,5",
+            "unit": "м",
+            "quantity": 250.0,
+            "unit_price": 68.85,
+            "amount": 17212.5
+          },
+          {
+            "name": "Цегла керамічна повнотіла М100",
+            "unit": "шт",
+            "quantity": 500.0,
+            "unit_price": 9.0,
+            "amount": 4500.0
+          },
+          {
+            "name": "Гіпсокартон 12,5 мм 1200х2500",
+            "unit": "лист",
+            "quantity": 30.0,
+            "unit_price": 257.5,
+            "amount": 7725.0
+          },
+          {
+            "name": "Саморізи по металу 3,5х25",
+            "unit": "уп.",
+            "quantity": 10.0,
+            "unit_price": 102.7,
+            "amount": 1027.0
+          },
+          {
+            "name": "Ґрунтовка глибокого проникнення",
+            "unit": "л",
+            "quantity": 50.0,
+            "unit_price": 52.75,
+            "amount": 2637.5
+          }
+        ],
+        "subtotal": 37607.04,
+        "vat_rate": 20.0,
+        "vat_amount": 7521.41,
+        "total": 45128.45
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_020.pdf",
+      "split": "test",
+      "quality": "digital",
+      "layout": "layout_b",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "РН-00816",
+        "issue_date": "2026-09-24",
+        "due_date": "2026-09-29",
+        "supplier_name": "ТОВ «Дзвінка Підкова»",
+        "supplier_code": "99663496",
+        "supplier_iban": "UA799999994461175136670728993",
+        "buyer_name": "ПрАТ «Умовний Млин»",
+        "buyer_code": "99125830",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Парацетамол, табл. 500 мг №10",
+            "unit": "уп.",
+            "quantity": 30.0,
+            "unit_price": 21.6,
+            "amount": 648.0
+          },
+          {
+            "name": "Вітамін С, табл. шипучі №20",
+            "unit": "уп.",
+            "quantity": 12.0,
+            "unit_price": 95.05,
+            "amount": 1140.6
+          },
+          {
+            "name": "Шприц одноразовий 5 мл",
+            "unit": "шт",
+            "quantity": 800.0,
+            "unit_price": 4.35,
+            "amount": 3480.0
+          },
+          {
+            "name": "Розчин натрію хлориду 0,9% 200 мл",
+            "unit": "фл.",
+            "quantity": 50.0,
+            "unit_price": 40.95,
+            "amount": 2047.5
+          },
+          {
+            "name": "Бинт марлевий стерильний 7х14",
+            "unit": "шт",
+            "quantity": 150.0,
+            "unit_price": 18.3,
+            "amount": 2745.0
+          },
+          {
+            "name": "Пластир бактерицидний, набір",
+            "unit": "уп.",
+            "quantity": 45.0,
+            "unit_price": 55.65,
+            "amount": 2504.25
+          }
+        ],
+        "subtotal": 12565.35,
+        "vat_rate": 7.0,
+        "vat_amount": 879.57,
+        "total": 13444.92
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_021.pdf",
+      "split": "dev",
+      "quality": "digital",
+      "layout": "layout_b",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": "РН-00180",
+        "issue_date": "2026-10-12",
+        "due_date": null,
+        "supplier_name": "ПП «Синій Жолудь»",
+        "supplier_code": "99158663",
+        "supplier_iban": "UA789999999660374659000638868",
+        "buyer_name": "ПП «Бурштиновий Кит»",
+        "buyer_code": "99819643",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Чай чорний листовий",
+            "unit": "кг",
+            "quantity": 1.5,
+            "unit_price": 341.0,
+            "amount": 511.5
+          },
+          {
+            "name": "Кава в зернах, 1 кг",
+            "unit": "уп.",
+            "quantity": 10.0,
+            "unit_price": 742.0,
+            "amount": 7420.0
+          },
+          {
+            "name": "Цукор білий кристалічний",
+            "unit": "кг",
+            "quantity": 150.0,
+            "unit_price": 36.75,
+            "amount": 5512.5
+          },
+          {
+            "name": "Вода питна негазована 18,9 л",
+            "unit": "бут.",
+            "quantity": 12.0,
+            "unit_price": 123.35,
+            "amount": 1480.2
+          },
+          {
+            "name": "Олія соняшникова рафінована",
+            "unit": "л",
+            "quantity": 60.0,
+            "unit_price": 61.7,
+            "amount": 3702.0
+          }
+        ],
+        "subtotal": 18626.2,
+        "vat_rate": 20.0,
+        "vat_amount": 3725.24,
+        "total": 22351.44
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_022.jpg",
+      "split": "dev",
+      "quality": "scan",
+      "layout": "layout_b",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": null,
+        "issue_date": "2026-10-27",
+        "due_date": null,
+        "supplier_name": "ТОВ «Мідний Їжачок»",
+        "supplier_code": "99018784",
+        "supplier_iban": "UA539999993907857553746863044",
+        "buyer_name": "ПрАТ «Казковий Елеватор»",
+        "buyer_code": "99102705",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Блокнот А5 на пружині, 96 арк.",
+            "unit": "шт",
+            "quantity": 40.0,
+            "unit_price": 52.1,
+            "amount": 2084.0
+          },
+          {
+            "name": "Клавіатура дротова USB",
+            "unit": "шт",
+            "quantity": 3.0,
+            "unit_price": 539.35,
+            "amount": 1618.05
+          },
+          {
+            "name": "Скотч пакувальний 48 мм х 66 м",
+            "unit": "рул.",
+            "quantity": 72.0,
+            "unit_price": 44.95,
+            "amount": 3236.4
+          }
+        ],
+        "subtotal": 6938.45,
+        "vat_rate": 20.0,
+        "vat_amount": 1387.69,
+        "total": 8326.14
+      },
+      "expected_status": "review",
+      "expected_issues": [
+        "missing_field"
+      ]
+    },
+    {
+      "file": "doc_023.pdf",
+      "split": "test",
+      "quality": "bad_scan",
+      "layout": "layout_b",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "РН-00326",
+        "issue_date": "2026-12-13",
+        "due_date": "2026-12-18",
+        "supplier_name": "ТОВ «Паперовий Журавель»",
+        "supplier_code": "99558463",
+        "supplier_iban": "UA489999993699023096158380389",
+        "buyer_name": "ТОВ «Зразковий Обрій»",
+        "buyer_code": "99413983",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Бинт марлевий стерильний 7х14",
+            "unit": "шт",
+            "quantity": 100.0,
+            "unit_price": 25.1,
+            "amount": 2510.0
+          },
+          {
+            "name": "Шприц одноразовий 5 мл",
+            "unit": "шт",
+            "quantity": 800.0,
+            "unit_price": 4.65,
+            "amount": 3720.0
+          },
+          {
+            "name": "Вітамін С, табл. шипучі №20",
+            "unit": "уп.",
+            "quantity": 12.0,
+            "unit_price": 112.35,
+            "amount": 1348.2
+          }
+        ],
+        "subtotal": 7578.2,
+        "vat_rate": 7.0,
+        "vat_amount": 530.47,
+        "total": 8108.67
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_024.pdf",
+      "split": "test",
+      "quality": "bad_scan",
+      "layout": "layout_g",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "480-В",
+        "issue_date": "2026-09-08",
+        "due_date": null,
+        "supplier_name": "ТОВ «Вигадана Нива»",
+        "supplier_code": "99042541",
+        "supplier_iban": "UA359999995966320741326283076",
+        "buyer_name": "ТОВ «Тестова Криниця»",
+        "buyer_code": "99516450",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Борошно пшеничне вищого ґатунку",
+            "unit": "кг",
+            "quantity": 250.0,
+            "unit_price": 25.4,
+            "amount": 6350.0
+          },
+          {
+            "name": "Чай чорний листовий",
+            "unit": "кг",
+            "quantity": 4.0,
+            "unit_price": 368.4,
+            "amount": 1473.6
+          },
+          {
+            "name": "Олія соняшникова рафінована",
+            "unit": "л",
+            "quantity": 20.0,
+            "unit_price": 74.1,
+            "amount": 1482.0
+          },
+          {
+            "name": "Вода питна негазована 18,9 л",
+            "unit": "бут.",
+            "quantity": 12.0,
+            "unit_price": 122.75,
+            "amount": 1473.0
+          }
+        ],
+        "subtotal": 10778.6,
+        "vat_rate": 20.0,
+        "vat_amount": 2155.72,
+        "total": 12934.32
+      },
+      "expected_status": "review",
+      "expected_issues": [
+        "bad_code"
+      ]
+    },
+    {
+      "file": "doc_025.pdf",
+      "split": "test",
+      "quality": "digital",
+      "layout": "layout_g",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": "335-В",
+        "issue_date": "2026-11-09",
+        "due_date": null,
+        "supplier_name": "ПП «Бурштиновий Кит»",
+        "supplier_code": "99819643",
+        "supplier_iban": "UA919999999945779672198629453",
+        "buyer_name": "ПП «Жовта Парасоля»",
+        "buyer_code": "99204877",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Фарба водоемульсійна біла, 10 л",
+            "unit": "відро",
+            "quantity": 2.0,
+            "unit_price": 952.0,
+            "amount": 1904.0
+          },
+          {
+            "name": "Ґрунтовка глибокого проникнення",
+            "unit": "л",
+            "quantity": 50.0,
+            "unit_price": 63.0,
+            "amount": 3150.0
+          },
+          {
+            "name": "Гіпсокартон 12,5 мм 1200х2500",
+            "unit": "лист",
+            "quantity": 45.0,
+            "unit_price": 266.55,
+            "amount": 11994.75
+          },
+          {
+            "name": "Саморізи по металу 3,5х25",
+            "unit": "уп.",
+            "quantity": 10.0,
+            "unit_price": 86.1,
+            "amount": 861.0
+          },
+          {
+            "name": "Плитка керамічна 30х60",
+            "unit": "м²",
+            "quantity": 24.8,
+            "unit_price": 619.55,
+            "amount": 15364.84
+          },
+          {
+            "name": "Пісок річковий митий",
+            "unit": "т",
+            "quantity": 7.2,
+            "unit_price": 609.45,
+            "amount": 4388.04
+          },
+          {
+            "name": "Кабель ВВГнг 3х2,5",
+            "unit": "м",
+            "quantity": 100.0,
+            "unit_price": 73.05,
+            "amount": 7305.0
+          },
+          {
+            "name": "Цемент ПЦ II/А-Ш-500, мішок 25 кг",
+            "unit": "меш.",
+            "quantity": 40.0,
+            "unit_price": 148.4,
+            "amount": 5936.0
+          }
+        ],
+        "subtotal": 50903.63,
+        "vat_rate": 20.0,
+        "vat_amount": 10180.73,
+        "total": 61084.36
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_026.jpg",
+      "split": "dev",
+      "quality": "bad_scan",
+      "layout": "layout_d",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": "801/10",
+        "issue_date": "2026-10-09",
+        "due_date": null,
+        "supplier_name": "ТОВ «Паперовий Журавель»",
+        "supplier_code": "99558463",
+        "supplier_iban": "UA489999993699023096158380389",
+        "buyer_name": "ТОВ «Зразковий Обрій»",
+        "buyer_code": "99413983",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Пісок річковий митий",
+            "unit": "т",
+            "quantity": 7.2,
+            "unit_price": 625.7,
+            "amount": 4505.04
+          },
+          {
+            "name": "Кабель ВВГнг 3х2,5",
+            "unit": "м",
+            "quantity": 250.0,
+            "unit_price": 68.85,
+            "amount": 17212.5
+          },
+          {
+            "name": "Цегла керамічна повнотіла М100",
+            "unit": "шт",
+            "quantity": 500.0,
+            "unit_price": 9.0,
+            "amount": 4500.0
+          },
+          {
+            "name": "Гіпсокартон 12,5 мм 1200х2500",
+            "unit": "лист",
+            "quantity": 30.0,
+            "unit_price": 257.5,
+            "amount": 7725.0
+          },
+          {
+            "name": "Саморізи по металу 3,5х25",
+            "unit": "уп.",
+            "quantity": 10.0,
+            "unit_price": 102.7,
+            "amount": 1027.0
+          },
+          {
+            "name": "Ґрунтовка глибокого проникнення",
+            "unit": "л",
+            "quantity": 50.0,
+            "unit_price": 52.75,
+            "amount": 2637.5
+          }
+        ],
+        "subtotal": 37607.04,
+        "vat_rate": 20.0,
+        "vat_amount": 7521.41,
+        "total": 45128.45
+      },
+      "expected_status": "review",
+      "expected_issues": [
+        "duplicate"
+      ]
+    },
+    {
+      "file": "doc_027.jpg",
+      "split": "test",
+      "quality": "bad_scan",
+      "layout": "layout_d",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "325/10",
+        "issue_date": "2026-10-02",
+        "due_date": null,
+        "supplier_name": "ТОВ «Лазурна Шестерня»",
+        "supplier_code": "99560023",
+        "supplier_iban": "UA739999996908866414425396426",
+        "buyer_name": "ТОВ «Малиновий Маяк»",
+        "buyer_code": "99569811",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Прибирання офісних приміщень",
+            "unit": "м²",
+            "quantity": 260.0,
+            "unit_price": 24.4,
+            "amount": 6344.0
+          },
+          {
+            "name": "Монтаж кондиціонера",
+            "unit": "послуга",
+            "quantity": 2.0,
+            "unit_price": 3894.0,
+            "amount": 7788.0
+          },
+          {
+            "name": "Консультаційні послуги з налаштування мережі",
+            "unit": "год",
+            "quantity": 3.0,
+            "unit_price": 777.65,
+            "amount": 2332.95
+          }
+        ],
+        "subtotal": 16464.95,
+        "vat_rate": 20.0,
+        "vat_amount": 3292.99,
+        "total": 19757.94
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_028.png",
+      "split": "test",
+      "quality": "scan",
+      "layout": "layout_g",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "742-В",
+        "issue_date": "2026-09-06",
+        "due_date": null,
+        "supplier_name": "ТОВ «Модельна Вежа»",
+        "supplier_code": "99196409",
+        "supplier_iban": "UA929999995535648804224880849",
+        "buyer_name": "ФОП Прикладний Тарас Макетович",
+        "buyer_code": "9951354774",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Конверт поштовий С5",
+            "unit": "уп.",
+            "quantity": 2.0,
+            "unit_price": 112.5,
+            "amount": 225.0
+          },
+          {
+            "name": "Клавіатура дротова USB",
+            "unit": "шт",
+            "quantity": 1.0,
+            "unit_price": 337.15,
+            "amount": 337.15
+          },
+          {
+            "name": "Ручка кулькова синя",
+            "unit": "шт",
+            "quantity": 100.0,
+            "unit_price": 12.5,
+            "amount": 1250.0
+          },
+          {
+            "name": "Папір офісний А4, 80 г/м², 500 арк.",
+            "unit": "пач.",
+            "quantity": 5.0,
+            "unit_price": 181.35,
+            "amount": 906.75
+          },
+          {
+            "name": "Блокнот А5 на пружині, 96 арк.",
+            "unit": "шт",
+            "quantity": 25.0,
+            "unit_price": 78.85,
+            "amount": 1971.25
+          }
+        ],
+        "subtotal": 4690.15,
+        "vat_rate": 20.0,
+        "vat_amount": 938.03,
+        "total": 5628.18
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_029.png",
+      "split": "test",
+      "quality": "bad_scan",
+      "layout": "layout_a",
+      "expected": {
+        "doc_type": "invoice",
+        "number": "275",
+        "issue_date": "2026-11-16",
+        "due_date": "2026-11-21",
+        "supplier_name": "ТОВ «Квантова Бджілка»",
+        "supplier_code": "99370446",
+        "supplier_iban": "UA739999990952686779908959074",
+        "buyer_name": "ТОВ «Хмарна Комора»",
+        "buyer_code": "99096927",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Кабель ВВГнг 3х2,5",
+            "unit": "м",
+            "quantity": 250.0,
+            "unit_price": 60.35,
+            "amount": 15087.5
+          },
+          {
+            "name": "Гіпсокартон 12,5 мм 1200х2500",
+            "unit": "лист",
+            "quantity": 15.0,
+            "unit_price": 286.85,
+            "amount": 4302.75
+          },
+          {
+            "name": "Плитка керамічна 30х60",
+            "unit": "м²",
+            "quantity": 18.36,
+            "unit_price": 414.1,
+            "amount": 7602.88
+          }
+        ],
+        "subtotal": 26993.13,
+        "vat_rate": 20.0,
+        "vat_amount": 5398.63,
+        "total": 32391.76
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    },
+    {
+      "file": "doc_030.pdf",
+      "split": "test",
+      "quality": "scan",
+      "layout": "layout_e",
+      "expected": {
+        "doc_type": "delivery_note",
+        "number": "2026-0244",
+        "issue_date": "2026-10-10",
+        "due_date": null,
+        "supplier_name": "ТОВ «Уявний Причал»",
+        "supplier_code": "99737591",
+        "supplier_iban": "UA709999993275937387603437582",
+        "buyer_name": "ПП «Кленовий Компас»",
+        "buyer_code": "99352827",
+        "currency": "UAH",
+        "items": [
+          {
+            "name": "Цемент ПЦ II/А-Ш-500, мішок 25 кг",
+            "unit": "меш.",
+            "quantity": 20.0,
+            "unit_price": 152.6,
+            "amount": 3052.0
+          },
+          {
+            "name": "Фарба водоемульсійна біла, 10 л",
+            "unit": "відро",
+            "quantity": 2.0,
+            "unit_price": 939.3,
+            "amount": 1878.6
+          }
+        ],
+        "subtotal": 4930.6,
+        "vat_rate": 20.0,
+        "vat_amount": 986.12,
+        "total": 5916.72
+      },
+      "expected_status": "accepted",
+      "expected_issues": []
+    }
+  ]
+}

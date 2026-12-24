@@ -1,0 +1,32 @@
+[project]
+name = "docflow"
+version = "0.1.0"
+description = "Invoice and delivery-note processing pipeline: OCR + LLM extraction, validation, review queue, Google Sheets, Telegram"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "anthropic>=2.25,<3", "pydantic>=2.9,<3", "pydantic-settings>=2.5,<3",
+  "rapidocr>=3.10,<4", "onnxruntime>=1.20", "pypdfium2>=5", "pillow>=11", "pillow-heif>=1", "numpy>=2",
+  "openpyxl>=3.1,<4", "gspread>=6.2,<7", "google-auth>=2.35", "httpx>=0.27",
+  "tenacity>=9", "typer>=0.15", "rich>=13", "prefect>=3.4,<4",
+]
+[project.optional-dependencies]
+dev = ["pytest>=8", "reportlab>=4"]
+[project.scripts]
+docflow = "docflow.cli:app"
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+[tool.hatch.build.targets.wheel]
+packages = ["src/docflow"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+[tool.ruff]
+line-length = 120
+extend-exclude = [".tools"]
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B905"]
+[tool.ruff.lint.per-file-ignores]
+"src/docflow/extractors/ollama.py" = ["E501"]  # prompt paragraphs
+"scripts/generate_dataset.py" = ["E501", "E731", "E741"]

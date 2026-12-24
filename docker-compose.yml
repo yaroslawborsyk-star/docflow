@@ -1,0 +1,39 @@
+# Demo on the bundled samples:   docker compose run --rm --build docflow demo
+# Scheduled processing + UI:     docker compose up --build   ->  http://localhost:4200
+x-docflow: &docflow
+  build: .
+  env_file: [{ path: .env, required: false }]
+  volumes:
+    - ./inbox:/app/inbox
+    - ./var:/app/var
+    - ./reports:/app/reports
+    - ./secrets:/app/secrets:ro
+
+services:
+  docflow:
+    <<: *docflow
+    profiles: [cli]
+
+  worker:
+    <<: *docflow
+    command: watch --interval 60
+    environment:
+      PREFECT_API_URL: http://prefect:4200/api
+    depends_on:
+      prefect: { condition: service_healthy }
+    restart: unless-stopped
+
+  prefect:
+    image: prefecthq/prefect:3.9.9-python3.12
+    command: prefect server start --host 0.0.0.0
+    environment:
+      PREFECT_UI_API_URL: http://localhost:4200/api
+    ports: ["127.0.0.1:4200:4200"]
+    volumes: [prefect:/root/.prefect]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:4200/api/health')"]
+      interval: 5s
+      retries: 20
+
+volumes:
+  prefect:
